@@ -1,10 +1,20 @@
 {
   "first_hours": [
-    { "en": "Wipe nose, mouth, eyes, ears" },
-    { "en": "Tie navel 2 in from belly within 2 h, cut ½ in below; iodine twice a day for 2 days" },
-    { "en": "Colostrum within 30 minutes; no limit first 10 days" },
-    { "en": "Milk the cow only 75–80% for 2–3 days" },
-    { "en": "Never pull the calf by hand" }
+    {
+      "en": "Wipe nose, mouth, eyes, ears"
+    },
+    {
+      "en": "Tie navel 2 in from belly within 2 h, cut ½ in below; iodine twice a day for 2 days"
+    },
+    {
+      "en": "Colostrum within 30 minutes; no limit first 10 days"
+    },
+    {
+      "en": "Milk the cow only 75–80% for 2–3 days"
+    },
+    {
+      "en": "Never pull the calf by hand"
+    }
   ],
   "plan_columns": ["milkAM_L", "milkPM_L", "starter_g", "grass_g"],
   "plan": {
@@ -16,24 +26,73 @@
     "75–90": [1, 1, 2000, 200]
   },
   "milk_rules": {
-    "whiteboard": { "20–25kg": 4, ">25kg": "4.5–5", "status": "unconfirmed" },
-    "signboard": { "rule": { "en": "1 L per 10 kg body weight" }, "status": "unconfirmed" }
+    "whiteboard": {
+      "20–25kg": 4,
+      ">25kg": "4.5–5",
+      "status": "unconfirmed"
+    },
+    "signboard": {
+      "rule": {
+        "en": "1 L per 10 kg body weight"
+      },
+      "status": "unconfirmed"
+    }
   },
   "starter_recipe_10kg": [
-    { "id": "maize_grits", "kg": 5, "label": { "en": "Maize grits", "kn": "ಮೆಕ್ಕೆಜೋಳ ನುಚ್ಚು" } },
-    { "id": "groundnut_cake", "kg": 4.5, "label": { "en": "Groundnut cake", "kn": "ಕಡಲೆಕಾಯಿ ಹಿಂಡಿ" } },
-    { "id": "mineral", "kg": 0.3, "label": { "en": "Mineral mixture", "kn": "ಖನಿಜ ಮಿಶ್ರಣ" } },
+    {
+      "id": "maize_grits",
+      "kg": 5,
+      "label": {
+        "en": "Maize grits",
+        "kn": "ಮೆಕ್ಕೆಜೋಳ ನುಚ್ಚು"
+      }
+    },
+    {
+      "id": "groundnut_cake",
+      "kg": 4.5,
+      "label": {
+        "en": "Groundnut cake",
+        "kn": "ಕಡಲೆಕಾಯಿ ಹಿಂಡಿ"
+      }
+    },
+    {
+      "id": "mineral",
+      "kg": 0.3,
+      "label": {
+        "en": "Mineral mixture",
+        "kn": "ಖನಿಜ ಮಿಶ್ರಣ"
+      }
+    },
     {
       "id": "gram_husk_or_bran",
       "kg": 0.2,
-      "label": { "en": "Gram husk or bran (unclear)" },
+      "label": {
+        "en": "Gram husk or bran (unclear)"
+      },
       "status": "unconfirmed"
     },
-    { "id": "jaggery", "kg": 0.1, "label": { "en": "Jaggery", "kn": "ಬೆಲ್ಲ" } },
-    { "id": "salt", "kg": 0.1, "label": { "en": "Salt", "kn": "ಉಪ್ಪು" } }
+    {
+      "id": "jaggery",
+      "kg": 0.1,
+      "label": {
+        "en": "Jaggery",
+        "kn": "ಬೆಲ್ಲ"
+      }
+    },
+    {
+      "id": "salt",
+      "kg": 0.1,
+      "label": {
+        "en": "Salt",
+        "kn": "ಉಪ್ಪು"
+      }
+    }
   ],
   "starter_note": {
     "en": "Start day 10–11, dry, 30 min after morning milk; water 250–500 ml lukewarm from day 11 afternoon; no silage for 3 months"
   },
-  "growth_targets": { "0–3m": "0.5–0.75 kg/day", "3–6m": "0.75–1 kg/day" }
+  "growth_targets_kg_per_day": {
+    "0–3m": "0.5–0.75",
+    "3–6m": "0.75–1"
+  }
 }

@@ -1,47 +1,105 @@
 {
   "heat_cycle_days": "18–21",
   "heat_length_h": 24,
-  "ai_success": { "early_8h": 10, "middle_8h": 80, "late_8h": 10 },
-  "am_pm_rule": { "en": "Seen morning → AI evening; seen evening → AI next morning" },
+  "ai_success": {
+    "early_8h": 10,
+    "middle_8h": 80,
+    "late_8h": 10
+  },
+  "am_pm_rule": {
+    "en": "Seen morning → AI evening; seen evening → AI next morning"
+  },
   "heifer_min_weight_kg": {
     "hf_cross": 250,
     "jersey_cross": 220,
     "hallikar": 180,
     "amrit_mahal": 180
   },
-  "heifer_rule": { "en": "Skip first heat; breed from second heat, about 13–15 months" },
+  "heifer_rule": {
+    "en": "Skip first heat; breed from second heat, about 13–15 months"
+  },
   "ai_after_calving_days": "45–90",
   "gestation_days": 283,
   "dry_off_after_ai_days": 228,
-  "dry_off": { "en": "7.5 months after successful AI; ~60 dry days" },
+  "dry_off": {
+    "en": "7.5 months after successful AI; ~60 dry days"
+  },
   "sexed_semen": {
     "female_pct": 92,
-    "use_in": { "en": "Last 8 h of heat" },
-    "only_if": { "en": "Weight > 350 kg, calvings 2–5" },
+    "use_in": {
+      "en": "Last 8 h of heat"
+    },
+    "only_if": {
+      "en": "Weight > 350 kg, calvings 2–5"
+    },
     "min_weight_kg": 350,
     "calvings": "2–5"
   },
   "heat_signs": [
-    { "en": "Stands when mounted" },
-    { "en": "Clear mucus" },
-    { "en": "Mounts others" },
-    { "en": "Eats less" },
-    { "en": "Restless" },
-    { "en": "Swollen vulva" }
+    {
+      "en": "Stands when mounted"
+    },
+    {
+      "en": "Clear mucus"
+    },
+    {
+      "en": "Mounts others"
+    },
+    {
+      "en": "Eats less"
+    },
+    {
+      "en": "Restless"
+    },
+    {
+      "en": "Swollen vulva"
+    }
   ],
   "repeat_breeding_causes": [
-    { "en": "Wrong AI time" },
-    { "en": "Mineral shortage (low magnesium)" },
-    { "en": "Retained placenta" },
-    { "en": "Uterine infection" },
-    { "en": "No deworming" },
-    { "en": "Poor feeding" }
+    {
+      "en": "Wrong AI time"
+    },
+    {
+      "en": "Mineral shortage (low magnesium)"
+    },
+    {
+      "en": "Retained placenta"
+    },
+    {
+      "en": "Uterine infection"
+    },
+    {
+      "en": "No deworming"
+    },
+    {
+      "en": "Poor feeding"
+    }
   ],
   "lactation": [
-    { "days": "0–10", "phase": "colostrum" },
-    { "days": "11–115", "phase": "early", "milk": "peak 25–28" },
-    { "days": "116–215", "phase": "mid", "milk": "18–20" },
-    { "days": "215–345", "phase": "late", "milk": "10–13 → 5" },
-    { "days": "345–405", "phase": "dry", "milk": "0" }
+    {
+      "days": "0–10",
+      "phase": "colostrum"
+    },
+    {
+      "days": "11–115",
+      "phase": "early",
+      "milk": "25–28",
+      "peak": true
+    },
+    {
+      "days": "116–215",
+      "phase": "mid",
+      "milk": "18–20"
+    },
+    {
+      "days": "215–345",
+      "phase": "late",
+      "milk": "10–13 → 5"
+    },
+    {
+      "days": "345–405",
+      "phase": "dry",
+      "milk": "0"
+    }
   ]
 }

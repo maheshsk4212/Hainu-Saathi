@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.0 – Phase 2: Help + Learn (2026-12-04)
+
+- Help hub with call buttons on top; contacts with tap-to-call, long-press or button to copy,
+  WhatsApp for Indian mobile numbers only, and email links. "My vet" comes from Settings.
+- Remedies list (search) and detail. Every remedy screen shows the first-aid disclaimer and the 1962 / my-vet
+  buttons; emergency remedies say "call the vet now" first.
+- Symptom checker: tap signs → diseases ranked by matching signs (then share of signs, then seriousness).
+  Any emergency in the results shows a red call box. Picked signs stay in the URL, so Back keeps them.
+- Disease screen: emergency diseases open on a full call-vet screen; signs and first aid are one tap further.
+- Vaccine and deworming schedule with "unconfirmed" badges.
+- Learn: 12 sections built from content, search across English and Kannada, bookmarks, steps mode with
+  checkboxes (remembered), setup path saved on the phone, and an SVG shed cross-section with tappable dimensions.
+- Content: a few English text fields wrapped so they can get Kannada (shed roof, oil-cake names, lactation milk,
+  calf growth targets). No numbers changed.
+
 ## 0.1.0 – Phase 1: Foundation (2026-12-04)
 
 - Vite + React 18 + TypeScript + Tailwind + vite-plugin-pwa (Workbox precache) + i18next + Dexie + Zustand.

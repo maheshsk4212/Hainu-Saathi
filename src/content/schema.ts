@@ -53,7 +53,14 @@ export const tmrSchema = z.object({
   stages: z.object({ early: stageRation, mid: stageRation, late: stageRation, dry: stageRation }),
   heifer: z.record(z.string(), heiferRation),
   rules: z.array(L),
-  oil_cakes: z.record(z.string(), z.string()),
+  oil_cakes: z.array(
+    z.object({
+      id: z.string(),
+      label: L,
+      protein: z.string().optional(),
+      avoid: z.literal(true).optional(),
+    }),
+  ),
   concentrate_kg_per_L_milk: num,
   summer_months: z.array(z.number().int().min(1).max(12)),
   summer_note: L,
@@ -74,7 +81,7 @@ export const calfSchema = z.object({
   }),
   starter_recipe_10kg: z.array(z.object({ id: z.string(), kg: num, label: L, status })),
   starter_note: L,
-  growth_targets: z.record(z.string(), z.string()),
+  growth_targets_kg_per_day: z.record(z.string(), range),
 })
 
 export const dryingOffSchema = z.object({
@@ -113,7 +120,14 @@ export const breedingSchema = z.object({
   }),
   heat_signs: z.array(L),
   repeat_breeding_causes: z.array(L),
-  lactation: z.array(z.object({ days: range, phase: z.string(), milk: z.string().optional() })),
+  lactation: z.array(
+    z.object({
+      days: range,
+      phase: z.enum(['colostrum', 'early', 'mid', 'late', 'dry']),
+      milk: z.string().optional(),
+      peak: z.literal(true).optional(),
+    }),
+  ),
 })
 
 export const cowSelectionSchema = z.object({
@@ -135,7 +149,7 @@ export const shedSchema = z.object({
   parts: z.record(z.string(), L),
   total_width_ft: num,
   floor: L,
-  roof: z.object({ poles_ft: z.string(), ridge_ft: num, eaves_ft: num, sheets: z.string() }),
+  roof: z.object({ poles_ft: L, ridge_ft: num, eaves_ft: num, sheets: L }),
   neck_rail_ft: z.string(),
   orientation: L,
   paddock_sqft_per_cow: z.object({ ideal: num, minimum: num }),

@@ -17,7 +17,13 @@ describe('UI strings', () => {
   it('no empty strings', () => {
     for (const v of [...values(en), ...values(kn)]) expect(v.trim()).not.toBe('')
   })
-  it('Kannada strings are actually Kannada (except the language toggle label)', () => {
+  it('Kannada strings are actually Kannada (except symbols like % and ₹, and the toggle label)', () => {
+    const enFlat = Object.fromEntries(
+      keys(en).map((k) => [
+        k,
+        k.split('.').reduce<unknown>((o, p) => (o as Record<string, unknown>)[p], en),
+      ]),
+    )
     const flat = Object.fromEntries(
       keys(kn).map((k) => [
         k,
@@ -25,7 +31,8 @@ describe('UI strings', () => {
       ]),
     )
     for (const [k, v] of Object.entries(flat)) {
-      if (k === 'header.otherLanguage') continue
+      if (k === 'header.otherLanguage' || (v === enFlat[k] && !/[a-z]{2}/i.test(String(v))))
+        continue
       expect(v, k).toMatch(/[ಀ-೿]/)
     }
   })

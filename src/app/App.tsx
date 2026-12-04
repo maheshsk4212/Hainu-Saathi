@@ -5,6 +5,13 @@ import { HerdPage } from '../features/herd/HerdPage'
 import { ToolsPage } from '../features/tools/ToolsPage'
 import { LearnPage } from '../features/learn/LearnPage'
 import { HelpPage } from '../features/help/HelpPage'
+import { ContactsPage } from '../features/help/ContactsPage'
+import { RemediesPage } from '../features/help/RemediesPage'
+import { RemedyDetailPage } from '../features/help/RemedyDetailPage'
+import { SymptomCheckerPage } from '../features/help/SymptomCheckerPage'
+import { DiseasePage } from '../features/help/DiseasePage'
+import { VaccinesPage } from '../features/help/VaccinesPage'
+import { LearnSectionPage } from '../features/learn/LearnSectionPage'
 import { SettingsPage } from '../features/settings/SettingsPage'
 import { useText } from '../lib/i18n'
 import { buttonClass } from '../components/Button'
@@ -29,7 +36,14 @@ export function AppRoutes() {
         <Route path="herd" element={<HerdPage />} />
         <Route path="tools" element={<ToolsPage />} />
         <Route path="learn" element={<LearnPage />} />
+        <Route path="learn/:id" element={<LearnSectionPage />} />
         <Route path="help" element={<HelpPage />} />
+        <Route path="help/symptoms" element={<SymptomCheckerPage />} />
+        <Route path="help/diseases/:id" element={<DiseasePage />} />
+        <Route path="help/remedies" element={<RemediesPage />} />
+        <Route path="help/remedies/:id" element={<RemedyDetailPage />} />
+        <Route path="help/vaccines" element={<VaccinesPage />} />
+        <Route path="help/contacts" element={<ContactsPage />} />
         <Route path="settings" element={<SettingsPage />} />
         <Route path="*" element={<NotFound />} />
       </Route>
