@@ -247,7 +247,15 @@
       "depth": "Depth {{v}} in",
       "slope": "Slope {{v}} in",
       "mat": "Rubber mat {{v}}",
-      "kerb": "Kerb {{v}} ft high"
+      "kerb": "Kerb {{v}} ft high",
+      "planTitle": "Shed from above",
+      "planHelp": "Two pole bays ({{bays}} × {{bay}} ft). Cows face the manger in the middle.",
+      "north": "North – paddock",
+      "south": "South – paddock",
+      "east": "E",
+      "west": "W",
+      "pole": "Pole",
+      "planNote": "Cows are drawn on {{mat}} mats as a guide. Ask your trainer how much space each cow needs along the manger."
     },
     "sections": {
       "setup_path": "Setup path",
@@ -628,7 +636,10 @@
       "history": "History",
       "noEvents": "Nothing recorded yet.",
       "deleteEvent": "Delete record",
-      "deleteEventConfirm": "Delete this {{event}} record and its tasks?"
+      "deleteEventConfirm": "Delete this {{event}} record and its tasks?",
+      "milkChart": "Milk",
+      "milkChartSub": "Litres a day, last 60 days",
+      "milkChartMore": "Record milk on more days to see a chart."
     }
   },
   "events": {
@@ -725,6 +736,18 @@
       "title_other": "Hainu Saathi: {{count}} tasks today",
       "more_one": "and {{count}} more",
       "more_other": "and {{count}} more"
+    },
+    "actions": {
+      "title": "Quick actions",
+      "tmr": "Feed (TMR)",
+      "heatAi": "Heat → AI time"
+    },
+    "milk": {
+      "title": "Milk – whole herd",
+      "today": "Litres today",
+      "avg": "Average a day (L)",
+      "week": "Last 7 days (L)",
+      "record": "Record milk"
     }
   },
   "onboarding": {
@@ -786,5 +809,70 @@
     "markFixed": "Fixed",
     "delete": "Delete note",
     "deleteConfirm": "Delete this note?"
+  },
+  "charts": {
+    "showTable": "See the numbers as a table",
+    "tapHint": "Tap a bar to read its value.",
+    "tmr": {
+      "card": "Feed at a glance",
+      "title": "Feed per cow per day, by stage",
+      "others": "Minerals and small items",
+      "days": "days {{days}} after calving",
+      "costDay": "Cost: {{rs}} per cow per day",
+      "openTool": "Work it out for my cows"
+    },
+    "fodder": {
+      "card": "Fodder crops at a glance",
+      "title": "Yield per acre per year",
+      "protein": "protein {{cp}}",
+      "unit": "t/acre",
+      "noYield": "No yield figure – grown for protein",
+      "legend": "Dark part = lower figure, light part = upper figure."
+    },
+    "lactation": {
+      "card": "Milk through the year",
+      "title": "Milk per day across one lactation",
+      "peak": "Peak",
+      "axis": "Days after calving",
+      "days": "Days {{days}} after calving",
+      "milk": "Milk: {{milk}} L a day",
+      "colostrum": "Colostrum – for the calf",
+      "noMilk": "No milking – dry period",
+      "feedCost": "Feed: {{rs}} per cow per day"
+    },
+    "ai": {
+      "card": "When AI works best",
+      "title": "AI success by time in heat",
+      "window": "{{from}}–{{to}} h"
+    },
+    "cowYear": {
+      "card": "From AI to calving",
+      "title": "Days counted from the day of AI",
+      "ai": "AI done",
+      "day": "Day {{d}}",
+      "nextAi": "After calving, next AI in {{days}} days."
+    },
+    "calf": {
+      "card": "Calf feeding by age",
+      "age": "Age in days along the bottom. Tap a bar to read it.",
+      "milk": "Milk (L a day)",
+      "starter": "Calf starter (g a day)",
+      "grass": "Grass (g a day)"
+    },
+    "costs": {
+      "card": "Money: cost and profit",
+      "title": "Where the money goes – one cow, 405 days, {{L}} L milk",
+      "perL": "Cost of 1 L",
+      "price": "Milk price",
+      "margin": "Left per litre",
+      "others": "Medicine, insurance, AI, other"
+    },
+    "drying": {
+      "card": "Drying off – 15 days",
+      "title": "Three stages",
+      "d1": "Days 1–7",
+      "d1Text": "cut oil cake and maize step by step, give more dry fodder",
+      "feedTitle": "Feed in days 1–7, step by step (kg per cow per day)"
+    }
   }
 }

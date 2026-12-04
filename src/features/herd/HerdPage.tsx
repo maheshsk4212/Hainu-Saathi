@@ -1,4 +1,5 @@
-import { Plus, Search, Users } from 'lucide-react'
+import { Plus, Search } from 'lucide-react'
+import { CowPicture } from '../../components/art/CowArt'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { buttonClass } from '../../components/Button'
@@ -46,7 +47,7 @@ export function HerdPage() {
 
       {animals.length === 0 ? (
         <Card className="flex flex-col items-center gap-3 py-8 text-center">
-          <Users aria-hidden size={48} className="text-primary-text" />
+          <CowPicture size={140} />
           <p className="font-semibold">{t('herd.empty')}</p>
           <p className="text-text-muted">{t('herd.emptyHelp')}</p>
           <Link to="/herd/new" className={buttonClass('primary')}>

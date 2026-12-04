@@ -14,10 +14,9 @@ import { useText } from '../../lib/i18n'
 import { useAppStore } from '../../lib/store'
 import { useAllEvents, useAnimals, useOpenTasks } from '../herd/useHerd'
 import { HeatCountdown } from './HeatCountdown'
+import { HerdMilkCard, QuickActions } from './QuickActions'
 import { bucketTasks, seasonalBanners } from './rules'
 import { TaskCard } from './TaskCard'
-
-const QUICK = ['heat', 'calving', 'milk', 'vaccine'] as const
 
 /** Short rules from content, one a day. */
 function tipOfTheDay(today: Date): L {
@@ -127,6 +126,8 @@ export function TodayPage() {
         <HeatCountdown key={h.id} event={h} animal={a} now={now} />
       ))}
 
+      <QuickActions hasAnimals={animals.length > 0} />
+
       {b.overdue.length > 0 && (
         <Section title={t('today.overdueTitle', { count: b.overdue.length })}>
           <ul className="flex flex-col gap-2">
@@ -161,21 +162,7 @@ export function TodayPage() {
         )}
       </Section>
 
-      {animals.length > 0 && (
-        <Section title={t('today.quick')}>
-          <div className="grid grid-cols-2 gap-2">
-            {QUICK.map((type) => (
-              <Link
-                key={type}
-                to={`/herd/log/${type}`}
-                className={buttonClass('secondary', 'w-full px-2 text-center')}
-              >
-                {t(`events.type.${type}`)}
-              </Link>
-            ))}
-          </div>
-        </Section>
-      )}
+      <HerdMilkCard events={[...events.values()].flat()} today={now} />
 
       {b.soon.length > 0 && (
         <Section title={t('today.soonTitle')}>
@@ -190,12 +177,6 @@ export function TodayPage() {
       )}
 
       {(mode === 'planning' || animals.length === 0) && <SetupProgressCard />}
-
-      {animals.length === 0 && (
-        <Link to="/herd/new" className={buttonClass('primary', 'w-full')}>
-          {t('herd.addFirst')}
-        </Link>
-      )}
 
       <Card>
         <CardTitle>{t('today.tip')}</CardTitle>

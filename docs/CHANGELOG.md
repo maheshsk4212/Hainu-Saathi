@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased – pictures, charts, quick actions (2026-12-04)
+
+- **Today:** quick-action tiles at the top (heat, AI, calving, milk, treatment, vaccine, add animal, TMR, heat → AI
+  timer) and a whole-herd milk card (today, daily average, last 7 days chart).
+- **Cow page:** milk line chart for the last 60 days; tap a dot to read it.
+- **Learn charts** (numbers from content; the table stays one tap away): feed by stage (stacked bars, tap a stage for
+  each feed and ₹/day), fodder crops with pictures and yield bars, milk across a lactation, AI success by hour of heat,
+  AI → calving timeline, calf feeding by age, where the money goes (cost/L, price, left per litre), drying-off stages.
+- **Shed:** new top view (two pole bays, cows on mats facing the manger, N/S paddocks) and cows drawn to scale in the
+  cross-section. Space per cow along the manger is open question 26.
+- **Pictures:** original drawings of feeds and fodder crops (TMR tables, legends, fodder list) and a cow on the empty
+  herd screen. All offline SVG, no downloads.
+- Chart colours checked with a colour-blind validator in light and dark mode.
+
 ## 0.5.0 – Phase 5: Polish + field test (2026-12-04)
 
 - Kannada for all 438 content strings that were missing (drafted by Claude; `docs/missing-kn.md` is now empty).

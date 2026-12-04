@@ -54,3 +54,5 @@ in `src/content/` without the farmer/trainer's answer.
     add-animal form ask for the last calving date?
 25. **Herd routines start date** – CMT every 15 days and tick spray (weekly ×4, then every 14 days) are counted from
     the day the app was first used, as the spec gives no start day.
+26. **Space per cow along the manger** – Learn → Shed → "Shed from above" draws cows on the 4×6 ft mats, about
+    4 ft apart. The notes give no stall width per cow. How many feet of manger per cow (crossbred / desi)?

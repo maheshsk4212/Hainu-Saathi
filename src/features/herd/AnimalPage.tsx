@@ -3,6 +3,8 @@ import { Link, useParams } from 'react-router-dom'
 import { buttonClass } from '../../components/Button'
 import { Card, CardTitle } from '../../components/Card'
 import { PageHeader } from '../../components/PageHeader'
+import { LineChart } from '../../components/charts'
+import type { FarmEvent } from '../../db/db'
 import { deleteEvent } from '../../db/herd'
 import { fmtDate, fmtNum } from '../../lib/format'
 import { ageMonths, calvingsCount, daysInMilk, openHeat, pregnancy, stageOf } from '../../lib/herd'
@@ -36,6 +38,46 @@ function logTypesFor(sex: 'female' | 'male', status: string) {
     )
   if (status === 'heifer') return LOGGABLE.filter((x) => !['dry_off', 'milk'].includes(x))
   return LOGGABLE
+}
+
+/** Milk per day for one cow (AM + PM records), last 60 days, as a line. */
+function CowMilkChart({ events, now }: { events: FarmEvent[]; now: Date }) {
+  const { t, lang } = useText()
+  const from = now.getTime() - 60 * 86_400_000
+  const byDay = new Map<string, number>()
+  for (const e of events) {
+    if (e.type !== 'milk' || new Date(e.date).getTime() < from) continue
+    const day = e.date.slice(0, 10)
+    byDay.set(day, (byDay.get(day) ?? 0) + (Number(e.data.am) || 0) + (Number(e.data.pm) || 0))
+  }
+  const points = [...byDay.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([day, y]) => {
+      const d = new Date(`${day}T00:00:00`)
+      return { x: Math.round(d.getTime() / 86_400_000), y, label: fmtDate(d, lang, 'EEE d MMM') }
+    })
+  if (!points.length) return null
+  const first = points[0]
+  const last = points[points.length - 1]
+  return (
+    <Card>
+      <CardTitle>{t('herd.detail.milkChart')}</CardTitle>
+      {points.length > 1 ? (
+        <LineChart
+          points={points}
+          unit={t('units.L')}
+          title={t('herd.detail.milkChartSub')}
+          xLabels={[first.label, last.label]}
+        />
+      ) : (
+        <p>
+          {last.label}: <span className="num text-number font-bold">{fmtNum(last.y, 1)}</span>{' '}
+          {t('units.L')}
+          <span className="block text-text-muted">{t('herd.detail.milkChartMore')}</span>
+        </p>
+      )}
+    </Card>
+  )
 }
 
 export function AnimalPage() {
@@ -128,6 +170,8 @@ export function AnimalPage() {
           </dl>
         </Card>
       )}
+
+      <CowMilkChart events={events} now={now} />
 
       {animal.status !== 'sold' && animal.status !== 'dead' && (
         <Card>

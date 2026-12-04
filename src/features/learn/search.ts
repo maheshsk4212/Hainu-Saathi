@@ -29,6 +29,8 @@ function blockLines(b: Block): Cell[] {
       return content.setup_path.steps.flatMap((s) => [s.title, ...s.tasks])
     case 'shed':
       return Object.values(content.shed.parts)
+    case 'chart':
+      return []
   }
 }
 

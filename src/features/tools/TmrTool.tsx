@@ -6,6 +6,7 @@ import { PageHeader } from '../../components/PageHeader'
 import { HeroResult, ResultTable } from '../../components/Result'
 import { Segmented } from '../../components/Segmented'
 import { content } from '../../content'
+import { FeedArt } from '../../components/art/FeedArt'
 import { IngredientKey } from '../../content/schema'
 import {
   concentrateCheck,
@@ -119,7 +120,10 @@ export function TmrTool() {
             t('tools.tmr.cost'),
           ]}
           rows={plan.rows.map((r) => [
-            tl(content.tmr.ingredients[r.id]),
+            <span key={r.id} className="flex items-center gap-2">
+              <FeedArt id={r.id} size={32} />
+              {tl(content.tmr.ingredients[r.id])}
+            </span>,
             fmtNum(r.kgPerCow),
             fmtNum(r.kgGroup),
             fmtRs(r.costGroup),

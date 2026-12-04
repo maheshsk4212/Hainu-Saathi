@@ -35,10 +35,7 @@ describe('phase 4: herd and today', () => {
   it('Today with no animals shows the empty state and the add button', async () => {
     renderAt('/')
     expect(await screen.findByText(en.today.empty, { exact: false })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: en.herd.addFirst })).toHaveAttribute(
-      'href',
-      '/herd/new',
-    )
+    expect(screen.getByRole('link', { name: en.herd.add })).toHaveAttribute('href', '/herd/new')
   })
 
   it('first run shows onboarding; skip goes to Today', async () => {

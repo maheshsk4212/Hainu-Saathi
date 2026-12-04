@@ -5,7 +5,9 @@ import { ListLink } from '../../components/ListLink'
 import { useAppStore } from '../../lib/store'
 import type { Block } from './sections'
 import { SetupSteps } from './SetupSteps'
-import { ShedDiagram } from './ShedDiagram'
+import { ChartBlock } from './Infographics'
+import { ShedDiagram, ShedPlan } from './ShedDiagram'
+import { FeedArt } from '../../components/art/FeedArt'
 import { useTxt } from './useTxt'
 
 function StepsBlock({
@@ -106,7 +108,12 @@ export function BlockView({ b, checkable }: { b: Block; checkable: boolean }) {
     case 'setup':
       return <SetupSteps id={b.id} />
     case 'shed':
-      return <ShedDiagram id={b.id} />
+      return (
+        <>
+          <ShedPlan id={`${b.id}_plan`} />
+          <ShedDiagram id={b.id} />
+        </>
+      )
     case 'list':
       return (
         <Card id={b.id} className="scroll-mt-24">
@@ -150,52 +157,72 @@ export function BlockView({ b, checkable }: { b: Block; checkable: boolean }) {
           </dl>
         </Card>
       )
-    case 'table':
+    case 'chart':
+      return <ChartBlock id={b.id} chart={b.chart} />
+    case 'table': {
+      const table = (
+        <div className="-mx-4 overflow-x-auto px-4">
+          <table className="w-full min-w-max border-collapse text-left">
+            <thead>
+              <tr>
+                {b.columns.map((col, i) => (
+                  <th
+                    key={i}
+                    scope="col"
+                    className="border-b-2 border-border px-2 py-2 font-bold text-text-muted first:pl-0"
+                  >
+                    {txt(col)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {b.rows.map((r, i) => (
+                <tr key={i} className="border-b border-border">
+                  {r.cells.map((cell, j) =>
+                    j === 0 ? (
+                      <th key={j} scope="row" className="py-2 pr-2 text-left font-semibold">
+                        <span className="flex items-center gap-2">
+                          {r.art && <FeedArt id={r.art} size={32} />}
+                          <span>
+                            {txt(cell)} <StatusBadge status={r.status} />
+                          </span>
+                        </span>
+                      </th>
+                    ) : (
+                      <td
+                        key={j}
+                        className={`px-2 py-2 ${typeof cell === 'object' ? '' : 'text-[18px] font-semibold tabular-nums'}`}
+                      >
+                        {txt(cell)}
+                      </td>
+                    ),
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
       return (
         <Card id={b.id} className="scroll-mt-24">
           <CardTitle>
             {txt(b.title)} <StatusBadge status={b.status} />
           </CardTitle>
           {b.unitNote && <p className="mb-2 text-text-muted">{txt(b.unitNote)}</p>}
-          <div className="-mx-4 overflow-x-auto px-4">
-            <table className="w-full min-w-max border-collapse text-left">
-              <thead>
-                <tr>
-                  {b.columns.map((col, i) => (
-                    <th
-                      key={i}
-                      scope="col"
-                      className="border-b-2 border-border px-2 py-2 font-bold text-text-muted first:pl-0"
-                    >
-                      {txt(col)}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {b.rows.map((r, i) => (
-                  <tr key={i} className="border-b border-border">
-                    {r.cells.map((cell, j) =>
-                      j === 0 ? (
-                        <th key={j} scope="row" className="py-2 pr-2 text-left font-semibold">
-                          {txt(cell)} <StatusBadge status={r.status} />
-                        </th>
-                      ) : (
-                        <td
-                          key={j}
-                          className={`px-2 py-2 ${typeof cell === 'object' ? '' : 'text-[18px] font-semibold tabular-nums'}`}
-                        >
-                          {txt(cell)}
-                        </td>
-                      ),
-                    )}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          {b.collapsed ? (
+            <details>
+              <summary className="flex min-h-tap cursor-pointer items-center font-semibold text-primary-text">
+                {t('charts.showTable')}
+              </summary>
+              {table}
+            </details>
+          ) : (
+            table
+          )}
         </Card>
       )
+    }
     case 'text': {
       const border =
         b.tone === 'danger'

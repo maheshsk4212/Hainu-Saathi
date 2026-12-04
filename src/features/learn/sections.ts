@@ -41,10 +41,13 @@ export type Block =
       id: string
       title: Txt
       columns: Cell[]
-      rows: { cells: Cell[]; status?: string }[]
+      rows: { cells: Cell[]; status?: string; art?: string }[]
       status?: string
       unitNote?: Txt
+      /** A chart above shows the same numbers; keep the table one tap away. */
+      collapsed?: boolean
     }
+  | { kind: 'chart'; id: string; chart: ChartId }
   | { kind: 'text'; id: string; title?: Txt; text: Txt; tone?: 'warn' | 'danger'; status?: string }
   | { kind: 'setup'; id: string }
   | { kind: 'shed'; id: string }
@@ -65,6 +68,9 @@ export type SectionId =
   | 'side_income'
   | 'glossary'
 
+export type ChartId =
+  'tmr' | 'fodder' | 'lactation' | 'ai_timing' | 'cow_year' | 'calf' | 'costs' | 'drying'
+
 export type Section = { id: SectionId; title: Txt; blocks: Block[] }
 
 const k = (key: string, vars?: Record<string, string | number>): Txt => ({ key, vars })
@@ -77,9 +83,11 @@ function feeding(): Block[] {
   const heiferAges = Object.keys(c.tmr.heifer)
   const heiferKeys = [...new Set(heiferAges.flatMap((a) => Object.keys(c.tmr.heifer[a])))]
   return [
+    { kind: 'chart', id: 'tmr_chart', chart: 'tmr' },
     {
       kind: 'table',
       id: 'tmr_stages',
+      collapsed: true,
       title: k('learn.blocks.tmrByStage'),
       columns: [k('learn.cols.item'), ...stages.map((s) => k(`stages.${s}`))],
       unitNote: k('learn.perCowPerDayKg'),
@@ -88,6 +96,7 @@ function feeding(): Block[] {
         { cells: [k('learn.cols.milkL'), ...stages.map((s) => c.tmr.stages[s].milkL)] },
         ...IngredientKey.options.map((i) => ({
           cells: [ingredient(i), ...stages.map((s) => c.tmr.stages[s][i])],
+          art: i,
         })),
         {
           cells: [
@@ -104,6 +113,7 @@ function feeding(): Block[] {
       columns: [k('learn.cols.item'), k('learn.cols.rsPerKg')],
       rows: IngredientKey.options.map((i) => ({
         cells: [ingredient(i), `₹${c.tmr.prices_rs_per_kg[i]}`],
+        art: i,
       })),
     },
     { kind: 'text', id: 'summer', text: c.tmr.summer_note, tone: 'warn' },
@@ -115,6 +125,7 @@ function feeding(): Block[] {
       unitNote: k('learn.perAnimalPerDayKg'),
       rows: heiferKeys.map((key) => ({
         cells: [ingredient(key), ...heiferAges.map((a) => c.tmr.heifer[a][key] ?? '–')],
+        art: key,
       })),
     },
     { kind: 'list', id: 'feeding_rules', title: k('learn.blocks.rules'), items: c.tmr.rules },
@@ -197,9 +208,11 @@ function fodder(): Block[] {
   const f = c.fodder
   const tree = f.varieties.find((v) => v.items)
   return [
+    { kind: 'chart', id: 'fodder_chart', chart: 'fodder' },
     {
       kind: 'table',
       id: 'varieties',
+      collapsed: true,
       title: k('learn.blocks.varieties'),
       columns: [
         k('learn.cols.variety'),
@@ -327,9 +340,11 @@ function calves(): Block[] {
       title: k('learn.blocks.firstHours'),
       items: cf.first_hours,
     },
+    { kind: 'chart', id: 'calf_chart', chart: 'calf' },
     {
       kind: 'table',
       id: 'calf_plan',
+      collapsed: true,
       title: k('learn.blocks.calfPlan'),
       columns: [
         k('learn.cols.ageDays'),
@@ -396,6 +411,7 @@ function breeding(): Block[] {
         { label: k('learn.labels.aiLate'), value: b.ai_success.late_8h, unit: 'pct' },
       ],
     },
+    { kind: 'chart', id: 'ai_timing_chart', chart: 'ai_timing' },
     {
       kind: 'text',
       id: 'am_pm',
@@ -424,6 +440,7 @@ function breeding(): Block[] {
         { label: k('learn.labels.dryOff'), value: b.dry_off },
       ],
     },
+    { kind: 'chart', id: 'cow_year_chart', chart: 'cow_year' },
     {
       kind: 'facts',
       id: 'sexed',
@@ -441,9 +458,11 @@ function breeding(): Block[] {
       items: b.repeat_breeding_causes,
       tone: 'bad',
     },
+    { kind: 'chart', id: 'lactation_chart', chart: 'lactation' },
     {
       kind: 'table',
       id: 'lactation',
+      collapsed: true,
       title: k('learn.blocks.lactation'),
       columns: [k('learn.cols.phase'), k('learn.cols.days'), k('learn.cols.milkLDay')],
       rows: b.lactation.map((l) => ({
@@ -492,6 +511,7 @@ function milking(): Block[] {
       rows: Object.entries(m.cmt.scores).map(([score, meaning]) => ({ cells: [score, meaning] })),
     },
     { kind: 'text', id: 'dry_when', title: k('learn.blocks.dryingOff'), text: d.when },
+    { kind: 'chart', id: 'drying_chart', chart: 'drying' },
     {
       kind: 'table',
       id: 'dry_feed',
@@ -503,9 +523,9 @@ function milking(): Block[] {
       ],
       unitNote: k('learn.perCowPerDayKg'),
       rows: [
-        { cells: [ingredient('oil_cake'), ...d.days_1_7.oil_cake] },
-        { cells: [ingredient('maize_grits'), ...d.days_1_7.maize_grits] },
-        { cells: [ingredient('dry'), ...d.days_1_7.dry_fodder] },
+        { cells: [ingredient('oil_cake'), ...d.days_1_7.oil_cake], art: 'oil_cake' },
+        { cells: [ingredient('maize_grits'), ...d.days_1_7.maize_grits], art: 'maize_grits' },
+        { cells: [ingredient('dry'), ...d.days_1_7.dry_fodder], art: 'dry' },
       ],
     },
     {
@@ -577,6 +597,7 @@ function setup(): Block[] {
       rows: cs.checks.map((x) => ({ cells: [x.label, x.good, x.bad ?? '–'] })),
     },
     { kind: 'steps', id: 'before_buying', title: k('learn.blocks.beforeBuying'), items: cs.also },
+    { kind: 'chart', id: 'costs_chart', chart: 'costs' },
     {
       kind: 'facts',
       id: 'economics',

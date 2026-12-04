@@ -24,6 +24,13 @@ export const tokens = {
     'border-input': '#7A7F72', // field outlines, ≥3:1 on surface (WCAG 1.4.11)
     text: '#1A1A1A',
     'text-muted': '#5F6358',
+    // Chart series (checked with the dataviz palette validator: CVD + normal-vision separation).
+    'series-1': '#F2A600', // dry fodder / straw
+    'series-2': '#257DE0', // silage
+    'series-3': '#008A17', // green fodder
+    'series-4': '#6A4CE2', // maize grits
+    'series-5': '#F47230', // oil cake
+    'series-other': '#9AA092', // minerals and small items
   },
   dark: {
     primary: '#2E7D32',
@@ -43,6 +50,12 @@ export const tokens = {
     'border-input': '#8A9180',
     text: '#EEF0EA',
     'text-muted': '#B3B8AA',
+    'series-1': '#D28E05',
+    'series-2': '#338CED',
+    'series-3': '#0AAC23',
+    'series-4': '#9887EF',
+    'series-5': '#E76624',
+    'series-other': '#6F7568',
   },
   /** Outdoors in bright sun: black on white, darker greens and borders, no greys below 10:1. */
   sunlight: {
@@ -63,6 +76,12 @@ export const tokens = {
     'border-input': '#000000',
     text: '#000000',
     'text-muted': '#2B2E27',
+    'series-1': '#F2A600',
+    'series-2': '#257DE0',
+    'series-3': '#008A17',
+    'series-4': '#6A4CE2',
+    'series-5': '#F47230',
+    'series-other': '#7A7F72',
   },
 } as const
 
