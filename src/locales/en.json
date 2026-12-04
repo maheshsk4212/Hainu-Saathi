@@ -41,7 +41,8 @@
     "notFound": "Page not found",
     "goToday": "Go to Today",
     "back": "Back",
-    "noResults": "Nothing found"
+    "noResults": "Nothing found",
+    "no": "No"
   },
   "disclaimer": {
     "title": "Important"
@@ -399,6 +400,143 @@
       "milkPerCycle": "Milk in the cycle",
       "cop": "Cost to make 1 L",
       "trainerPrice": "Milk price in trainer's sums"
+    }
+  },
+  "tools": {
+    "cows": "Number of cows",
+    "resetPrices": "Back to default prices",
+    "comingWithHerd": "Comes with the Herd screen",
+    "tmr": {
+      "title": "Feed (TMR) calculator",
+      "sub": "How much of each feed, and the cost",
+      "stage": "Milking stage",
+      "stageInfo": "Days {{days}} after calving · about {{milk}} L milk a day",
+      "milkPerCow": "Milk per cow per day (optional)",
+      "costPerCowDay": "Cost per cow per day",
+      "groupDay": "All cows: {{cost}} a day ({{kg}} kg feed)",
+      "groupMonth": "All cows: {{cost}} a month ({{days}} days)",
+      "concentrateTitle": "Concentrate check",
+      "concentrateRule": "Oil cake + maize should be about {{kg}} kg per litre of milk.",
+      "concentrateResult": "This ration gives {{fed}} kg; this milk needs about {{needed}} kg.",
+      "concentrateLow": "About {{kg}} kg short. Check the stage, or ask your trainer.",
+      "forGroup": "Feed for {{count}} cows, per day",
+      "kgPerCow": "kg/cow",
+      "kgTotal": "kg total",
+      "cost": "Cost",
+      "editPrices": "Change prices"
+    },
+    "calf": {
+      "title": "Calf feeding",
+      "sub": "Today's milk and starter by age",
+      "birth": "Date of birth",
+      "sex": "Calf",
+      "female": "Female",
+      "male": "Male",
+      "crossbred": "Crossbred (HF or Jersey)?",
+      "weight": "Weight (optional)",
+      "future": "The birth date is in the future.",
+      "age": "Age",
+      "planStarts": "Feeding plan starts on day {{day}} ({{date}}). Until then: colostrum and milk, no limit.",
+      "today": "Milk today (day {{age}})",
+      "litresAmPm": "L morning + evening",
+      "nextChange": "Next change: {{date}} (day {{day}})",
+      "lastStage": "Last stage of the milk plan (to day {{day}}).",
+      "perDay": "Per feed / day",
+      "planEnded": "The {{day}}-day milk plan is over.",
+      "heiferRation": "Heifer ration, {{age}} (kg per day)",
+      "whiteboard": "Whiteboard rule",
+      "lPerDay": "L/day",
+      "rulesDiffer": "The two rules from training don't agree. Ask your trainer which to use.",
+      "health": "Health jobs, last week and next 30 days",
+      "healthNote": "Confirm vaccine dates with your vet."
+    },
+    "weight": {
+      "title": "Weight without a scale",
+      "sub": "Measure with a tape",
+      "diagram": "Where to measure: L along the body, G around the chest",
+      "lengthHelp": "body length: point of the shoulder to the pin bone",
+      "girthHelp": "heart girth: tape around the chest, just behind the front legs",
+      "length": "Body length L (inches)",
+      "girth": "Heart girth G (inches)",
+      "result": "Estimated weight",
+      "range": "Between {{low}} and {{high}} kg (± {{pm}} kg)",
+      "saveTitle": "Save to an animal",
+      "noAnimals": "No animals yet. Add them in",
+      "animal": "Animal",
+      "save": "Save weight"
+    },
+    "heat_ai": {
+      "title": "Heat → AI timer",
+      "sub": "Best time for AI"
+    },
+    "silage": {
+      "title": "Silage size",
+      "sub": "Tonnes needed and pit size",
+      "months": "Months to store for",
+      "kgPerCow": "Silage per cow per day",
+      "needed": "Silage needed",
+      "tonnes": "tonnes",
+      "volume": "Space: {{cuft}} cubic feet (pressed {{density}} kg per cu ft)",
+      "exampleSizes": "Example sizes",
+      "width": "Width",
+      "height": "Height",
+      "length": "Length",
+      "sugarTitle": "Sugar source for {{t}} t",
+      "option": "Choose one"
+    },
+    "cost_per_litre": {
+      "title": "Cost per litre",
+      "sub": "Monthly cost, profit and history",
+      "month": "Month",
+      "animals": "Animals",
+      "milkL": "Milk sold in the month",
+      "tmrKg": "TMR fed",
+      "tmrCost": "TMR cost",
+      "calfCost": "Calf cost",
+      "otherCost": "Other costs (labour, vet, power…)",
+      "revenue": "Money from milk",
+      "useMilkPrice": "Fill: milk × {{price}}",
+      "result": "Cost to make 1 litre",
+      "band": {
+        "green": "Below the trainer's {{benchmark}} – good",
+        "amber": "Just above the trainer's {{benchmark}} – watch it",
+        "red": "Well above the trainer's {{benchmark}} – check feed costs"
+      },
+      "totals": "Total cost {{cost}} · Profit {{profit}}",
+      "save": "Save {{month}}",
+      "history": "Last {{n}} months"
+    },
+    "drying_off": {
+      "title": "Drying off plan",
+      "sub": "15 days, day by day",
+      "from": "Start from",
+      "startDate": "Start date",
+      "aiDate": "AI date",
+      "startFromAi": "Start = AI + {{days}} days = {{date}}",
+      "dayByDay": "Day by day",
+      "kind": {
+        "feed_cut": "Cut oil cake and maize step by step; more dry fodder (table above)",
+        "milk_once": "Milk once, in the morning",
+        "milk": "Milk today",
+        "no_milk": "No milking today",
+        "low_feed": "Low feed"
+      },
+      "afterTitle": "After day 15 (until {{date}})"
+    },
+    "fodder": {
+      "title": "Fodder land",
+      "sub": "Acres, slips and cutting dates",
+      "planted": "Planting date",
+      "acresNeeded": "Fodder land needed",
+      "acres": "acres",
+      "rule": "Trainer's rule: about {{n}} cows per acre of fodder.",
+      "enough": "You have {{have}} acres – enough.",
+      "short": "You have {{have}} acres – {{short}} acres short.",
+      "slips": "Napier slips to plant",
+      "cuts": "Cutting dates",
+      "cutN": "Cut {{n}}",
+      "yield": "Green fodder per year",
+      "tPerYear": "tonnes a year"
     }
   }
 }

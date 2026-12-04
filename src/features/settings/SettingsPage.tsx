@@ -5,6 +5,7 @@ import { format } from 'date-fns'
 import { Button } from '../../components/Button'
 import { Card, CardTitle } from '../../components/Card'
 import { NumberStepper } from '../../components/NumberStepper'
+import { Segmented } from '../../components/Segmented'
 import { TextField } from '../../components/TextField'
 import { content, CONTENT_VERSION } from '../../content'
 import { saveFarm, type Farm } from '../../db/db'
@@ -19,41 +20,6 @@ import { useText } from '../../lib/i18n'
 import { isValidPhone } from '../../lib/phone'
 import { useAppStore, type Lang, type Theme } from '../../lib/store'
 import { useFarmRecord } from '../../lib/useFarm'
-
-function Segmented<T extends string>({
-  label,
-  value,
-  options,
-  onChange,
-}: {
-  label: string
-  value: T
-  options: { value: T; label: string }[]
-  onChange: (v: T) => void
-}) {
-  return (
-    <fieldset>
-      <legend className="mb-1 font-semibold">{label}</legend>
-      <div className="flex gap-2">
-        {options.map((o) => (
-          <button
-            key={o.value}
-            type="button"
-            aria-pressed={value === o.value}
-            onClick={() => onChange(o.value)}
-            className={`min-h-tap flex-1 rounded-button border-2 px-2 font-semibold ${
-              value === o.value
-                ? 'border-primary-dark bg-primary-dark text-on-primary'
-                : 'border-border bg-surface text-text'
-            }`}
-          >
-            {o.label}
-          </button>
-        ))}
-      </div>
-    </fieldset>
-  )
-}
 
 function Status({ children, tone }: { children: ReactNode; tone: 'ok' | 'error' }) {
   return (

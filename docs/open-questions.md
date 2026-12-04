@@ -30,3 +30,15 @@ in `src/content/` without the farmer/trainer's answer.
 16. **Glossary** – the spec points to the Kannada–English glossary in the notes doc (≈75 terms), which was not
     provided. `glossary.json` is empty until it is.
 17. **Contact "Shivaprasad (fellowship)"** – the name was unclear in the notes; marked unconfirmed.
+
+## Found while building phase 3
+
+18. **Concentrate rule vs the ration table** – the rule says oil cake + maize ≈ 0.4 kg per litre of milk, but the
+    early-stage ration gives 9 kg for 25–26 L (rule: 10–10.4 kg), mid gives 7 kg for 18–20 L (rule: 7.2–8 kg).
+    The TMR calculator shows the gap when a milk figure is entered. Which should the farmer follow?
+19. **Calf deworming days** – the calving rule says first deworming at day 7; the age rule says every 15 days from
+    birth to 3 months (days 15, 30, 45, 60, 75). The app shows both, so doses fall on day 7 and day 15. Is that right,
+    or should it be day 7, then every 15 days after that (22, 37, …)?
+20. **FMD booster** – `vaccines.json` says a booster 1 month after the first dose; the spec's task rules don't list it.
+    The calf planner includes it (at 5 months). Confirm with the vet.
+21. **Days per month** – the TMR monthly cost and silage sizer use 30 days per month (from the spec's formula).

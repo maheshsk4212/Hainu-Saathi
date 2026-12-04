@@ -21,8 +21,12 @@ import contacts from './contacts.json'
 import setup_path from './setup_path.json'
 import economics from './economics.json'
 import glossary from './glossary.json'
+import tools from './tools.json'
+import task_rules from './task_rules.json'
 
 export const rawContent = {
+  tools,
+  task_rules,
   app,
   tmr,
   calf,

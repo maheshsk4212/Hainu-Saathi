@@ -309,7 +309,70 @@ export const glossarySchema = z.object({
   terms: z.array(z.object({ kn: z.string(), en: z.string(), meaning: L.optional() })),
 })
 
+const duration = z
+  .object({ h: num.optional(), d: num.optional(), m: num.optional() })
+  .refine((o) => Object.keys(o).length > 0, 'empty duration')
+export type Duration = z.infer<typeof duration>
+
+export const toolsSchema = z.object({
+  days_per_month: num,
+  weight: z.object({ divisor: num, plus_minus_kg: num }),
+  silage_sizer: z.object({ example_widths_ft: z.array(num).min(1), example_height_ft: num }),
+  cost_per_litre: z.object({ amber_within_pct: num, history_months: num }),
+})
+
+const eventRule = z.object({
+  id: z.string(),
+  title: L,
+  due: duration,
+  due_to: duration.optional(),
+  for: z.literal('calf').optional(),
+  note: L.optional(),
+  escalate: L.optional(),
+})
+const ageRule = z.object({
+  id: z.string(),
+  title: L,
+  every: duration.optional(),
+  from: duration.optional(),
+  to: duration.optional(),
+  at: duration.optional(),
+  at_to: duration.optional(),
+  once: z.literal(true).optional(),
+  then_every: duration.optional(),
+  sex: z.enum(['female', 'male']).optional(),
+  crossbred_only: z.literal(true).optional(),
+  note: L.optional(),
+  status,
+})
+export type AgeRule = z.infer<typeof ageRule>
+
+export const taskRulesSchema = z.object({
+  calving: z.array(eventRule),
+  ai: z.array(eventRule),
+  animal_age: z.array(ageRule),
+  herd: z.array(
+    z.object({
+      id: z.string(),
+      title: L,
+      every: duration,
+      for_count: num.optional(),
+      then_every: duration.optional(),
+    }),
+  ),
+  seasonal: z.array(
+    z.object({
+      id: z.string(),
+      months: z.array(z.number().int().min(1).max(12)),
+      banner: L.optional(),
+      task: L.optional(),
+    }),
+  ),
+})
+
 export const contentSchemas = {
+  tools: toolsSchema,
+  task_rules: taskRulesSchema,
   app: appSchema,
   tmr: tmrSchema,
   calf: calfSchema,

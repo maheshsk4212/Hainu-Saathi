@@ -1,0 +1,15 @@
+{
+  "days_per_month": 30,
+  "weight": {
+    "divisor": 660,
+    "plus_minus_kg": 20
+  },
+  "silage_sizer": {
+    "example_widths_ft": [8, 9, 10],
+    "example_height_ft": 6
+  },
+  "cost_per_litre": {
+    "amber_within_pct": 10,
+    "history_months": 12
+  }
+}

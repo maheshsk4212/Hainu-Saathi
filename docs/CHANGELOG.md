@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0 – Phase 3: Tools (2026-12-04)
+
+- Seven calculators, all formulas in `src/lib/formulas.ts` with unit tests (incl. the spec's three test cases):
+  TMR (stage, cows, editable prices, concentrate check, summer banner), calf feeding (plan by age, both milk rules
+  marked unconfirmed, health jobs for the last week and next 30 days), weight by tape (± 20 kg, save to an animal),
+  silage sizer (tonnes, volume, bunker/pit, example sizes, sugar source), fodder land (acres, slips, cutting dates),
+  drying-off plan (15 days with dates, call-vet alert on day 15), cost per litre (green/amber/red vs ₹29.22,
+  saved months, last-12-months history).
+- New content: `tools.json` (constants from the spec's formulas) and `task_rules.json` (the spec's task rules,
+  used by the calf planner now and the rules engine in phase 4).
+- Calculator inputs are remembered between visits. Every number input uses the big −/+ stepper.
+
 ## 0.2.0 – Phase 2: Help + Learn (2026-12-04)
 
 - Help hub with call buttons on top; contacts with tap-to-call, long-press or button to copy,

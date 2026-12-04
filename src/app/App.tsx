@@ -11,6 +11,7 @@ import { RemedyDetailPage } from '../features/help/RemedyDetailPage'
 import { SymptomCheckerPage } from '../features/help/SymptomCheckerPage'
 import { DiseasePage } from '../features/help/DiseasePage'
 import { VaccinesPage } from '../features/help/VaccinesPage'
+import { ToolPage } from '../features/tools/ToolPage'
 import { LearnSectionPage } from '../features/learn/LearnSectionPage'
 import { SettingsPage } from '../features/settings/SettingsPage'
 import { useText } from '../lib/i18n'
@@ -35,6 +36,7 @@ export function AppRoutes() {
         <Route index element={<TodayPage />} />
         <Route path="herd" element={<HerdPage />} />
         <Route path="tools" element={<ToolsPage />} />
+        <Route path="tools/:id" element={<ToolPage />} />
         <Route path="learn" element={<LearnPage />} />
         <Route path="learn/:id" element={<LearnSectionPage />} />
         <Route path="help" element={<HelpPage />} />

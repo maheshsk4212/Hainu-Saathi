@@ -1,0 +1,304 @@
+{
+  "calving": [
+    {
+      "id": "navel",
+      "title": {
+        "en": "Tie & iodine navel cord"
+      },
+      "due": {
+        "h": 0
+      }
+    },
+    {
+      "id": "colostrum",
+      "title": {
+        "en": "Feed colostrum"
+      },
+      "due": {
+        "h": 0
+      },
+      "note": {
+        "en": "Within 30 minutes"
+      }
+    },
+    {
+      "id": "partial_milking",
+      "title": {
+        "en": "Milk cow only 75–80%"
+      },
+      "due": {
+        "d": 0
+      },
+      "due_to": {
+        "d": 3
+      }
+    },
+    {
+      "id": "placenta",
+      "title": {
+        "en": "Check placenta dropped"
+      },
+      "due": {
+        "h": 12
+      },
+      "escalate": {
+        "en": "Call vet if not out by 24 h"
+      }
+    },
+    {
+      "id": "watch_heat",
+      "title": {
+        "en": "Watch for heat"
+      },
+      "due": {
+        "d": 45
+      }
+    },
+    {
+      "id": "ai_window_closes",
+      "title": {
+        "en": "AI window closes"
+      },
+      "due": {
+        "d": 90
+      }
+    },
+    {
+      "id": "calf_first_deworm",
+      "for": "calf",
+      "title": {
+        "en": "First deworming"
+      },
+      "due": {
+        "d": 7
+      }
+    },
+    {
+      "id": "calf_disbudding",
+      "for": "calf",
+      "title": {
+        "en": "Disbudding by vet"
+      },
+      "due": {
+        "d": 10
+      }
+    },
+    {
+      "id": "calf_starter",
+      "for": "calf",
+      "title": {
+        "en": "Start calf starter"
+      },
+      "due": {
+        "d": 10
+      }
+    }
+  ],
+  "ai": [
+    {
+      "id": "repeat_heat",
+      "title": {
+        "en": "Watch for repeat heat"
+      },
+      "due": {
+        "d": 18
+      },
+      "due_to": {
+        "d": 21
+      }
+    },
+    {
+      "id": "pregnancy_check",
+      "title": {
+        "en": "Pregnancy check"
+      },
+      "due": {
+        "d": 60
+      }
+    },
+    {
+      "id": "start_drying_off",
+      "title": {
+        "en": "Start drying off"
+      },
+      "due": {
+        "d": 228
+      }
+    },
+    {
+      "id": "expected_calving",
+      "title": {
+        "en": "Expected calving"
+      },
+      "due": {
+        "d": 283
+      }
+    }
+  ],
+  "animal_age": [
+    {
+      "id": "deworm_calf",
+      "title": {
+        "en": "Deworm calf"
+      },
+      "every": {
+        "d": 15
+      },
+      "from": {
+        "m": 0
+      },
+      "to": {
+        "m": 3
+      }
+    },
+    {
+      "id": "deworm_young",
+      "title": {
+        "en": "Deworm"
+      },
+      "every": {
+        "m": 1
+      },
+      "from": {
+        "m": 3
+      },
+      "to": {
+        "m": 6
+      }
+    },
+    {
+      "id": "deworm_adult",
+      "title": {
+        "en": "Deworm"
+      },
+      "every": {
+        "m": 3
+      },
+      "from": {
+        "m": 6
+      },
+      "status": "unconfirmed"
+    },
+    {
+      "id": "brucellosis",
+      "title": {
+        "en": "Brucellosis vaccine (female)"
+      },
+      "at": {
+        "m": 4
+      },
+      "at_to": {
+        "m": 8
+      },
+      "once": true,
+      "sex": "female"
+    },
+    {
+      "id": "fmd",
+      "title": {
+        "en": "FMD vaccine"
+      },
+      "at": {
+        "m": 4
+      },
+      "then_every": {
+        "m": 6
+      }
+    },
+    {
+      "id": "fmd_booster",
+      "title": {
+        "en": "FMD booster"
+      },
+      "at": {
+        "m": 5
+      },
+      "once": true,
+      "note": {
+        "en": "1 month after the first FMD dose"
+      }
+    },
+    {
+      "id": "hs_bq",
+      "title": {
+        "en": "HS + BQ vaccine (TrioVac)"
+      },
+      "at": {
+        "m": 4
+      },
+      "at_to": {
+        "m": 6
+      },
+      "then_every": {
+        "m": 12
+      },
+      "note": {
+        "en": "Before monsoon (Apr–May)"
+      },
+      "status": "unconfirmed"
+    },
+    {
+      "id": "lsd",
+      "title": {
+        "en": "Lumpy skin vaccine"
+      },
+      "every": {
+        "m": 12
+      },
+      "from": {
+        "m": 4
+      }
+    },
+    {
+      "id": "theileriosis",
+      "title": {
+        "en": "Theileriosis vaccine (crossbred)"
+      },
+      "at": {
+        "m": 3
+      },
+      "once": true,
+      "crossbred_only": true
+    }
+  ],
+  "herd": [
+    {
+      "id": "cmt",
+      "title": {
+        "en": "CMT mastitis test"
+      },
+      "every": {
+        "d": 15
+      }
+    },
+    {
+      "id": "tick_spray",
+      "title": {
+        "en": "Tick spray"
+      },
+      "every": {
+        "d": 7
+      },
+      "for_count": 4,
+      "then_every": {
+        "d": 14
+      }
+    }
+  ],
+  "seasonal": [
+    {
+      "id": "summer_feed",
+      "months": [3, 4, 5],
+      "banner": {
+        "en": "Hot months: feed TMR twice a day; run sprinklers/fans 11 AM–4 PM"
+      }
+    },
+    {
+      "id": "hs_before_monsoon",
+      "months": [4, 5],
+      "task": {
+        "en": "HS vaccine before monsoon"
+      }
+    }
+  ]
+}
