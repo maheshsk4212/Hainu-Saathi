@@ -1,9 +1,10 @@
-import { Download, Upload, WifiOff } from 'lucide-react'
+import { Download, NotebookPen, Smartphone, Upload, WifiOff } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
 import { format } from 'date-fns'
 import { Button } from '../../components/Button'
 import { Card, CardTitle } from '../../components/Card'
+import { ListLink } from '../../components/ListLink'
 import { NumberStepper } from '../../components/NumberStepper'
 import { Segmented } from '../../components/Segmented'
 import { TextField } from '../../components/TextField'
@@ -264,16 +265,20 @@ export function SettingsPage() {
               { value: 'en', label: 'English' },
             ]}
           />
-          <Segmented<Theme>
-            label={t('settings.theme')}
-            value={theme}
-            onChange={setTheme}
-            options={[
-              { value: 'system', label: t('settings.themeSystem') },
-              { value: 'light', label: t('settings.themeLight') },
-              { value: 'dark', label: t('settings.themeDark') },
-            ]}
-          />
+          <div>
+            <Segmented<Theme>
+              label={t('settings.theme')}
+              value={theme}
+              onChange={setTheme}
+              options={[
+                { value: 'system', label: t('settings.themeSystem') },
+                { value: 'light', label: t('settings.themeLight') },
+                { value: 'dark', label: t('settings.themeDark') },
+                { value: 'sunlight', label: t('settings.themeSunlight') },
+              ]}
+            />
+            <p className="mt-1 text-text-muted">{t('settings.themeHelp')}</p>
+          </div>
           <Segmented<Mode>
             label={t('settings.mode')}
             value={mode}
@@ -288,6 +293,14 @@ export function SettingsPage() {
 
       {farm && <FarmForm key={restores} farm={farm} />}
       <NotificationsCard />
+      <ListLink to="/settings/notes" icon={<NotebookPen aria-hidden size={28} />}>
+        <span className="block font-bold">{t('notes.title')}</span>
+        <span className="block text-text-muted">{t('notes.sub')}</span>
+      </ListLink>
+      <ListLink to="/help/install" icon={<Smartphone aria-hidden size={28} />}>
+        <span className="block font-bold">{t('install.title')}</span>
+        <span className="block text-text-muted">{t('help.install.sub')}</span>
+      </ListLink>
       <BackupCard onRestored={() => setRestores((n) => n + 1)} />
 
       <Card>

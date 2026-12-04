@@ -4,165 +4,407 @@
   "diseases": [
     {
       "id": "mastitis",
-      "name": { "en": "Mastitis", "kn": "ಕೆಚ್ಚಲು ಬಾವು" },
+      "name": {
+        "en": "Mastitis",
+        "kn": "ಕೆಚ್ಚಲು ಬಾವು"
+      },
       "signs": [
-        { "en": "Clots or watery milk" },
-        { "en": "Hot, hard, swollen quarter" },
-        { "en": "Less milk" }
+        {
+          "en": "Clots or watery milk",
+          "kn": "ಹಾಲಿನಲ್ಲಿ ಗಂಟು ಅಥವಾ ನೀರಿನಂತೆ ಹಾಲು"
+        },
+        {
+          "en": "Hot, hard, swollen quarter",
+          "kn": "ಬಿಸಿ, ಗಟ್ಟಿ, ಊದಿದ ಮೊಲೆ ಭಾಗ"
+        },
+        {
+          "en": "Less milk",
+          "kn": "ಹಾಲು ಕಡಿಮೆ"
+        }
       ],
       "severity": "moderate",
       "remedies": ["R8", "R9"],
-      "vet_if": { "en": "No better in 2–3 days, or fever" }
+      "vet_if": {
+        "en": "No better in 2–3 days, or fever",
+        "kn": "2–3 ದಿನದಲ್ಲಿ ಗುಣವಾಗದಿದ್ದರೆ, ಅಥವಾ ಜ್ವರ ಇದ್ದರೆ"
+      }
     },
     {
       "id": "milk_fever",
-      "name": { "en": "Milk fever" },
+      "name": {
+        "en": "Milk fever",
+        "kn": "ಹಾಲು ಜ್ವರ"
+      },
       "signs": [
-        { "en": "Within 2–3 days of calving" },
-        { "en": "Wobbly" },
-        { "en": "Cold ears" },
-        { "en": "Lies down, cannot rise" }
+        {
+          "en": "Within 2–3 days of calving",
+          "kn": "ಕರು ಹಾಕಿದ 2–3 ದಿನದೊಳಗೆ"
+        },
+        {
+          "en": "Wobbly",
+          "kn": "ತೂರಾಡುತ್ತದೆ"
+        },
+        {
+          "en": "Cold ears",
+          "kn": "ಕಿವಿ ತಣ್ಣಗಿರುತ್ತದೆ"
+        },
+        {
+          "en": "Lies down, cannot rise",
+          "kn": "ಮಲಗುತ್ತದೆ, ಏಳಲು ಆಗುವುದಿಲ್ಲ"
+        }
       ],
       "severity": "emergency",
-      "action": { "en": "Call vet for IV calcium now" }
+      "action": {
+        "en": "Call vet for IV calcium now",
+        "kn": "ಈಗಲೇ ಪಶುವೈದ್ಯರನ್ನು ಕರೆದು ಸಿರೆಗೆ ಕ್ಯಾಲ್ಸಿಯಂ ಕೊಡಿಸಿ"
+      }
     },
     {
       "id": "fmd",
-      "name": { "en": "Foot and mouth disease (FMD)", "kn": "ಕಾಲು-ಬಾಯಿ ಜ್ವರ" },
+      "name": {
+        "en": "Foot and mouth disease (FMD)",
+        "kn": "ಕಾಲು-ಬಾಯಿ ಜ್ವರ"
+      },
       "signs": [
-        { "en": "Fever > 102.5 °F" },
-        { "en": "Mouth and hoof blisters" },
-        { "en": "Drooling" },
-        { "en": "Limping" }
+        {
+          "en": "Fever > 102.5 °F",
+          "kn": "ಜ್ವರ > 102.5 °F"
+        },
+        {
+          "en": "Mouth and hoof blisters",
+          "kn": "ಬಾಯಿ ಮತ್ತು ಗೊರಸಿನಲ್ಲಿ ಗುಳ್ಳೆಗಳು"
+        },
+        {
+          "en": "Drooling",
+          "kn": "ಜೊಲ್ಲು ಸುರಿಸುತ್ತದೆ"
+        },
+        {
+          "en": "Limping",
+          "kn": "ಕುಂಟುತ್ತದೆ"
+        }
       ],
       "severity": "high",
       "action": {
-        "en": "Isolate, separate handler, disinfect with potassium permanganate, call vet"
+        "en": "Isolate, separate handler, disinfect with potassium permanganate, call vet",
+        "kn": "ಪ್ರತ್ಯೇಕಿಸಿ, ಬೇರೆ ವ್ಯಕ್ತಿ ನೋಡಿಕೊಳ್ಳಲಿ, ಪೊಟ್ಯಾಸಿಯಂ ಪರ್ಮಾಂಗನೇಟ್‌ನಿಂದ ಸೋಂಕು ನಿವಾರಿಸಿ, ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ"
       },
       "remedies": ["R1", "R2"]
     },
     {
       "id": "hs",
-      "name": { "en": "Haemorrhagic septicaemia (HS)", "kn": "ಗಂಟಲು ಬೇನೆ" },
+      "name": {
+        "en": "Haemorrhagic septicaemia (HS)",
+        "kn": "ಗಂಟಲು ಬೇನೆ"
+      },
       "signs": [
-        { "en": "High fever" },
-        { "en": "Swollen throat" },
-        { "en": "Tongue out" },
-        { "en": "Hard breathing" },
-        { "en": "Stops chewing cud" }
+        {
+          "en": "High fever",
+          "kn": "ತೀವ್ರ ಜ್ವರ"
+        },
+        {
+          "en": "Swollen throat",
+          "kn": "ಗಂಟಲು ಊದಿದೆ"
+        },
+        {
+          "en": "Tongue out",
+          "kn": "ನಾಲಿಗೆ ಹೊರಗೆ"
+        },
+        {
+          "en": "Hard breathing",
+          "kn": "ಉಸಿರಾಟ ಕಷ್ಟ"
+        },
+        {
+          "en": "Stops chewing cud",
+          "kn": "ಮೆಲುಕು ಹಾಕುವುದು ನಿಲ್ಲಿಸುತ್ತದೆ"
+        }
       ],
       "severity": "emergency"
     },
     {
       "id": "bq",
-      "name": { "en": "Black quarter (BQ)", "kn": "ಚಪ್ಪೆ ರೋಗ" },
+      "name": {
+        "en": "Black quarter (BQ)",
+        "kn": "ಚಪ್ಪೆ ರೋಗ"
+      },
       "signs": [
-        { "en": "Young cattle" },
-        { "en": "Hot swelling on thigh or shoulder" },
-        { "en": "Crackles when pressed" },
-        { "en": "Lame" }
+        {
+          "en": "Young cattle",
+          "kn": "ಎಳೆಯ ಜಾನುವಾರು"
+        },
+        {
+          "en": "Hot swelling on thigh or shoulder",
+          "kn": "ತೊಡೆ ಅಥವಾ ಭುಜದಲ್ಲಿ ಬಿಸಿ ಊತ"
+        },
+        {
+          "en": "Crackles when pressed",
+          "kn": "ಒತ್ತಿದಾಗ ಚಟಚಟ ಶಬ್ದ"
+        },
+        {
+          "en": "Lame",
+          "kn": "ಕುಂಟು"
+        }
       ],
       "severity": "emergency"
     },
     {
       "id": "lsd",
-      "name": { "en": "Lumpy skin disease", "kn": "ಚರ್ಮ ಗಂಟು ರೋಗ" },
+      "name": {
+        "en": "Lumpy skin disease",
+        "kn": "ಚರ್ಮ ಗಂಟು ರೋಗ"
+      },
       "signs": [
-        { "en": "Fever" },
-        { "en": "Round skin lumps" },
-        { "en": "Hair stands up a day before" },
-        { "en": "Swollen legs" }
+        {
+          "en": "Fever",
+          "kn": "ಜ್ವರ"
+        },
+        {
+          "en": "Round skin lumps",
+          "kn": "ಚರ್ಮದ ಮೇಲೆ ದುಂಡು ಗಂಟುಗಳು"
+        },
+        {
+          "en": "Hair stands up a day before",
+          "kn": "ಒಂದು ದಿನ ಮೊದಲು ಕೂದಲು ನಿಮಿರುತ್ತದೆ"
+        },
+        {
+          "en": "Swollen legs",
+          "kn": "ಕಾಲು ಊದಿದೆ"
+        }
       ],
       "severity": "high",
-      "action": { "en": "Isolate, control flies, call vet" },
+      "action": {
+        "en": "Isolate, control flies, call vet",
+        "kn": "ಪ್ರತ್ಯೇಕಿಸಿ, ನೊಣ ನಿಯಂತ್ರಿಸಿ, ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ"
+      },
       "remedies": ["R3", "R4"]
     },
     {
       "id": "theileriosis",
-      "name": { "en": "Theileriosis" },
+      "name": {
+        "en": "Theileriosis",
+        "kn": "ಥೈಲೇರಿಯೋಸಿಸ್"
+      },
       "signs": [
-        { "en": "Crossbred" },
-        { "en": "High fever" },
-        { "en": "Swollen glands" },
-        { "en": "Eats less" },
-        { "en": "Dark dung" }
+        {
+          "en": "Crossbred",
+          "kn": "ಮಿಶ್ರತಳಿ"
+        },
+        {
+          "en": "High fever",
+          "kn": "ತೀವ್ರ ಜ್ವರ"
+        },
+        {
+          "en": "Swollen glands",
+          "kn": "ಗ್ರಂಥಿಗಳು ಊದಿವೆ"
+        },
+        {
+          "en": "Eats less",
+          "kn": "ಕಡಿಮೆ ತಿನ್ನುತ್ತದೆ"
+        },
+        {
+          "en": "Dark dung",
+          "kn": "ಕಪ್ಪು ಸಗಣಿ"
+        }
       ],
       "severity": "high"
     },
     {
       "id": "babesiosis",
-      "name": { "en": "Babesiosis" },
-      "signs": [{ "en": "Coffee-coloured urine" }, { "en": "Yellow eyes" }],
+      "name": {
+        "en": "Babesiosis",
+        "kn": "ಬೆಬೆಸಿಯೋಸಿಸ್ (ಕೆಂಪು ಮೂತ್ರ ರೋಗ)"
+      },
+      "signs": [
+        {
+          "en": "Coffee-coloured urine",
+          "kn": "ಕಾಫಿ ಬಣ್ಣದ ಮೂತ್ರ"
+        },
+        {
+          "en": "Yellow eyes",
+          "kn": "ಹಳದಿ ಕಣ್ಣು"
+        }
+      ],
       "severity": "high"
     },
     {
       "id": "anaplasmosis",
-      "name": { "en": "Anaplasmosis" },
-      "signs": [{ "en": "Circling" }, { "en": "Paddling legs" }],
+      "name": {
+        "en": "Anaplasmosis",
+        "kn": "ಅನಾಪ್ಲಾಸ್ಮೋಸಿಸ್"
+      },
+      "signs": [
+        {
+          "en": "Circling",
+          "kn": "ಸುತ್ತು ಹಾಕುತ್ತದೆ"
+        },
+        {
+          "en": "Paddling legs",
+          "kn": "ಕಾಲು ಬಡಿಯುತ್ತದೆ"
+        }
+      ],
       "severity": "high"
     },
     {
       "id": "bloat",
-      "name": { "en": "Bloat" },
-      "signs": [{ "en": "Left side drum-swollen" }, { "en": "Breathing trouble" }],
+      "name": {
+        "en": "Bloat",
+        "kn": "ಹೊಟ್ಟೆ ಉಬ್ಬರ"
+      },
+      "signs": [
+        {
+          "en": "Left side drum-swollen",
+          "kn": "ಎಡ ಬದಿ ಡೋಲಿನಂತೆ ಊದಿದೆ"
+        },
+        {
+          "en": "Breathing trouble",
+          "kn": "ಉಸಿರಾಟದ ತೊಂದರೆ"
+        }
+      ],
       "severity": "emergency_if_severe",
       "remedies": ["R18"]
     },
     {
       "id": "ketosis",
-      "name": { "en": "Ketosis" },
+      "name": {
+        "en": "Ketosis",
+        "kn": "ಕೀಟೋಸಿಸ್"
+      },
       "signs": [
-        { "en": "Weeks after calving" },
-        { "en": "Off feed" },
-        { "en": "Milk drop" },
-        { "en": "Sweet breath" }
+        {
+          "en": "Weeks after calving",
+          "kn": "ಕರು ಹಾಕಿದ ಕೆಲವು ವಾರಗಳ ನಂತರ"
+        },
+        {
+          "en": "Off feed",
+          "kn": "ಆಹಾರ ಬಿಡುತ್ತದೆ"
+        },
+        {
+          "en": "Milk drop",
+          "kn": "ಹಾಲು ಕುಸಿತ"
+        },
+        {
+          "en": "Sweet breath",
+          "kn": "ಉಸಿರಿನಲ್ಲಿ ಸಿಹಿ ವಾಸನೆ"
+        }
       ],
       "severity": "high"
     },
     {
       "id": "calf_diarrhoea",
-      "name": { "en": "Calf diarrhoea" },
-      "signs": [{ "en": "Watery dung" }, { "en": "Weak calf" }],
+      "name": {
+        "en": "Calf diarrhoea",
+        "kn": "ಕರುವಿನ ಭೇದಿ"
+      },
+      "signs": [
+        {
+          "en": "Watery dung",
+          "kn": "ನೀರಿನಂತಹ ಸಗಣಿ"
+        },
+        {
+          "en": "Weak calf",
+          "kn": "ಕರು ನಿತ್ರಾಣ"
+        }
+      ],
       "severity": "moderate",
       "remedies": ["R19"],
-      "vet_if": { "en": "Weak or not drinking" }
+      "vet_if": {
+        "en": "Weak or not drinking",
+        "kn": "ನಿತ್ರಾಣವಾಗಿದ್ದರೆ ಅಥವಾ ಕುಡಿಯದಿದ್ದರೆ"
+      }
     },
     {
       "id": "worms",
-      "name": { "en": "Worms" },
-      "signs": [{ "en": "Rough coat" }, { "en": "Pot belly" }, { "en": "Slow growth" }],
+      "name": {
+        "en": "Worms",
+        "kn": "ಜಂತು ಹುಳುಗಳು"
+      },
+      "signs": [
+        {
+          "en": "Rough coat",
+          "kn": "ಒರಟು ಚರ್ಮ/ಕೂದಲು"
+        },
+        {
+          "en": "Pot belly",
+          "kn": "ಡೊಳ್ಳು ಹೊಟ್ಟೆ"
+        },
+        {
+          "en": "Slow growth",
+          "kn": "ನಿಧಾನ ಬೆಳವಣಿಗೆ"
+        }
+      ],
       "severity": "low",
       "remedies": ["R20"]
     },
     {
       "id": "retained_placenta",
-      "name": { "en": "Retained placenta" },
-      "signs": [{ "en": "Afterbirth hanging > 12 h" }],
+      "name": {
+        "en": "Retained placenta",
+        "kn": "ಮಾಸು ಬೀಳದಿರುವುದು"
+      },
+      "signs": [
+        {
+          "en": "Afterbirth hanging > 12 h",
+          "kn": "ಮಾಸು 12 ಗಂಟೆಗಿಂತ ಹೆಚ್ಚು ನೇತಾಡುತ್ತಿದೆ"
+        }
+      ],
       "severity": "high",
       "remedies": ["R13"],
-      "vet_if": { "en": "Not out by 24 h, fever, bad smell" }
+      "vet_if": {
+        "en": "Not out by 24 h, fever, bad smell",
+        "kn": "24 ಗಂಟೆಯೊಳಗೆ ಬೀಳದಿದ್ದರೆ, ಜ್ವರ, ಕೆಟ್ಟ ವಾಸನೆ"
+      }
     },
     {
       "id": "brucellosis",
-      "name": { "en": "Brucellosis" },
-      "signs": [{ "en": "Abortion in the last 3 months" }],
+      "name": {
+        "en": "Brucellosis",
+        "kn": "ಬ್ರೂಸೆಲ್ಲೋಸಿಸ್ (ಕಂದು ರೋಗ)"
+      },
+      "signs": [
+        {
+          "en": "Abortion in the last 3 months",
+          "kn": "ಕೊನೆಯ 3 ತಿಂಗಳಲ್ಲಿ ಗರ್ಭಪಾತ"
+        }
+      ],
       "severity": "high",
-      "note": { "en": "Can infect people; wear gloves" }
+      "note": {
+        "en": "Can infect people; wear gloves",
+        "kn": "ಮನುಷ್ಯರಿಗೂ ಹರಡಬಹುದು; ಕೈಗವಸು ಧರಿಸಿ"
+      }
     },
     {
       "id": "prolapse",
-      "name": { "en": "Prolapse" },
-      "signs": [{ "en": "Uterus or vagina outside" }],
+      "name": {
+        "en": "Prolapse",
+        "kn": "ಗರ್ಭಕೋಶ ಹೊರಬರುವುದು"
+      },
+      "signs": [
+        {
+          "en": "Uterus or vagina outside",
+          "kn": "ಗರ್ಭಕೋಶ ಅಥವಾ ಯೋನಿ ಹೊರಗೆ ಬಂದಿದೆ"
+        }
+      ],
       "severity": "emergency",
       "remedies": ["R16"]
     },
     {
       "id": "poisoning",
-      "name": { "en": "Poisoning" },
+      "name": {
+        "en": "Poisoning",
+        "kn": "ವಿಷಬಾಧೆ"
+      },
       "signs": [
-        { "en": "Sudden collapse" },
-        { "en": "Drooling" },
-        { "en": "After spraying or mouldy feed" }
+        {
+          "en": "Sudden collapse",
+          "kn": "ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಕುಸಿಯುತ್ತದೆ"
+        },
+        {
+          "en": "Drooling",
+          "kn": "ಜೊಲ್ಲು ಸುರಿಸುತ್ತದೆ"
+        },
+        {
+          "en": "After spraying or mouldy feed",
+          "kn": "ಔಷಧಿ ಸಿಂಪಡಣೆ ಅಥವಾ ಬೂಸ್ಟ್ ಹಿಡಿದ ಆಹಾರದ ನಂತರ"
+        }
       ],
       "severity": "emergency",
       "remedies": ["R22"]

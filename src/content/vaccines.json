@@ -2,56 +2,135 @@
   "vaccines": [
     {
       "id": "fmd",
-      "disease": { "en": "FMD" },
-      "first": { "en": "4 months" },
-      "booster": { "en": "1 month later" },
-      "repeat": { "en": "Every 6 months" },
-      "note": { "en": "Free under NADCP" }
+      "disease": {
+        "en": "FMD",
+        "kn": "ಕಾಲುಬಾಯಿ ರೋಗ (FMD)"
+      },
+      "first": {
+        "en": "4 months",
+        "kn": "4 ತಿಂಗಳು"
+      },
+      "booster": {
+        "en": "1 month later",
+        "kn": "1 ತಿಂಗಳ ನಂತರ"
+      },
+      "repeat": {
+        "en": "Every 6 months",
+        "kn": "ಪ್ರತಿ 6 ತಿಂಗಳಿಗೆ"
+      },
+      "note": {
+        "en": "Free under NADCP",
+        "kn": "NADCP ಅಡಿ ಉಚಿತ"
+      }
     },
     {
       "id": "hs_bq",
-      "disease": { "en": "HS + BQ (TrioVac)" },
-      "first": { "en": "4–6 months" },
-      "repeat": { "en": "Yearly, before monsoon (Apr–May)" },
+      "disease": {
+        "en": "HS + BQ (TrioVac)",
+        "kn": "ಗಳಲೆ ರೋಗ + ಚಪ್ಪೆ ರೋಗ (TrioVac)"
+      },
+      "first": {
+        "en": "4–6 months",
+        "kn": "4–6 ತಿಂಗಳು"
+      },
+      "repeat": {
+        "en": "Yearly, before monsoon (Apr–May)",
+        "kn": "ವರ್ಷಕ್ಕೊಮ್ಮೆ, ಮಳೆಗಾಲದ ಮೊದಲು (ಏಪ್ರಿಲ್–ಮೇ)"
+      },
       "status": "unconfirmed",
-      "note": { "en": "Trainer says 4 months, NDDB says 6 months – ask your vet" }
+      "note": {
+        "en": "Trainer says 4 months, NDDB says 6 months – ask your vet",
+        "kn": "ತರಬೇತುದಾರರು 4 ತಿಂಗಳು ಎನ್ನುತ್ತಾರೆ, NDDB 6 ತಿಂಗಳು ಎನ್ನುತ್ತದೆ – ನಿಮ್ಮ ಪಶುವೈದ್ಯರನ್ನು ಕೇಳಿ"
+      }
     },
     {
       "id": "brucellosis",
-      "disease": { "en": "Brucellosis" },
-      "first": { "en": "Female calves 4–8 months" },
-      "repeat": { "en": "Once" },
-      "note": { "en": "Free under NADCP" }
+      "disease": {
+        "en": "Brucellosis",
+        "kn": "ಬ್ರೂಸೆಲ್ಲೋಸಿಸ್ (ಕಂದು ರೋಗ)"
+      },
+      "first": {
+        "en": "Female calves 4–8 months",
+        "kn": "ಹೆಣ್ಣು ಕರುಗಳಿಗೆ 4–8 ತಿಂಗಳು"
+      },
+      "repeat": {
+        "en": "Once",
+        "kn": "ಒಮ್ಮೆ ಮಾತ್ರ"
+      },
+      "note": {
+        "en": "Free under NADCP",
+        "kn": "NADCP ಅಡಿ ಉಚಿತ"
+      }
     },
     {
       "id": "theileriosis",
-      "disease": { "en": "Theileriosis" },
-      "first": { "en": "3 months, crossbred only" },
-      "repeat": { "en": "Once" }
+      "disease": {
+        "en": "Theileriosis",
+        "kn": "ಥೈಲೇರಿಯೋಸಿಸ್"
+      },
+      "first": {
+        "en": "3 months, crossbred only",
+        "kn": "3 ತಿಂಗಳು, ಮಿಶ್ರತಳಿಗೆ ಮಾತ್ರ"
+      },
+      "repeat": {
+        "en": "Once",
+        "kn": "ಒಮ್ಮೆ ಮಾತ್ರ"
+      }
     },
     {
       "id": "lsd",
-      "disease": { "en": "Lumpy skin (goat pox vaccine)" },
-      "first": { "en": "4 months" },
-      "repeat": { "en": "Yearly" }
+      "disease": {
+        "en": "Lumpy skin (goat pox vaccine)",
+        "kn": "ಚರ್ಮಗಂಟು ರೋಗ (ಆಡು ಸಿಡುಬು ಲಸಿಕೆ)"
+      },
+      "first": {
+        "en": "4 months",
+        "kn": "4 ತಿಂಗಳು"
+      },
+      "repeat": {
+        "en": "Yearly",
+        "kn": "ವರ್ಷಕ್ಕೊಮ್ಮೆ"
+      }
     },
     {
       "id": "anthrax",
-      "disease": { "en": "Anthrax" },
-      "first": { "en": "4 months" },
-      "repeat": { "en": "Yearly in affected areas" }
+      "disease": {
+        "en": "Anthrax",
+        "kn": "ಆಂಥ್ರಾಕ್ಸ್ (ನೆರಡಿ ರೋಗ)"
+      },
+      "first": {
+        "en": "4 months",
+        "kn": "4 ತಿಂಗಳು"
+      },
+      "repeat": {
+        "en": "Yearly in affected areas",
+        "kn": "ರೋಗ ಇರುವ ಪ್ರದೇಶಗಳಲ್ಲಿ ವರ್ಷಕ್ಕೊಮ್ಮೆ"
+      }
     }
   ],
   "deworming": {
-    "calf": { "en": "Day 7–15, then every 15 days to 3 months, monthly to 6 months" },
-    "adult": {
-      "text": { "en": "Every 3 months" },
-      "status": "unconfirmed",
-      "alt": { "en": "or 2–3 times a year" }
+    "calf": {
+      "en": "Day 7–15, then every 15 days to 3 months, monthly to 6 months",
+      "kn": "7–15ನೇ ದಿನ, ನಂತರ 3 ತಿಂಗಳವರೆಗೆ ಪ್ರತಿ 15 ದಿನಕ್ಕೆ, 6 ತಿಂಗಳವರೆಗೆ ತಿಂಗಳಿಗೊಮ್ಮೆ"
     },
-    "rule": { "en": "Change the drug each time" }
+    "adult": {
+      "text": {
+        "en": "Every 3 months",
+        "kn": "ಪ್ರತಿ 3 ತಿಂಗಳಿಗೆ"
+      },
+      "status": "unconfirmed",
+      "alt": {
+        "en": "or 2–3 times a year",
+        "kn": "ಅಥವಾ ವರ್ಷಕ್ಕೆ 2–3 ಬಾರಿ"
+      }
+    },
+    "rule": {
+      "en": "Change the drug each time",
+      "kn": "ಪ್ರತಿ ಬಾರಿ ಔಷಧಿ ಬದಲಿಸಿ"
+    }
   },
   "tick_control": {
-    "en": "Soap wash, pour-on along backbone, clean shed, spray weekly ×4 then every 2 weeks"
+    "en": "Soap wash, pour-on along backbone, clean shed, spray weekly ×4 then every 2 weeks",
+    "kn": "ಸೋಪಿನಿಂದ ತೊಳೆಯಿರಿ, ಬೆನ್ನುಮೂಳೆಯ ಉದ್ದಕ್ಕೆ ಔಷಧಿ ಸುರಿಯಿರಿ, ಕೊಟ್ಟಿಗೆ ಸ್ವಚ್ಛವಾಗಿಡಿ, 4 ವಾರ ವಾರಕ್ಕೊಮ್ಮೆ ಸಿಂಪಡಿಸಿ ನಂತರ ಪ್ರತಿ 2 ವಾರಕ್ಕೆ"
   }
 }

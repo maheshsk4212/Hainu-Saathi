@@ -1,30 +1,81 @@
 {
   "cmp_steps": [
-    { "en": "Grouping" },
-    { "en": "Udder (teats only) wash" },
-    { "en": "Strip first squirts" },
-    { "en": "Pre-dip 1 min" },
-    { "en": "Wipe (1 cloth per cow, 1 corner per teat)" },
-    { "en": "Machine 6–8 min" },
-    { "en": "Left-over hand strip (100 ml ok, 500 ml problem)" },
-    { "en": "Post-dip" }
+    {
+      "en": "Grouping",
+      "kn": "ಗುಂಪು ಮಾಡುವುದು"
+    },
+    {
+      "en": "Udder (teats only) wash",
+      "kn": "ಕೆಚ್ಚಲು (ಮೊಲೆತೊಟ್ಟು ಮಾತ್ರ) ತೊಳೆಯಿರಿ"
+    },
+    {
+      "en": "Strip first squirts",
+      "kn": "ಮೊದಲ ಧಾರೆಗಳನ್ನು ಹೊರಗೆ ಹಿಂಡಿ"
+    },
+    {
+      "en": "Pre-dip 1 min",
+      "kn": "ಮೊದಲ ಅದ್ದು 1 ನಿಮಿಷ"
+    },
+    {
+      "en": "Wipe (1 cloth per cow, 1 corner per teat)",
+      "kn": "ಒರೆಸಿ (ಪ್ರತಿ ಹಸುವಿಗೆ 1 ಬಟ್ಟೆ, ಪ್ರತಿ ಮೊಲೆಗೆ 1 ಮೂಲೆ)"
+    },
+    {
+      "en": "Machine 6–8 min",
+      "kn": "ಯಂತ್ರ 6–8 ನಿಮಿಷ"
+    },
+    {
+      "en": "Left-over hand strip (100 ml ok, 500 ml problem)",
+      "kn": "ಉಳಿದ ಹಾಲು ಕೈಯಿಂದ ಹಿಂಡಿ (100 ಮಿಲೀ ಪರವಾಗಿಲ್ಲ, 500 ಮಿಲೀ ಸಮಸ್ಯೆ)"
+    },
+    {
+      "en": "Post-dip",
+      "kn": "ನಂತರದ ಅದ್ದು"
+    }
   ],
-  "machine": { "vacuum": "380 mm Hg / 45 kPa", "pulsation": "60:40" },
+  "machine": {
+    "vacuum": "380 mm Hg / 45 kPa",
+    "pulsation": "60:40"
+  },
   "cleaning": {
     "rinse_times": 3,
     "hot_water_C": 80,
-    "morning": { "en": "Acid cleaner 50 ml/10 L" },
-    "evening": { "en": "Alkaline 50 ml/10 L at 70–82 °C, 10–15 min" },
-    "never": { "en": "Never mix acid and alkali" }
+    "morning": {
+      "en": "Acid cleaner 50 ml/10 L",
+      "kn": "ಆಮ್ಲ ಕ್ಲೀನರ್ 10 ಲೀ ಗೆ 50 ಮಿಲೀ"
+    },
+    "evening": {
+      "en": "Alkaline 50 ml/10 L at 70–82 °C, 10–15 min",
+      "kn": "ಕ್ಷಾರ ಕ್ಲೀನರ್ 10 ಲೀ ಗೆ 50 ಮಿಲೀ, 70–82 °C, 10–15 ನಿಮಿಷ"
+    },
+    "never": {
+      "en": "Never mix acid and alkali",
+      "kn": "ಆಮ್ಲ ಮತ್ತು ಕ್ಷಾರ ಎಂದಿಗೂ ಬೆರೆಸಬೇಡಿ"
+    }
   },
   "cmt": {
     "every_days": 15,
     "scores": {
-      "0": { "en": "Normal" },
-      "1": { "en": "Slightly thick" },
-      "2": { "en": "Clots (clinical in ~2 days)" },
-      "3": { "en": "Watery or coloured" }
+      "0": {
+        "en": "Normal",
+        "kn": "ಸಾಮಾನ್ಯ"
+      },
+      "1": {
+        "en": "Slightly thick",
+        "kn": "ಸ್ವಲ್ಪ ಗಟ್ಟಿ"
+      },
+      "2": {
+        "en": "Clots (clinical in ~2 days)",
+        "kn": "ಗಂಟುಗಳು (ಸುಮಾರು 2 ದಿನದಲ್ಲಿ ರೋಗ ಕಾಣುತ್ತದೆ)"
+      },
+      "3": {
+        "en": "Watery or coloured",
+        "kn": "ನೀರಿನಂತೆ ಅಥವಾ ಬಣ್ಣ ಬದಲಾಗಿದೆ"
+      }
     }
   },
-  "after_milking": { "en": "Keep the cow standing 30–40 min (teat canal open)" }
+  "after_milking": {
+    "en": "Keep the cow standing 30–40 min (teat canal open)",
+    "kn": "ಹಸುವನ್ನು 30–40 ನಿಮಿಷ ನಿಲ್ಲಿಸಿ (ಮೊಲೆ ನಾಳ ತೆರೆದಿರುತ್ತದೆ)"
+  }
 }

@@ -2,26 +2,73 @@
   "emergency": [
     {
       "id": "mvu_1962",
-      "name": { "en": "1962 Mobile Veterinary Unit" },
+      "name": {
+        "en": "1962 Mobile Veterinary Unit",
+        "kn": "1962 ಸಂಚಾರಿ ಪಶು ಚಿಕಿತ್ಸಾ ಘಟಕ"
+      },
       "phone": "1962",
-      "note": { "en": "Toll-free, call centre 24/7, vans 9–5" }
+      "note": {
+        "en": "Toll-free, call centre 24/7, vans 9–5",
+        "kn": "ಉಚಿತ ಕರೆ, ಕರೆ ಕೇಂದ್ರ ದಿನದ 24 ಗಂಟೆ/7 ದಿನ, ವಾಹನ 9–5"
+      }
     },
-    { "id": "my_vet", "name": { "en": "My vet", "kn": "ನನ್ನ ಪಶುವೈದ್ಯ" }, "phone": "from_settings" }
+    {
+      "id": "my_vet",
+      "name": {
+        "en": "My vet",
+        "kn": "ನನ್ನ ಪಶುವೈದ್ಯ"
+      },
+      "phone": "from_settings"
+    }
   ],
   "akshayakalpa": [
-    { "id": "mahesh", "name": { "en": "Mahesh (training coordinator)" }, "phone": "+917795693581" },
-    { "id": "basavaraju", "name": { "en": "Basavaraju (training)" }, "phone": "+916366959101" },
-    { "id": "main_line", "name": { "en": "Main line (10 AM–6 PM)" }, "phone": "+919606972987" },
+    {
+      "id": "mahesh",
+      "name": {
+        "en": "Mahesh (training coordinator)",
+        "kn": "ಮಹೇಶ್ (ತರಬೇತಿ ಸಂಯೋಜಕರು)"
+      },
+      "phone": "+917795693581"
+    },
+    {
+      "id": "basavaraju",
+      "name": {
+        "en": "Basavaraju (training)",
+        "kn": "ಬಸವರಾಜು (ತರಬೇತಿ)"
+      },
+      "phone": "+916366959101"
+    },
+    {
+      "id": "main_line",
+      "name": {
+        "en": "Main line (10 AM–6 PM)",
+        "kn": "ಮುಖ್ಯ ಸಂಖ್ಯೆ (ಬೆಳಿಗ್ಗೆ 10 – ಸಂಜೆ 6)"
+      },
+      "phone": "+919606972987"
+    },
     {
       "id": "support",
-      "name": { "en": "Customer support" },
+      "name": {
+        "en": "Customer support",
+        "kn": "ಗ್ರಾಹಕ ಸೇವೆ"
+      },
       "phone": "+919535388122",
       "email": "support@akshayakalpa.org"
     },
-    { "id": "manohar", "name": { "en": "Manohar (KCS)" }, "phone": "+917349593562" },
+    {
+      "id": "manohar",
+      "name": {
+        "en": "Manohar (KCS)",
+        "kn": "ಮನೋಹರ್ (KCS)"
+      },
+      "phone": "+917349593562"
+    },
     {
       "id": "shivaprasad",
-      "name": { "en": "Shivaprasad (fellowship)" },
+      "name": {
+        "en": "Shivaprasad (fellowship)",
+        "kn": "ಶಿವಪ್ರಸಾದ್ (ಫೆಲೋಶಿಪ್)"
+      },
       "phone": "+919448101306",
       "status": "unconfirmed"
     }
@@ -29,25 +76,44 @@
   "other": [
     {
       "id": "nddb",
-      "name": { "en": "NDDB" },
+      "name": {
+        "en": "NDDB",
+        "kn": "NDDB (ರಾಷ್ಟ್ರೀಯ ಹೈನು ಅಭಿವೃದ್ಧಿ ಮಂಡಳಿ)"
+      },
       "phone": "+912692260148",
       "email": "anand@nddb.coop"
     },
     {
       "id": "sistema",
-      "name": { "en": "Sistema.bio – Waseem (biogas)" },
+      "name": {
+        "en": "Sistema.bio – Waseem (biogas)",
+        "kn": "Sistema.bio – ವಸೀಮ್ (ಜೈವಿಕ ಅನಿಲ)"
+      },
       "phone": "+918495862326"
     },
     {
       "id": "smk",
-      "name": { "en": "SMK Seeds, Mundaragi (fodder seeds)" },
+      "name": {
+        "en": "SMK Seeds, Mundaragi (fodder seeds)",
+        "kn": "SMK ಸೀಡ್ಸ್, ಮುಂಡರಗಿ (ಮೇವಿನ ಬೀಜ)"
+      },
       "phone": "+919481612513"
     },
     {
       "id": "sahaja",
-      "name": { "en": "Sahaja Seeds, Mysuru (vegetable seeds)" },
+      "name": {
+        "en": "Sahaja Seeds, Mysuru (vegetable seeds)",
+        "kn": "ಸಹಜ ಸೀಡ್ಸ್, ಮೈಸೂರು (ತರಕಾರಿ ಬೀಜ)"
+      },
       "phone": "+917090009911"
     },
-    { "id": "selco", "name": { "en": "SELCO Solar" }, "phone": "+916366379850" }
+    {
+      "id": "selco",
+      "name": {
+        "en": "SELCO Solar",
+        "kn": "SELCO ಸೋಲಾರ್"
+      },
+      "phone": "+916366379850"
+    }
   ]
 }

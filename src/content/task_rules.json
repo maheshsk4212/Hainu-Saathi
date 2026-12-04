@@ -3,7 +3,8 @@
     {
       "id": "navel",
       "title": {
-        "en": "Tie & iodine navel cord"
+        "en": "Tie & iodine navel cord",
+        "kn": "ಹೊಕ್ಕುಳ ಬಳ್ಳಿ ಕಟ್ಟಿ, ಅಯೋಡಿನ್ ಹಚ್ಚಿ"
       },
       "due": {
         "h": 0
@@ -12,19 +13,22 @@
     {
       "id": "colostrum",
       "title": {
-        "en": "Feed colostrum"
+        "en": "Feed colostrum",
+        "kn": "ಗಿಣ್ಣು ಹಾಲು ಕುಡಿಸಿ"
       },
       "due": {
         "h": 0
       },
       "note": {
-        "en": "Within 30 minutes"
+        "en": "Within 30 minutes",
+        "kn": "30 ನಿಮಿಷದೊಳಗೆ"
       }
     },
     {
       "id": "partial_milking",
       "title": {
-        "en": "Milk cow only 75–80%"
+        "en": "Milk cow only 75–80%",
+        "kn": "ಹಸುವಿನ ಹಾಲು 75–80% ಮಾತ್ರ ಕರೆಯಿರಿ"
       },
       "due": {
         "d": 0
@@ -36,19 +40,22 @@
     {
       "id": "placenta",
       "title": {
-        "en": "Check placenta dropped"
+        "en": "Check placenta dropped",
+        "kn": "ಮಾಸು ಬಿದ್ದಿದೆಯೇ ನೋಡಿ"
       },
       "due": {
         "h": 12
       },
       "escalate": {
-        "en": "Call vet if not out by 24 h"
+        "en": "Call vet if not out by 24 h",
+        "kn": "24 ಗಂಟೆಯೊಳಗೆ ಬೀಳದಿದ್ದರೆ ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ"
       }
     },
     {
       "id": "watch_heat",
       "title": {
-        "en": "Watch for heat"
+        "en": "Watch for heat",
+        "kn": "ಬೆದೆ ಗಮನಿಸಿ"
       },
       "due": {
         "d": 45
@@ -57,7 +64,8 @@
     {
       "id": "ai_window_closes",
       "title": {
-        "en": "AI window closes"
+        "en": "AI window closes",
+        "kn": "ಗರ್ಭಧಾರಣೆಯ ಅವಧಿ ಮುಗಿಯುತ್ತಿದೆ"
       },
       "due": {
         "d": 90
@@ -67,7 +75,8 @@
       "id": "calf_first_deworm",
       "for": "calf",
       "title": {
-        "en": "First deworming"
+        "en": "First deworming",
+        "kn": "ಮೊದಲ ಜಂತುನಾಶಕ"
       },
       "due": {
         "d": 7
@@ -77,7 +86,8 @@
       "id": "calf_disbudding",
       "for": "calf",
       "title": {
-        "en": "Disbudding by vet"
+        "en": "Disbudding by vet",
+        "kn": "ಪಶುವೈದ್ಯರಿಂದ ಕೊಂಬು ಮೊಗ್ಗು ತೆಗೆಸಿ"
       },
       "due": {
         "d": 10
@@ -87,7 +97,8 @@
       "id": "calf_starter",
       "for": "calf",
       "title": {
-        "en": "Start calf starter"
+        "en": "Start calf starter",
+        "kn": "ಕರುವಿಗೆ ಸ್ಟಾರ್ಟರ್ ಶುರು ಮಾಡಿ"
       },
       "due": {
         "d": 10
@@ -98,7 +109,8 @@
     {
       "id": "repeat_heat",
       "title": {
-        "en": "Watch for repeat heat"
+        "en": "Watch for repeat heat",
+        "kn": "ಮರು ಬೆದೆ ಗಮನಿಸಿ"
       },
       "due": {
         "d": 18
@@ -110,7 +122,8 @@
     {
       "id": "pregnancy_check",
       "title": {
-        "en": "Pregnancy check"
+        "en": "Pregnancy check",
+        "kn": "ಗರ್ಭ ಪರೀಕ್ಷೆ"
       },
       "due": {
         "d": 60
@@ -119,7 +132,8 @@
     {
       "id": "start_drying_off",
       "title": {
-        "en": "Start drying off"
+        "en": "Start drying off",
+        "kn": "ಹಾಲು ಬತ್ತಿಸಲು ಶುರು ಮಾಡಿ"
       },
       "due": {
         "d": 228
@@ -128,7 +142,8 @@
     {
       "id": "expected_calving",
       "title": {
-        "en": "Expected calving"
+        "en": "Expected calving",
+        "kn": "ಕರು ಹಾಕುವ ನಿರೀಕ್ಷಿತ ದಿನ"
       },
       "due": {
         "d": 283
@@ -139,7 +154,8 @@
     {
       "id": "deworm_calf",
       "title": {
-        "en": "Deworm calf"
+        "en": "Deworm calf",
+        "kn": "ಕರುವಿಗೆ ಜಂತುನಾಶಕ"
       },
       "every": {
         "d": 15
@@ -154,7 +170,8 @@
     {
       "id": "deworm_young",
       "title": {
-        "en": "Deworm"
+        "en": "Deworm",
+        "kn": "ಜಂತುನಾಶಕ"
       },
       "every": {
         "m": 1
@@ -169,7 +186,8 @@
     {
       "id": "deworm_adult",
       "title": {
-        "en": "Deworm"
+        "en": "Deworm",
+        "kn": "ಜಂತುನಾಶಕ"
       },
       "every": {
         "m": 3
@@ -182,7 +200,8 @@
     {
       "id": "brucellosis",
       "title": {
-        "en": "Brucellosis vaccine (female)"
+        "en": "Brucellosis vaccine (female)",
+        "kn": "ಬ್ರೂಸೆಲ್ಲೋಸಿಸ್ ಲಸಿಕೆ (ಹೆಣ್ಣು)"
       },
       "at": {
         "m": 4
@@ -196,7 +215,8 @@
     {
       "id": "fmd",
       "title": {
-        "en": "FMD vaccine"
+        "en": "FMD vaccine",
+        "kn": "ಕಾಲುಬಾಯಿ ರೋಗ ಲಸಿಕೆ"
       },
       "at": {
         "m": 4
@@ -208,20 +228,23 @@
     {
       "id": "fmd_booster",
       "title": {
-        "en": "FMD booster"
+        "en": "FMD booster",
+        "kn": "ಕಾಲುಬಾಯಿ ರೋಗ ಬೂಸ್ಟರ್"
       },
       "at": {
         "m": 5
       },
       "once": true,
       "note": {
-        "en": "1 month after the first FMD dose"
+        "en": "1 month after the first FMD dose",
+        "kn": "ಮೊದಲ ಕಾಲುಬಾಯಿ ಲಸಿಕೆಯ 1 ತಿಂಗಳ ನಂತರ"
       }
     },
     {
       "id": "hs_bq",
       "title": {
-        "en": "HS + BQ vaccine (TrioVac)"
+        "en": "HS + BQ vaccine (TrioVac)",
+        "kn": "ಗಳಲೆ ರೋಗ + ಚಪ್ಪೆ ರೋಗ ಲಸಿಕೆ (TrioVac)"
       },
       "at": {
         "m": 4
@@ -233,14 +256,16 @@
         "m": 12
       },
       "note": {
-        "en": "Before monsoon (Apr–May)"
+        "en": "Before monsoon (Apr–May)",
+        "kn": "ಮಳೆಗಾಲದ ಮೊದಲು (ಏಪ್ರಿಲ್–ಮೇ)"
       },
       "status": "unconfirmed"
     },
     {
       "id": "lsd",
       "title": {
-        "en": "Lumpy skin vaccine"
+        "en": "Lumpy skin vaccine",
+        "kn": "ಚರ್ಮಗಂಟು ರೋಗ ಲಸಿಕೆ"
       },
       "every": {
         "m": 12
@@ -252,7 +277,8 @@
     {
       "id": "theileriosis",
       "title": {
-        "en": "Theileriosis vaccine (crossbred)"
+        "en": "Theileriosis vaccine (crossbred)",
+        "kn": "ಥೈಲೇರಿಯೋಸಿಸ್ ಲಸಿಕೆ (ಮಿಶ್ರತಳಿ)"
       },
       "at": {
         "m": 3
@@ -265,7 +291,8 @@
     {
       "id": "cmt",
       "title": {
-        "en": "CMT mastitis test"
+        "en": "CMT mastitis test",
+        "kn": "CMT ಕೆಚ್ಚಲು ಬಾವು ಪರೀಕ್ಷೆ"
       },
       "every": {
         "d": 15
@@ -274,7 +301,8 @@
     {
       "id": "tick_spray",
       "title": {
-        "en": "Tick spray"
+        "en": "Tick spray",
+        "kn": "ಉಣ್ಣೆ ಔಷಧಿ ಸಿಂಪಡಣೆ"
       },
       "every": {
         "d": 7
@@ -290,14 +318,16 @@
       "id": "summer_feed",
       "months": [3, 4, 5],
       "banner": {
-        "en": "Hot months: feed TMR twice a day; run sprinklers/fans 11 AM–4 PM"
+        "en": "Hot months: feed TMR twice a day; run sprinklers/fans 11 AM–4 PM",
+        "kn": "ಬಿಸಿಲಿನ ತಿಂಗಳು: ಟಿಎಂಆರ್ ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ; ಬೆಳಿಗ್ಗೆ 11 – ಸಂಜೆ 4 ಸ್ಪ್ರಿಂಕ್ಲರ್/ಫ್ಯಾನ್ ಚಾಲೂ ಮಾಡಿ"
       }
     },
     {
       "id": "hs_before_monsoon",
       "months": [4, 5],
       "task": {
-        "en": "HS vaccine before monsoon"
+        "en": "HS vaccine before monsoon",
+        "kn": "ಮಳೆಗಾಲದ ಮೊದಲು ಗಳಲೆ ರೋಗ ಲಸಿಕೆ"
       }
     }
   ]

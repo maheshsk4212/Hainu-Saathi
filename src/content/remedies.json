@@ -5,193 +5,380 @@
   },
   "source": "NDDB booklet (Prof. N. Punniamurthy, Feb 2022) + training notes",
   "general": [
-    { "en": "Make fresh each time" },
-    { "en": "Handful = one closed adult hand" },
-    { "en": "Give as small balls with salt, or rub on the tongue" },
-    { "en": "Never pour liquid down the throat" },
-    { "en": "Soak hard spices first" }
+    {
+      "en": "Make fresh each time",
+      "kn": "ಪ್ರತಿ ಬಾರಿ ಹೊಸದಾಗಿ ತಯಾರಿಸಿ"
+    },
+    {
+      "en": "Handful = one closed adult hand",
+      "kn": "ಒಂದು ಹಿಡಿ = ವಯಸ್ಕರ ಮುಚ್ಚಿದ ಒಂದು ಕೈ"
+    },
+    {
+      "en": "Give as small balls with salt, or rub on the tongue",
+      "kn": "ಉಪ್ಪಿನೊಂದಿಗೆ ಸಣ್ಣ ಉಂಡೆಗಳಾಗಿ ಕೊಡಿ, ಅಥವಾ ನಾಲಿಗೆಗೆ ಉಜ್ಜಿ"
+    },
+    {
+      "en": "Never pour liquid down the throat",
+      "kn": "ಎಂದಿಗೂ ದ್ರವವನ್ನು ಗಂಟಲಿಗೆ ಸುರಿಯಬೇಡಿ"
+    },
+    {
+      "en": "Soak hard spices first",
+      "kn": "ಗಟ್ಟಿ ಮಸಾಲೆಗಳನ್ನು ಮೊದಲು ನೆನೆಸಿ"
+    }
   ],
   "items": [
     {
       "id": "R1",
-      "for": { "en": "FMD mouth sores" },
-      "ingredients": {
-        "en": "Cumin, fenugreek, pepper, turmeric 10 g each; garlic 4 cloves; 1 coconut; jaggery 120 g"
+      "for": {
+        "en": "FMD mouth sores",
+        "kn": "ಕಾಲುಬಾಯಿ ರೋಗದ ಬಾಯಿ ಹುಣ್ಣು"
       },
-      "make": { "en": "Soak seeds 20–30 min, grind, mix grated coconut" },
-      "give": { "en": "Rub on mouth, tongue, palate 3×/day for 3–5 days" }
+      "ingredients": {
+        "en": "Cumin, fenugreek, pepper, turmeric 10 g each; garlic 4 cloves; 1 coconut; jaggery 120 g",
+        "kn": "ಜೀರಿಗೆ, ಮೆಂತ್ಯ, ಮೆಣಸು, ಅರಿಶಿನ ತಲಾ 10 ಗ್ರಾಂ; ಬೆಳ್ಳುಳ್ಳಿ 4 ಎಸಳು; 1 ತೆಂಗಿನಕಾಯಿ; ಬೆಲ್ಲ 120 ಗ್ರಾಂ"
+      },
+      "make": {
+        "en": "Soak seeds 20–30 min, grind, mix grated coconut",
+        "kn": "ಬೀಜಗಳನ್ನು 20–30 ನಿಮಿಷ ನೆನೆಸಿ, ಅರೆದು, ತುರಿದ ತೆಂಗಿನಕಾಯಿ ಬೆರೆಸಿ"
+      },
+      "give": {
+        "en": "Rub on mouth, tongue, palate 3×/day for 3–5 days",
+        "kn": "ಬಾಯಿ, ನಾಲಿಗೆ, ಅಂಗುಳಿಗೆ ದಿನಕ್ಕೆ 3 ಬಾರಿ, 3–5 ದಿನ ಉಜ್ಜಿ"
+      }
     },
     {
       "id": "R2",
-      "for": { "en": "FMD foot sores and wounds" },
-      "ingredients": {
-        "en": "Acalypha, neem, henna, tulsi 1 handful each; garlic 10 cloves; turmeric 20 g; coconut or sesame oil 500 ml"
+      "for": {
+        "en": "FMD foot sores and wounds",
+        "kn": "ಕಾಲುಬಾಯಿ ರೋಗದ ಕಾಲಿನ ಹುಣ್ಣು ಮತ್ತು ಗಾಯ"
       },
-      "make": { "en": "Grind, mix in oil, boil, cool" },
+      "ingredients": {
+        "en": "Acalypha, neem, henna, tulsi 1 handful each; garlic 10 cloves; turmeric 20 g; coconut or sesame oil 500 ml",
+        "kn": "ಕುಪ್ಪೆಗಿಡ, ಬೇವು, ಮದರಂಗಿ, ತುಳಸಿ ತಲಾ 1 ಹಿಡಿ; ಬೆಳ್ಳುಳ್ಳಿ 10 ಎಸಳು; ಅರಿಶಿನ 20 ಗ್ರಾಂ; ತೆಂಗಿನ ಅಥವಾ ಎಳ್ಳೆಣ್ಣೆ 500 ಮಿಲೀ"
+      },
+      "make": {
+        "en": "Grind, mix in oil, boil, cool",
+        "kn": "ಅರೆದು, ಎಣ್ಣೆಯಲ್ಲಿ ಬೆರೆಸಿ, ಕುದಿಸಿ, ತಣಿಸಿ"
+      },
       "give": {
-        "en": "Clean wound, apply or bandage; maggots: camphor in coconut oil or custard-apple leaf paste on day 1"
+        "en": "Clean wound, apply or bandage; maggots: camphor in coconut oil or custard-apple leaf paste on day 1",
+        "kn": "ಗಾಯ ಸ್ವಚ್ಛಗೊಳಿಸಿ, ಹಚ್ಚಿ ಅಥವಾ ಪಟ್ಟಿ ಕಟ್ಟಿ; ಹುಳು ಇದ್ದರೆ: 1ನೇ ದಿನ ತೆಂಗಿನೆಣ್ಣೆಯಲ್ಲಿ ಕರ್ಪೂರ ಅಥವಾ ಸೀತಾಫಲ ಎಲೆಯ ಪೇಸ್ಟ್"
       }
     },
     {
       "id": "R3",
-      "for": { "en": "Lumpy skin (oral), allergy, insect bite" },
-      "ingredients": { "en": "Betel leaves 10, black pepper 10 g, rock salt 10 g, jaggery" },
-      "make": { "en": "Grind, add jaggery" },
-      "give": { "en": "Small portions 3×/day; bites: 2 weeks" }
+      "for": {
+        "en": "Lumpy skin (oral), allergy, insect bite",
+        "kn": "ಚರ್ಮಗಂಟು ರೋಗ (ಬಾಯಿಗೆ), ಅಲರ್ಜಿ, ಕೀಟ ಕಡಿತ"
+      },
+      "ingredients": {
+        "en": "Betel leaves 10, black pepper 10 g, rock salt 10 g, jaggery",
+        "kn": "ವೀಳ್ಯದೆಲೆ 10, ಕರಿಮೆಣಸು 10 ಗ್ರಾಂ, ಕಲ್ಲುಪ್ಪು 10 ಗ್ರಾಂ, ಬೆಲ್ಲ"
+      },
+      "make": {
+        "en": "Grind, add jaggery",
+        "kn": "ಅರೆದು, ಬೆಲ್ಲ ಸೇರಿಸಿ"
+      },
+      "give": {
+        "en": "Small portions 3×/day; bites: 2 weeks",
+        "kn": "ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ದಿನಕ್ಕೆ 3 ಬಾರಿ; ಕಡಿತಕ್ಕೆ: 2 ವಾರ"
+      }
     },
     {
       "id": "R4",
-      "for": { "en": "Skin lumps, warts, cracked skin" },
-      "ingredients": {
-        "en": "Garlic 5 cloves, turmeric 10 g, cumin 15 g, sweet basil 1 handful, neem 1 handful, ghee 50 g"
+      "for": {
+        "en": "Skin lumps, warts, cracked skin",
+        "kn": "ಚರ್ಮದ ಗಂಟು, ನರುಳಿ, ಒಡೆದ ಚರ್ಮ"
       },
-      "give": { "en": "On clean, dry skin, often" }
+      "ingredients": {
+        "en": "Garlic 5 cloves, turmeric 10 g, cumin 15 g, sweet basil 1 handful, neem 1 handful, ghee 50 g",
+        "kn": "ಬೆಳ್ಳುಳ್ಳಿ 5 ಎಸಳು, ಅರಿಶಿನ 10 ಗ್ರಾಂ, ಜೀರಿಗೆ 15 ಗ್ರಾಂ, ಸಬ್ಜಾ ತುಳಸಿ 1 ಹಿಡಿ, ಬೇವು 1 ಹಿಡಿ, ತುಪ್ಪ 50 ಗ್ರಾಂ"
+      },
+      "give": {
+        "en": "On clean, dry skin, often",
+        "kn": "ಸ್ವಚ್ಛ, ಒಣ ಚರ್ಮಕ್ಕೆ, ಆಗಾಗ ಹಚ್ಚಿ"
+      }
     },
     {
       "id": "R5",
-      "for": { "en": "Fever (support)" },
-      "ingredients": {
-        "en": "Garlic 2, cumin 10 g, coriander seed, pepper 10 g, turmeric 10 g, bay leaf 10 g, betel 5, small onions 2, nelabevu 20 g, tulsi, sweet basil, neem 1 handful each, jaggery 100 g"
+      "for": {
+        "en": "Fever (support)",
+        "kn": "ಜ್ವರ (ಬೆಂಬಲಕ್ಕೆ)"
       },
-      "give": { "en": "Small amounts AM and PM" },
-      "vet_if": { "en": "> 102.5 °F" }
+      "ingredients": {
+        "en": "Garlic 2, cumin 10 g, coriander seed, pepper 10 g, turmeric 10 g, bay leaf 10 g, betel 5, small onions 2, nelabevu 20 g, tulsi, sweet basil, neem 1 handful each, jaggery 100 g",
+        "kn": "ಬೆಳ್ಳುಳ್ಳಿ 2, ಜೀರಿಗೆ 10 ಗ್ರಾಂ, ಕೊತ್ತಂಬರಿ ಬೀಜ, ಮೆಣಸು 10 ಗ್ರಾಂ, ಅರಿಶಿನ 10 ಗ್ರಾಂ, ಪಲಾವ್ ಎಲೆ 10 ಗ್ರಾಂ, ವೀಳ್ಯದೆಲೆ 5, ಸಣ್ಣ ಈರುಳ್ಳಿ 2, ನೆಲಬೇವು 20 ಗ್ರಾಂ, ತುಳಸಿ, ಸಬ್ಜಾ ತುಳಸಿ, ಬೇವು ತಲಾ 1 ಹಿಡಿ, ಬೆಲ್ಲ 100 ಗ್ರಾಂ"
+      },
+      "give": {
+        "en": "Small amounts AM and PM",
+        "kn": "ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ"
+      },
+      "vet_if": {
+        "en": "> 102.5 °F",
+        "kn": "> 102.5 °F"
+      }
     },
     {
       "id": "R6",
-      "for": { "en": "Cough" },
-      "ingredients": {
-        "en": "Adusoge 1 leaf, tulsi 1 handful, garlic 5, turmeric 10 g, pepper 10 g, jaggery"
+      "for": {
+        "en": "Cough",
+        "kn": "ಕೆಮ್ಮು"
       },
-      "give": { "en": "2–3×/day" }
+      "ingredients": {
+        "en": "Adusoge 1 leaf, tulsi 1 handful, garlic 5, turmeric 10 g, pepper 10 g, jaggery",
+        "kn": "ಆಡುಸೋಗೆ 1 ಎಲೆ, ತುಳಸಿ 1 ಹಿಡಿ, ಬೆಳ್ಳುಳ್ಳಿ 5, ಅರಿಶಿನ 10 ಗ್ರಾಂ, ಮೆಣಸು 10 ಗ್ರಾಂ, ಬೆಲ್ಲ"
+      },
+      "give": {
+        "en": "2–3×/day",
+        "kn": "ದಿನಕ್ಕೆ 2–3 ಬಾರಿ"
+      }
     },
     {
       "id": "R7",
-      "for": { "en": "Ticks" },
+      "for": {
+        "en": "Ticks",
+        "kn": "ಉಣ್ಣೆ"
+      },
       "ingredients": {
-        "en": "Garlic 10, neem leaves 1 handful, neem fruit 10, sweet flag 10 g, turmeric 20 g, lantana 1 handful, tulsi 1 handful in 1 L water"
+        "en": "Garlic 10, neem leaves 1 handful, neem fruit 10, sweet flag 10 g, turmeric 20 g, lantana 1 handful, tulsi 1 handful in 1 L water",
+        "kn": "1 ಲೀ ನೀರಿನಲ್ಲಿ ಬೆಳ್ಳುಳ್ಳಿ 10, ಬೇವಿನ ಎಲೆ 1 ಹಿಡಿ, ಬೇವಿನ ಹಣ್ಣು 10, ಬಜೆ 10 ಗ್ರಾಂ, ಅರಿಶಿನ 20 ಗ್ರಾಂ, ಲಂಟಾನ 1 ಹಿಡಿ, ತುಳಸಿ 1 ಹಿಡಿ"
       },
       "give": {
-        "en": "Spray body and shed cracks in sunny hours, weekly ×4 then every 2 weeks; don't let cows lick it"
+        "en": "Spray body and shed cracks in sunny hours, weekly ×4 then every 2 weeks; don't let cows lick it",
+        "kn": "ಬಿಸಿಲಿನ ಸಮಯದಲ್ಲಿ ಮೈಗೆ ಮತ್ತು ಕೊಟ್ಟಿಗೆಯ ಬಿರುಕುಗಳಿಗೆ ಸಿಂಪಡಿಸಿ, 4 ವಾರ ವಾರಕ್ಕೊಮ್ಮೆ ನಂತರ ಪ್ರತಿ 2 ವಾರಕ್ಕೆ; ಹಸುಗಳು ನೆಕ್ಕದಂತೆ ನೋಡಿ"
       }
     },
     {
       "id": "R8",
-      "for": { "en": "Mastitis (water)" },
-      "ingredients": { "en": "Aloe 250 g, turmeric 50 g, lime 15 g, lemons 6" },
-      "make": { "en": "Red paste" },
-      "give": {
-        "en": "Milk out all quarters; 1 handful in 200 ml water, apply 10×/day for 5 days; 2 lemon halves 3×/day for 3 days"
+      "for": {
+        "en": "Mastitis (water)",
+        "kn": "ಕೆಚ್ಚಲು ಬಾವು (ನೀರಿನೊಂದಿಗೆ)"
       },
-      "evidence": { "en": "NDDB field data ~85% recovery" }
+      "ingredients": {
+        "en": "Aloe 250 g, turmeric 50 g, lime 15 g, lemons 6",
+        "kn": "ಲೋಳೆಸರ 250 ಗ್ರಾಂ, ಅರಿಶಿನ 50 ಗ್ರಾಂ, ಸುಣ್ಣ 15 ಗ್ರಾಂ, ನಿಂಬೆಹಣ್ಣು 6"
+      },
+      "make": {
+        "en": "Red paste",
+        "kn": "ಕೆಂಪು ಪೇಸ್ಟ್"
+      },
+      "give": {
+        "en": "Milk out all quarters; 1 handful in 200 ml water, apply 10×/day for 5 days; 2 lemon halves 3×/day for 3 days",
+        "kn": "ಎಲ್ಲಾ ಮೊಲೆಗಳಿಂದ ಹಾಲು ಪೂರ್ತಿ ಕರೆಯಿರಿ; 200 ಮಿಲೀ ನೀರಿನಲ್ಲಿ 1 ಹಿಡಿ, ದಿನಕ್ಕೆ 10 ಬಾರಿ 5 ದಿನ ಹಚ್ಚಿ; 2 ಅರ್ಧ ನಿಂಬೆಹಣ್ಣು ದಿನಕ್ಕೆ 3 ಬಾರಿ 3 ದಿನ"
+      },
+      "evidence": {
+        "en": "NDDB field data ~85% recovery",
+        "kn": "NDDB ಕ್ಷೇತ್ರ ಮಾಹಿತಿ ಪ್ರಕಾರ ಸುಮಾರು 85% ಗುಣಮುಖ"
+      }
     },
     {
       "id": "R9",
-      "for": { "en": "Mastitis (oil)" },
-      "ingredients": { "en": "R8 + mustard or sesame oil 600 ml" },
-      "give": { "en": "1 handful in 200 ml oil, 10×/day for 5 days" }
+      "for": {
+        "en": "Mastitis (oil)",
+        "kn": "ಕೆಚ್ಚಲು ಬಾವು (ಎಣ್ಣೆಯೊಂದಿಗೆ)"
+      },
+      "ingredients": {
+        "en": "R8 + mustard or sesame oil 600 ml",
+        "kn": "R8 + ಸಾಸಿವೆ ಅಥವಾ ಎಳ್ಳೆಣ್ಣೆ 600 ಮಿಲೀ"
+      },
+      "give": {
+        "en": "1 handful in 200 ml oil, 10×/day for 5 days",
+        "kn": "200 ಮಿಲೀ ಎಣ್ಣೆಯಲ್ಲಿ 1 ಹಿಡಿ, ದಿನಕ್ಕೆ 10 ಬಾರಿ 5 ದಿನ"
+      }
     },
     {
       "id": "R10",
-      "for": { "en": "Blocked teat" },
-      "ingredients": { "en": "Fresh neem stalk, turmeric, butter or ghee" },
-      "give": { "en": "Insert coated stalk anticlockwise after each milking, fresh each time" }
+      "for": {
+        "en": "Blocked teat",
+        "kn": "ಮೊಲೆ ಕಟ್ಟಿಕೊಂಡಿರುವುದು"
+      },
+      "ingredients": {
+        "en": "Fresh neem stalk, turmeric, butter or ghee",
+        "kn": "ಹೊಸ ಬೇವಿನ ಕಡ್ಡಿ, ಅರಿಶಿನ, ಬೆಣ್ಣೆ ಅಥವಾ ತುಪ್ಪ"
+      },
+      "give": {
+        "en": "Insert coated stalk anticlockwise after each milking, fresh each time",
+        "kn": "ಪ್ರತಿ ಹಾಲು ಕರೆದ ನಂತರ ಲೇಪಿಸಿದ ಕಡ್ಡಿಯನ್ನು ಅಪ್ರದಕ್ಷಿಣೆಯಾಗಿ ಸೇರಿಸಿ, ಪ್ರತಿ ಬಾರಿ ಹೊಸದು"
+      }
     },
     {
       "id": "R11",
-      "for": { "en": "Udder swelling (no infection)" },
-      "ingredients": { "en": "Sesame or mustard oil 200 ml, turmeric 1 handful, garlic 2" },
-      "give": { "en": "Warm, cool, rub 4×/day for 3 days; CMT first" }
+      "for": {
+        "en": "Udder swelling (no infection)",
+        "kn": "ಕೆಚ್ಚಲು ಊತ (ಸೋಂಕು ಇಲ್ಲದೆ)"
+      },
+      "ingredients": {
+        "en": "Sesame or mustard oil 200 ml, turmeric 1 handful, garlic 2",
+        "kn": "ಎಳ್ಳೆಣ್ಣೆ ಅಥವಾ ಸಾಸಿವೆ ಎಣ್ಣೆ 200 ಮಿಲೀ, ಅರಿಶಿನ 1 ಹಿಡಿ, ಬೆಳ್ಳುಳ್ಳಿ 2"
+      },
+      "give": {
+        "en": "Warm, cool, rub 4×/day for 3 days; CMT first",
+        "kn": "ಬಿಸಿ ಮಾಡಿ, ತಣಿಸಿ, ದಿನಕ್ಕೆ 4 ಬಾರಿ 3 ದಿನ ಉಜ್ಜಿ; ಮೊದಲು CMT ಪರೀಕ್ಷೆ"
+      }
     },
     {
       "id": "R12",
-      "for": { "en": "Blood in milk" },
-      "ingredients": {
-        "en": "Curry leaves 2 handfuls, moringa 2 handfuls, jaggery 100 g, lemons 6"
+      "for": {
+        "en": "Blood in milk",
+        "kn": "ಹಾಲಿನಲ್ಲಿ ರಕ್ತ"
       },
-      "give": { "en": "Paste 2×/day + lemons 3×/day; also treat mastitis" }
+      "ingredients": {
+        "en": "Curry leaves 2 handfuls, moringa 2 handfuls, jaggery 100 g, lemons 6",
+        "kn": "ಕರಿಬೇವು 2 ಹಿಡಿ, ನುಗ್ಗೆ 2 ಹಿಡಿ, ಬೆಲ್ಲ 100 ಗ್ರಾಂ, ನಿಂಬೆಹಣ್ಣು 6"
+      },
+      "give": {
+        "en": "Paste 2×/day + lemons 3×/day; also treat mastitis",
+        "kn": "ಪೇಸ್ಟ್ ದಿನಕ್ಕೆ 2 ಬಾರಿ + ನಿಂಬೆ ದಿನಕ್ಕೆ 3 ಬಾರಿ; ಕೆಚ್ಚಲು ಬಾವಿಗೂ ಚಿಕಿತ್ಸೆ ಮಾಡಿ"
+      }
     },
     {
       "id": "R13",
-      "for": { "en": "Retained placenta" },
-      "ingredients": { "en": "White radish 1, okra 1.5 kg, jaggery, salt" },
+      "for": {
+        "en": "Retained placenta",
+        "kn": "ಮಾಸು ಬೀಳದಿರುವುದು"
+      },
+      "ingredients": {
+        "en": "White radish 1, okra 1.5 kg, jaggery, salt",
+        "kn": "ಬಿಳಿ ಮೂಲಂಗಿ 1, ಬೆಂಡೆಕಾಯಿ 1.5 ಕೆಜಿ, ಬೆಲ್ಲ, ಉಪ್ಪು"
+      },
       "give": {
-        "en": "Radish within 2 h; okra at 8 h; at 12 h knot and cut 2 in below; never pull; call vet if not out by 24 h"
+        "en": "Radish within 2 h; okra at 8 h; at 12 h knot and cut 2 in below; never pull; call vet if not out by 24 h",
+        "kn": "2 ಗಂಟೆಯೊಳಗೆ ಮೂಲಂಗಿ; 8 ಗಂಟೆಗೆ ಬೆಂಡೆಕಾಯಿ; 12 ಗಂಟೆಗೆ ಗಂಟು ಹಾಕಿ 2 ಇಂಚು ಕೆಳಗೆ ಕತ್ತರಿಸಿ; ಎಂದಿಗೂ ಎಳೆಯಬೇಡಿ; 24 ಗಂಟೆಯೊಳಗೆ ಬೀಳದಿದ್ದರೆ ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ"
       }
     },
     {
       "id": "R14",
-      "for": { "en": "Not coming into heat" },
+      "for": {
+        "en": "Not coming into heat",
+        "kn": "ಬೆದೆಗೆ ಬಾರದಿರುವುದು"
+      },
       "give": {
-        "en": "Deworm 15 days before; 2×/day with jaggery and salt: radish 5 d → aloe 4 d → moringa 4 d → Cissus 4 d → curry leaves + 5 g turmeric 4 d"
+        "en": "Deworm 15 days before; 2×/day with jaggery and salt: radish 5 d → aloe 4 d → moringa 4 d → Cissus 4 d → curry leaves + 5 g turmeric 4 d",
+        "kn": "15 ದಿನ ಮೊದಲು ಜಂತುನಾಶಕ; ಬೆಲ್ಲ ಮತ್ತು ಉಪ್ಪಿನೊಂದಿಗೆ ದಿನಕ್ಕೆ 2 ಬಾರಿ: ಮೂಲಂಗಿ 5 ದಿನ → ಲೋಳೆಸರ 4 ದಿನ → ನುಗ್ಗೆ 4 ದಿನ → ಮಂಗರವಳ್ಳಿ 4 ದಿನ → ಕರಿಬೇವು + 5 ಗ್ರಾಂ ಅರಿಶಿನ 4 ದಿನ"
       }
     },
     {
       "id": "R15",
-      "for": { "en": "Not conceiving" },
-      "give": { "en": "Same as R14 once a day, start 1–2 days after heat; with vet check" }
+      "for": {
+        "en": "Not conceiving",
+        "kn": "ಗರ್ಭ ಕಟ್ಟದಿರುವುದು"
+      },
+      "give": {
+        "en": "Same as R14 once a day, start 1–2 days after heat; with vet check",
+        "kn": "R14 ರಂತೆಯೇ ದಿನಕ್ಕೆ ಒಮ್ಮೆ, ಬೆದೆಯ 1–2 ದಿನದ ನಂತರ ಶುರು; ಪಶುವೈದ್ಯರ ಪರೀಕ್ಷೆಯೊಂದಿಗೆ"
+      }
     },
     {
       "id": "R16",
-      "for": { "en": "Prolapse" },
+      "for": {
+        "en": "Prolapse",
+        "kn": "ಗರ್ಭಕೋಶ ಹೊರಬರುವುದು"
+      },
       "severity": "emergency",
-      "give": { "en": "Call vet now; meanwhile keep clean and moist with aloe gel" }
+      "give": {
+        "en": "Call vet now; meanwhile keep clean and moist with aloe gel",
+        "kn": "ಈಗಲೇ ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ; ಅಲ್ಲಿಯವರೆಗೆ ಲೋಳೆಸರದ ರಸದಿಂದ ಸ್ವಚ್ಛ ಮತ್ತು ತೇವವಾಗಿಡಿ"
+      }
     },
     {
       "id": "R17",
-      "for": { "en": "After calving" },
-      "give": { "en": "Jaggery with spices for 10 days" },
+      "for": {
+        "en": "After calving",
+        "kn": "ಕರು ಹಾಕಿದ ನಂತರ"
+      },
+      "give": {
+        "en": "Jaggery with spices for 10 days",
+        "kn": "10 ದಿನ ಮಸಾಲೆಯೊಂದಿಗೆ ಬೆಲ್ಲ"
+      },
       "status": "unconfirmed"
     },
     {
       "id": "R18",
-      "for": { "en": "Bloat (mild)" },
-      "ingredients": {
-        "en": "Onion 100 g, garlic 10, dry chilli 2, cumin, turmeric, pepper 10 g each, betel 10, ginger 100 g, jaggery 100 g"
+      "for": {
+        "en": "Bloat (mild)",
+        "kn": "ಹೊಟ್ಟೆ ಉಬ್ಬರ (ಸೌಮ್ಯ)"
       },
-      "give": { "en": "Small balls with salt 3–4×/day for 3 days" },
-      "vet_if": { "en": "Severe swelling or breathing trouble" }
+      "ingredients": {
+        "en": "Onion 100 g, garlic 10, dry chilli 2, cumin, turmeric, pepper 10 g each, betel 10, ginger 100 g, jaggery 100 g",
+        "kn": "ಈರುಳ್ಳಿ 100 ಗ್ರಾಂ, ಬೆಳ್ಳುಳ್ಳಿ 10, ಒಣ ಮೆಣಸಿನಕಾಯಿ 2, ಜೀರಿಗೆ, ಅರಿಶಿನ, ಮೆಣಸು ತಲಾ 10 ಗ್ರಾಂ, ವೀಳ್ಯದೆಲೆ 10, ಶುಂಠಿ 100 ಗ್ರಾಂ, ಬೆಲ್ಲ 100 ಗ್ರಾಂ"
+      },
+      "give": {
+        "en": "Small balls with salt 3–4×/day for 3 days",
+        "kn": "ಉಪ್ಪಿನೊಂದಿಗೆ ಸಣ್ಣ ಉಂಡೆಗಳು ದಿನಕ್ಕೆ 3–4 ಬಾರಿ 3 ದಿನ"
+      },
+      "vet_if": {
+        "en": "Severe swelling or breathing trouble",
+        "kn": "ತೀವ್ರ ಊತ ಅಥವಾ ಉಸಿರಾಟದ ತೊಂದರೆ"
+      }
     },
     {
       "id": "R19",
-      "for": { "en": "Diarrhoea" },
-      "ingredients": {
-        "en": "Fenugreek 10 g, cumin 10 g, poppy 5 g, asafoetida 5 g (roasted), onion 1, garlic 1, turmeric 10 g, curry leaves 1 handful, pepper 10 g, jaggery 100 g"
+      "for": {
+        "en": "Diarrhoea",
+        "kn": "ಭೇದಿ"
       },
-      "give": { "en": "Small balls once a day for 1–3 days" }
+      "ingredients": {
+        "en": "Fenugreek 10 g, cumin 10 g, poppy 5 g, asafoetida 5 g (roasted), onion 1, garlic 1, turmeric 10 g, curry leaves 1 handful, pepper 10 g, jaggery 100 g",
+        "kn": "ಮೆಂತ್ಯ 10 ಗ್ರಾಂ, ಜೀರಿಗೆ 10 ಗ್ರಾಂ, ಗಸಗಸೆ 5 ಗ್ರಾಂ, ಇಂಗು 5 ಗ್ರಾಂ (ಹುರಿದ), ಈರುಳ್ಳಿ 1, ಬೆಳ್ಳುಳ್ಳಿ 1, ಅರಿಶಿನ 10 ಗ್ರಾಂ, ಕರಿಬೇವು 1 ಹಿಡಿ, ಮೆಣಸು 10 ಗ್ರಾಂ, ಬೆಲ್ಲ 100 ಗ್ರಾಂ"
+      },
+      "give": {
+        "en": "Small balls once a day for 1–3 days",
+        "kn": "ಸಣ್ಣ ಉಂಡೆಗಳು ದಿನಕ್ಕೆ ಒಮ್ಮೆ 1–3 ದಿನ"
+      }
     },
     {
       "id": "R20",
-      "for": { "en": "Worms" },
+      "for": {
+        "en": "Worms",
+        "kn": "ಜಂತು ಹುಳುಗಳು"
+      },
       "ingredients": {
-        "en": "Onion 1, garlic 5, mustard 10 g, neem 1 handful, cumin 10 g, bitter gourd 50 g, turmeric 5 g, pepper 5 g, banana stem 100 g, tumbe 1 handful, jaggery 100 g"
+        "en": "Onion 1, garlic 5, mustard 10 g, neem 1 handful, cumin 10 g, bitter gourd 50 g, turmeric 5 g, pepper 5 g, banana stem 100 g, tumbe 1 handful, jaggery 100 g",
+        "kn": "ಈರುಳ್ಳಿ 1, ಬೆಳ್ಳುಳ್ಳಿ 5, ಸಾಸಿವೆ 10 ಗ್ರಾಂ, ಬೇವು 1 ಹಿಡಿ, ಜೀರಿಗೆ 10 ಗ್ರಾಂ, ಹಾಗಲಕಾಯಿ 50 ಗ್ರಾಂ, ಅರಿಶಿನ 5 ಗ್ರಾಂ, ಮೆಣಸು 5 ಗ್ರಾಂ, ಬಾಳೆ ದಿಂಡು 100 ಗ್ರಾಂ, ತುಂಬೆ 1 ಹಿಡಿ, ಬೆಲ್ಲ 100 ಗ್ರಾಂ"
       },
       "give": {
-        "en": "Small balls with salt once a day for 3 days; drug deworming is still the main method"
+        "en": "Small balls with salt once a day for 3 days; drug deworming is still the main method",
+        "kn": "ಉಪ್ಪಿನೊಂದಿಗೆ ಸಣ್ಣ ಉಂಡೆಗಳು ದಿನಕ್ಕೆ ಒಮ್ಮೆ 3 ದಿನ; ಜಂತುನಾಶಕ ಔಷಧಿಯೇ ಮುಖ್ಯ ವಿಧಾನ"
       }
     },
     {
       "id": "R22",
-      "for": { "en": "Poisoning" },
+      "for": {
+        "en": "Poisoning",
+        "kn": "ವಿಷಬಾಧೆ"
+      },
       "severity": "emergency",
       "give": {
-        "en": "Call vet now; while waiting: R3 dose, then tamarind 1 kg soaked in 1 L water + juice of 1 kg moringa leaves + jaggery, 200 ml every 2 h"
+        "en": "Call vet now; while waiting: R3 dose, then tamarind 1 kg soaked in 1 L water + juice of 1 kg moringa leaves + jaggery, 200 ml every 2 h",
+        "kn": "ಈಗಲೇ ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ; ಕಾಯುವಾಗ: R3 ಪ್ರಮಾಣ, ನಂತರ 1 ಲೀ ನೀರಿನಲ್ಲಿ ನೆನೆಸಿದ 1 ಕೆಜಿ ಹುಣಸೆಹಣ್ಣು + 1 ಕೆಜಿ ನುಗ್ಗೆ ಎಲೆಯ ರಸ + ಬೆಲ್ಲ, ಪ್ರತಿ 2 ಗಂಟೆಗೆ 200 ಮಿಲೀ"
       }
     },
     {
       "id": "R23",
-      "for": { "en": "Cow cannot stand" },
+      "for": {
+        "en": "Cow cannot stand",
+        "kn": "ಹಸು ಎದ್ದು ನಿಲ್ಲಲಾಗುತ್ತಿಲ್ಲ"
+      },
       "severity": "emergency",
       "give": {
-        "en": "Call vet now for IV calcium (milk fever); support only: eggs, moringa and Cissus paste alongside vet care; don't force her up"
+        "en": "Call vet now for IV calcium (milk fever); support only: eggs, moringa and Cissus paste alongside vet care; don't force her up",
+        "kn": "ಸಿರೆಗೆ ಕ್ಯಾಲ್ಸಿಯಂಗಾಗಿ ಈಗಲೇ ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ (ಹಾಲು ಜ್ವರ); ಬೆಂಬಲಕ್ಕೆ ಮಾತ್ರ: ಪಶುವೈದ್ಯರ ಚಿಕಿತ್ಸೆಯೊಂದಿಗೆ ಮೊಟ್ಟೆ, ನುಗ್ಗೆ ಮತ್ತು ಮಂಗರವಳ್ಳಿ ಪೇಸ್ಟ್; ಬಲವಂತವಾಗಿ ಎಬ್ಬಿಸಬೇಡಿ"
       }
     },
     {
       "id": "R24",
-      "for": { "en": "Joint swelling" },
-      "ingredients": {
-        "en": "Aloe 100 g, lime 10 g, Cissus 100 g, turmeric 15 g, garlic 5, sesame oil 1 L"
+      "for": {
+        "en": "Joint swelling",
+        "kn": "ಕೀಲು ಊತ"
       },
-      "give": { "en": "Boil paste in oil, cool, apply 4–5×/day + warm fomentation 2×/day" }
+      "ingredients": {
+        "en": "Aloe 100 g, lime 10 g, Cissus 100 g, turmeric 15 g, garlic 5, sesame oil 1 L",
+        "kn": "ಲೋಳೆಸರ 100 ಗ್ರಾಂ, ಸುಣ್ಣ 10 ಗ್ರಾಂ, ಮಂಗರವಳ್ಳಿ 100 ಗ್ರಾಂ, ಅರಿಶಿನ 15 ಗ್ರಾಂ, ಬೆಳ್ಳುಳ್ಳಿ 5, ಎಳ್ಳೆಣ್ಣೆ 1 ಲೀ"
+      },
+      "give": {
+        "en": "Boil paste in oil, cool, apply 4–5×/day + warm fomentation 2×/day",
+        "kn": "ಪೇಸ್ಟ್ ಅನ್ನು ಎಣ್ಣೆಯಲ್ಲಿ ಕುದಿಸಿ, ತಣಿಸಿ, ದಿನಕ್ಕೆ 4–5 ಬಾರಿ ಹಚ್ಚಿ + ದಿನಕ್ಕೆ 2 ಬಾರಿ ಬಿಸಿ ಶಾಖ ಕೊಡಿ"
+      }
     }
   ]
 }

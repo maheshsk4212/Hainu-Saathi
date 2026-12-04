@@ -8,6 +8,7 @@ import { NumberStepper } from '../../components/NumberStepper'
 import { PageHeader } from '../../components/PageHeader'
 import { Segmented } from '../../components/Segmented'
 import { SelectField } from '../../components/SelectField'
+import { StickyActions } from '../../components/StickyActions'
 import { TextField } from '../../components/TextField'
 import { NotFoundCard } from '../help/NotFoundCard'
 import { ANIMAL_STATUS, BREEDS, type Animal } from '../../db/db'
@@ -164,7 +165,9 @@ function Form({ animal }: { animal?: Animal }) {
           />
         </div>
       </Card>
-      <Button type="submit">{t('common.save')}</Button>
+      <StickyActions>
+        <Button type="submit">{t('common.save')}</Button>
+      </StickyActions>
       {animal && (
         <Button
           variant="danger"

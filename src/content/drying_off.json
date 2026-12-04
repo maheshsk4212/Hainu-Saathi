@@ -1,13 +1,28 @@
 {
-  "when": { "en": "6.5–7 months pregnant (or 7.5 months after successful AI), over 15 days" },
+  "when": {
+    "en": "6.5–7 months pregnant (or 7.5 months after successful AI), over 15 days",
+    "kn": "6.5–7 ತಿಂಗಳ ಗರ್ಭ (ಅಥವಾ ಯಶಸ್ವಿ ಗರ್ಭಧಾರಣೆಯ 7.5 ತಿಂಗಳ ನಂತರ), 15 ದಿನಗಳಲ್ಲಿ"
+  },
   "days_1_7": {
     "oil_cake": [1.5, 1, 0.5, 0],
     "maize_grits": [2, 1, 0.5, 0],
     "dry_fodder": [3, 4, 4, 4],
     "status": "unconfirmed"
   },
-  "days_8_11": { "en": "Milk once a day, mornings" },
-  "days_12_15": { "en": "Milk every other day" },
-  "after": { "en": "Keep low feed 1 more week at 0.8–1 L; restore cake and maize when milk stops" },
-  "alert": { "en": "Still 2–3 L after 15 days → call vet" }
+  "days_8_11": {
+    "en": "Milk once a day, mornings",
+    "kn": "ದಿನಕ್ಕೆ ಒಮ್ಮೆ, ಬೆಳಿಗ್ಗೆ ಮಾತ್ರ ಹಾಲು ಕರೆಯಿರಿ"
+  },
+  "days_12_15": {
+    "en": "Milk every other day",
+    "kn": "ದಿನ ಬಿಟ್ಟು ದಿನ ಹಾಲು ಕರೆಯಿರಿ"
+  },
+  "after": {
+    "en": "Keep low feed 1 more week at 0.8–1 L; restore cake and maize when milk stops",
+    "kn": "0.8–1 ಲೀ ಇರುವಾಗ ಇನ್ನೂ 1 ವಾರ ಕಡಿಮೆ ಆಹಾರ ಮುಂದುವರಿಸಿ; ಹಾಲು ನಿಂತ ಮೇಲೆ ಹಿಂಡಿ ಮತ್ತು ಮೆಕ್ಕೆಜೋಳ ಮತ್ತೆ ಕೊಡಿ"
+  },
+  "alert": {
+    "en": "Still 2–3 L after 15 days → call vet",
+    "kn": "15 ದಿನದ ನಂತರವೂ 2–3 ಲೀ ಇದ್ದರೆ → ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡಿ"
+  }
 }

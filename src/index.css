@@ -1,7 +1,9 @@
 @import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
 @import '@fontsource/inter/latin-600.css';
 @import '@fontsource/inter/latin-700.css';
 @import '@fontsource/noto-sans-kannada/kannada-400.css';
+@import '@fontsource/noto-sans-kannada/kannada-500.css';
 @import '@fontsource/noto-sans-kannada/kannada-600.css';
 @import '@fontsource/noto-sans-kannada/kannada-700.css';
 
@@ -37,6 +39,14 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+  }
+  /* Sunlight: heavier text and thicker outlines read better in glare. */
+  .sunlight body {
+    font-weight: 500;
+  }
+  .sunlight .border,
+  .sunlight .border-2 {
+    border-width: 2px;
   }
   /* Numbers line up and stay readable */
   .num {

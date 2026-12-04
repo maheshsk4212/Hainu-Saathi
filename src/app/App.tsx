@@ -14,9 +14,11 @@ import { RemedyDetailPage } from '../features/help/RemedyDetailPage'
 import { SymptomCheckerPage } from '../features/help/SymptomCheckerPage'
 import { DiseasePage } from '../features/help/DiseasePage'
 import { VaccinesPage } from '../features/help/VaccinesPage'
+import { InstallPage } from '../features/help/InstallPage'
 import { ToolPage } from '../features/tools/ToolPage'
 import { LearnSectionPage } from '../features/learn/LearnSectionPage'
 import { SettingsPage } from '../features/settings/SettingsPage'
+import { FieldNotesPage } from '../features/settings/FieldNotesPage'
 import { useText } from '../lib/i18n'
 import { buttonClass } from '../components/Button'
 
@@ -53,7 +55,9 @@ export function AppRoutes() {
         <Route path="help/remedies/:id" element={<RemedyDetailPage />} />
         <Route path="help/vaccines" element={<VaccinesPage />} />
         <Route path="help/contacts" element={<ContactsPage />} />
+        <Route path="help/install" element={<InstallPage />} />
         <Route path="settings" element={<SettingsPage />} />
+        <Route path="settings/notes" element={<FieldNotesPage />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

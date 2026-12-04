@@ -103,6 +103,16 @@ export interface MonthlyRecord {
   revenue: number
 }
 
+/** Field-test notes: problems and ideas found while using the app on the farm (phase 5). */
+export interface FieldNote {
+  id: string
+  createdAt: string
+  screen: string
+  text: string
+  kind: 'problem' | 'idea'
+  fixed: boolean
+}
+
 export class HainuDB extends Dexie {
   farm!: EntityTable<Farm, 'id'>
   animals!: EntityTable<Animal, 'id'>
@@ -110,6 +120,7 @@ export class HainuDB extends Dexie {
   tasks!: EntityTable<Task, 'id'>
   setupProgress!: EntityTable<SetupProgress, 'stepId'>
   monthlyRecords!: EntityTable<MonthlyRecord, 'id'>
+  fieldNotes!: EntityTable<FieldNote, 'id'>
 
   constructor(name = 'hainu_saathi') {
     super(name)
@@ -121,6 +132,7 @@ export class HainuDB extends Dexie {
       setupProgress: 'stepId',
       monthlyRecords: 'id, month',
     })
+    this.version(2).stores({ fieldNotes: 'id, createdAt' })
   }
 }
 
@@ -133,6 +145,7 @@ export const TABLES = [
   'tasks',
   'setupProgress',
   'monthlyRecords',
+  'fieldNotes',
 ] as const
 export type TableName = (typeof TABLES)[number]
 

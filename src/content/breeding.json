@@ -7,7 +7,8 @@
     "late_8h": 10
   },
   "am_pm_rule": {
-    "en": "Seen morning → AI evening; seen evening → AI next morning"
+    "en": "Seen morning → AI evening; seen evening → AI next morning",
+    "kn": "ಬೆಳಿಗ್ಗೆ ಬೆದೆ ಕಂಡರೆ → ಸಂಜೆ ಗರ್ಭಧಾರಣೆ; ಸಂಜೆ ಕಂಡರೆ → ಮರುದಿನ ಬೆಳಿಗ್ಗೆ ಗರ್ಭಧಾರಣೆ"
   },
   "heifer_min_weight_kg": {
     "hf_cross": 250,
@@ -16,63 +17,79 @@
     "amrit_mahal": 180
   },
   "heifer_rule": {
-    "en": "Skip first heat; breed from second heat, about 13–15 months"
+    "en": "Skip first heat; breed from second heat, about 13–15 months",
+    "kn": "ಮೊದಲ ಬೆದೆ ಬಿಡಿ; ಎರಡನೇ ಬೆದೆಯಿಂದ ಗರ್ಭಧಾರಣೆ, ಸುಮಾರು 13–15 ತಿಂಗಳು"
   },
   "ai_after_calving_days": "45–90",
   "gestation_days": 283,
   "dry_off_after_ai_days": 228,
   "dry_off": {
-    "en": "7.5 months after successful AI; ~60 dry days"
+    "en": "7.5 months after successful AI; ~60 dry days",
+    "kn": "ಯಶಸ್ವಿ ಗರ್ಭಧಾರಣೆಯ 7.5 ತಿಂಗಳ ನಂತರ; ಸುಮಾರು 60 ದಿನ ಬತ್ತಿಸಿದ ಅವಧಿ"
   },
   "sexed_semen": {
     "female_pct": 92,
     "use_in": {
-      "en": "Last 8 h of heat"
+      "en": "Last 8 h of heat",
+      "kn": "ಬೆದೆಯ ಕೊನೆಯ 8 ಗಂಟೆ"
     },
     "only_if": {
-      "en": "Weight > 350 kg, calvings 2–5"
+      "en": "Weight > 350 kg, calvings 2–5",
+      "kn": "ತೂಕ > 350 ಕೆಜಿ, 2–5 ಬಾರಿ ಕರು ಹಾಕಿರಬೇಕು"
     },
     "min_weight_kg": 350,
     "calvings": "2–5"
   },
   "heat_signs": [
     {
-      "en": "Stands when mounted"
+      "en": "Stands when mounted",
+      "kn": "ಮೇಲೆ ಹತ್ತಿದಾಗ ಅಲುಗಾಡದೆ ನಿಲ್ಲುತ್ತದೆ"
     },
     {
-      "en": "Clear mucus"
+      "en": "Clear mucus",
+      "kn": "ಸ್ಪಷ್ಟ ಲೋಳೆ ಸೋರುತ್ತದೆ"
     },
     {
-      "en": "Mounts others"
+      "en": "Mounts others",
+      "kn": "ಇತರ ಹಸುಗಳ ಮೇಲೆ ಹತ್ತುತ್ತದೆ"
     },
     {
-      "en": "Eats less"
+      "en": "Eats less",
+      "kn": "ಕಡಿಮೆ ತಿನ್ನುತ್ತದೆ"
     },
     {
-      "en": "Restless"
+      "en": "Restless",
+      "kn": "ಚಡಪಡಿಸುತ್ತದೆ"
     },
     {
-      "en": "Swollen vulva"
+      "en": "Swollen vulva",
+      "kn": "ಯೋನಿ ಊದಿರುತ್ತದೆ"
     }
   ],
   "repeat_breeding_causes": [
     {
-      "en": "Wrong AI time"
+      "en": "Wrong AI time",
+      "kn": "ತಪ್ಪು ಸಮಯದಲ್ಲಿ ಗರ್ಭಧಾರಣೆ"
     },
     {
-      "en": "Mineral shortage (low magnesium)"
+      "en": "Mineral shortage (low magnesium)",
+      "kn": "ಖನಿಜ ಕೊರತೆ (ಮೆಗ್ನೀಸಿಯಂ ಕಡಿಮೆ)"
     },
     {
-      "en": "Retained placenta"
+      "en": "Retained placenta",
+      "kn": "ಮಾಸು ಬೀಳದಿರುವುದು"
     },
     {
-      "en": "Uterine infection"
+      "en": "Uterine infection",
+      "kn": "ಗರ್ಭಕೋಶದ ಸೋಂಕು"
     },
     {
-      "en": "No deworming"
+      "en": "No deworming",
+      "kn": "ಜಂತುನಾಶಕ ಕೊಡದಿರುವುದು"
     },
     {
-      "en": "Poor feeding"
+      "en": "Poor feeding",
+      "kn": "ಸರಿಯಾದ ಆಹಾರ ಇಲ್ಲದಿರುವುದು"
     }
   ],
   "lactation": [

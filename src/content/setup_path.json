@@ -2,130 +2,354 @@
   "steps": [
     {
       "id": 1,
-      "title": { "en": "Plan, train, budget" },
+      "title": {
+        "en": "Plan, train, budget",
+        "kn": "ಯೋಜನೆ, ತರಬೇತಿ, ಬಜೆಟ್"
+      },
       "tasks": [
-        { "en": "Attend 2-day training" },
-        { "en": "Get milk price in writing" },
-        { "en": "Check land, water, power, credit" },
-        { "en": "Plan with realistic numbers" }
+        {
+          "en": "Attend 2-day training",
+          "kn": "2 ದಿನದ ತರಬೇತಿಗೆ ಹಾಜರಾಗಿ"
+        },
+        {
+          "en": "Get milk price in writing",
+          "kn": "ಹಾಲಿನ ಬೆಲೆಯನ್ನು ಲಿಖಿತವಾಗಿ ಪಡೆಯಿರಿ"
+        },
+        {
+          "en": "Check land, water, power, credit",
+          "kn": "ಜಮೀನು, ನೀರು, ವಿದ್ಯುತ್, ಸಾಲ ಪರಿಶೀಲಿಸಿ"
+        },
+        {
+          "en": "Plan with realistic numbers",
+          "kn": "ವಾಸ್ತವಿಕ ಅಂಕಿಗಳೊಂದಿಗೆ ಯೋಜಿಸಿ"
+        }
       ]
     },
     {
       "id": 2,
-      "title": { "en": "Land, soil, water" },
+      "title": {
+        "en": "Land, soil, water",
+        "kn": "ಜಮೀನು, ಮಣ್ಣು, ನೀರು"
+      },
       "tasks": [
-        { "en": "Soil test" },
-        { "en": "Rain trenches and bunds" },
-        { "en": "Unlined pond 15×15×15 ft per 3 acres" },
-        { "en": "Gliricidia live fence" },
-        { "en": "Start compost" }
+        {
+          "en": "Soil test",
+          "kn": "ಮಣ್ಣು ಪರೀಕ್ಷೆ"
+        },
+        {
+          "en": "Rain trenches and bunds",
+          "kn": "ಮಳೆ ನೀರಿನ ಕಂದಕ ಮತ್ತು ಬದುಗಳು"
+        },
+        {
+          "en": "Unlined pond 15×15×15 ft per 3 acres",
+          "kn": "ಪ್ರತಿ 3 ಎಕರೆಗೆ 15×15×15 ಅಡಿ ಲೈನಿಂಗ್ ಇಲ್ಲದ ಹೊಂಡ"
+        },
+        {
+          "en": "Gliricidia live fence",
+          "kn": "ಗ್ಲಿರಿಸಿಡಿಯಾ ಜೀವಂತ ಬೇಲಿ"
+        },
+        {
+          "en": "Start compost",
+          "kn": "ಕಾಂಪೋಸ್ಟ್ ಶುರು ಮಾಡಿ"
+        }
       ]
     },
     {
       "id": 3,
-      "title": { "en": "Grow fodder" },
+      "title": {
+        "en": "Grow fodder",
+        "kn": "ಮೇವು ಬೆಳೆಯಿರಿ"
+      },
       "tasks": [
-        { "en": "Raised beds" },
-        { "en": "Plant Super + Cumbu Napier" },
-        { "en": "Legume patch" },
-        { "en": "Tree fodder borders" },
-        { "en": "Sugarcane in batches" }
+        {
+          "en": "Raised beds",
+          "kn": "ಎತ್ತರದ ಮಡಿಗಳು"
+        },
+        {
+          "en": "Plant Super + Cumbu Napier",
+          "kn": "ಸೂಪರ್ + ಕಂಬು ನೇಪಿಯರ್ ನೆಡಿ"
+        },
+        {
+          "en": "Legume patch",
+          "kn": "ದ್ವಿದಳ ಮೇವಿನ ತುಂಡು"
+        },
+        {
+          "en": "Tree fodder borders",
+          "kn": "ಅಂಚುಗಳಲ್ಲಿ ಮರದ ಮೇವು"
+        },
+        {
+          "en": "Sugarcane in batches",
+          "kn": "ಹಂತ ಹಂತವಾಗಿ ಕಬ್ಬು"
+        }
       ]
     },
     {
       "id": 4,
-      "title": { "en": "Make silage" },
+      "title": {
+        "en": "Make silage",
+        "kn": "ಸೈಲೇಜ್ ಮಾಡಿ"
+      },
       "tasks": [
-        { "en": "First cut ~70–90 days" },
-        { "en": "Ensile with sugar source" },
-        { "en": "Store 3+ months" }
+        {
+          "en": "First cut ~70–90 days",
+          "kn": "ಮೊದಲ ಕಟಾವು ಸುಮಾರು 70–90 ದಿನ"
+        },
+        {
+          "en": "Ensile with sugar source",
+          "kn": "ಸಿಹಿ ಮೂಲದೊಂದಿಗೆ ಸೈಲೇಜ್ ಮಾಡಿ"
+        },
+        {
+          "en": "Store 3+ months",
+          "kn": "3+ ತಿಂಗಳಿಗೆ ಸಂಗ್ರಹಿಸಿ"
+        }
       ]
     },
     {
       "id": 5,
-      "title": { "en": "Build shed" },
+      "title": {
+        "en": "Build shed",
+        "kn": "ಕೊಟ್ಟಿಗೆ ಕಟ್ಟಿ"
+      },
       "tasks": [
-        { "en": "East–west" },
-        { "en": "22 ft section" },
-        { "en": "Sloped floor" },
-        { "en": "Mats" },
-        { "en": "Water tubs" },
-        { "en": "Paddock" },
-        { "en": "Fans/sprinklers" }
+        {
+          "en": "East–west",
+          "kn": "ಪೂರ್ವ–ಪಶ್ಚಿಮ"
+        },
+        {
+          "en": "22 ft section",
+          "kn": "22 ಅಡಿ ಅಡ್ಡಳತೆ"
+        },
+        {
+          "en": "Sloped floor",
+          "kn": "ಇಳಿಜಾರು ನೆಲ"
+        },
+        {
+          "en": "Mats",
+          "kn": "ಮ್ಯಾಟ್‌ಗಳು"
+        },
+        {
+          "en": "Water tubs",
+          "kn": "ನೀರಿನ ತೊಟ್ಟಿಗಳು"
+        },
+        {
+          "en": "Paddock",
+          "kn": "ಮೇಯುವ ಅಂಗಳ"
+        },
+        {
+          "en": "Fans/sprinklers",
+          "kn": "ಫ್ಯಾನ್/ಸ್ಪ್ರಿಂಕ್ಲರ್"
+        }
       ]
     },
     {
       "id": 6,
-      "title": { "en": "Biogas and compost" },
+      "title": {
+        "en": "Biogas and compost",
+        "kn": "ಜೈವಿಕ ಅನಿಲ ಮತ್ತು ಕಾಂಪೋಸ್ಟ್"
+      },
       "tasks": [
-        { "en": "Biogas unit" },
-        { "en": "Slurry pit" },
-        { "en": "Compost site on raised ground" }
+        {
+          "en": "Biogas unit",
+          "kn": "ಜೈವಿಕ ಅನಿಲ ಘಟಕ"
+        },
+        {
+          "en": "Slurry pit",
+          "kn": "ಸ್ಲರಿ ಗುಂಡಿ"
+        },
+        {
+          "en": "Compost site on raised ground",
+          "kn": "ಎತ್ತರದ ಜಾಗದಲ್ಲಿ ಕಾಂಪೋಸ್ಟ್"
+        }
       ]
     },
     {
       "id": 7,
-      "title": { "en": "Buy first 3 cows" },
+      "title": {
+        "en": "Buy first 3 cows",
+        "kn": "ಮೊದಲ 3 ಹಸುಗಳನ್ನು ಖರೀದಿಸಿ"
+      },
       "tasks": [
-        { "en": "Use selection checklist" },
-        { "en": "Test" },
-        { "en": "Quarantine" },
-        { "en": "Vaccinate" },
-        { "en": "Deworm" }
+        {
+          "en": "Use selection checklist",
+          "kn": "ಆಯ್ಕೆ ಪಟ್ಟಿ ಬಳಸಿ"
+        },
+        {
+          "en": "Test",
+          "kn": "ಪರೀಕ್ಷೆ"
+        },
+        {
+          "en": "Quarantine",
+          "kn": "ಪ್ರತ್ಯೇಕವಾಗಿ ಇಡಿ"
+        },
+        {
+          "en": "Vaccinate",
+          "kn": "ಲಸಿಕೆ ಹಾಕಿಸಿ"
+        },
+        {
+          "en": "Deworm",
+          "kn": "ಜಂತುನಾಶಕ ಕೊಡಿ"
+        }
       ]
     },
     {
       "id": 8,
-      "title": { "en": "Start TMR" },
-      "tasks": [{ "en": "Weigh" }, { "en": "Mix" }, { "en": "Feed by stage" }]
+      "title": {
+        "en": "Start TMR",
+        "kn": "ಟಿಎಂಆರ್ ಶುರು ಮಾಡಿ"
+      },
+      "tasks": [
+        {
+          "en": "Weigh",
+          "kn": "ತೂಕ ಮಾಡಿ"
+        },
+        {
+          "en": "Mix",
+          "kn": "ಬೆರೆಸಿ"
+        },
+        {
+          "en": "Feed by stage",
+          "kn": "ಹಂತದ ಪ್ರಕಾರ ಕೊಡಿ"
+        }
+      ]
     },
     {
       "id": 9,
-      "title": { "en": "Clean milking" },
+      "title": {
+        "en": "Clean milking",
+        "kn": "ಸ್ವಚ್ಛ ಹಾಲು ಕರೆಯುವಿಕೆ"
+      },
       "tasks": [
-        { "en": "8-step routine" },
-        { "en": "CMT every 15 days" },
-        { "en": "Chill to 4 °C" }
+        {
+          "en": "8-step routine",
+          "kn": "8 ಹಂತದ ಕ್ರಮ"
+        },
+        {
+          "en": "CMT every 15 days",
+          "kn": "ಪ್ರತಿ 15 ದಿನಕ್ಕೆ CMT"
+        },
+        {
+          "en": "Chill to 4 °C",
+          "kn": "4 °C ಗೆ ತಣಿಸಿ"
+        }
       ]
     },
     {
       "id": 10,
-      "title": { "en": "Calves" },
+      "title": {
+        "en": "Calves",
+        "kn": "ಕರುಗಳು"
+      },
       "tasks": [
-        { "en": "Colostrum" },
-        { "en": "Calf plan" },
-        { "en": "Starter" },
-        { "en": "Deworm" }
+        {
+          "en": "Colostrum",
+          "kn": "ಗಿಣ್ಣು ಹಾಲು"
+        },
+        {
+          "en": "Calf plan",
+          "kn": "ಕರುವಿನ ಯೋಜನೆ"
+        },
+        {
+          "en": "Starter",
+          "kn": "ಸ್ಟಾರ್ಟರ್"
+        },
+        {
+          "en": "Deworm",
+          "kn": "ಜಂತುನಾಶಕ"
+        }
       ]
     },
     {
       "id": 11,
-      "title": { "en": "Breeding" },
-      "tasks": [{ "en": "Heat watch 2–3×/day" }, { "en": "AI 45–90 days after calving" }]
+      "title": {
+        "en": "Breeding",
+        "kn": "ಸಂತಾನೋತ್ಪತ್ತಿ"
+      },
+      "tasks": [
+        {
+          "en": "Heat watch 2–3×/day",
+          "kn": "ದಿನಕ್ಕೆ 2–3 ಬಾರಿ ಬೆದೆ ಗಮನಿಸಿ"
+        },
+        {
+          "en": "AI 45–90 days after calving",
+          "kn": "ಕರು ಹಾಕಿದ 45–90 ದಿನದಲ್ಲಿ ಗರ್ಭಧಾರಣೆ"
+        }
+      ]
     },
     {
       "id": 12,
-      "title": { "en": "Health" },
+      "title": {
+        "en": "Health",
+        "kn": "ಆರೋಗ್ಯ"
+      },
       "tasks": [
-        { "en": "Vaccine calendar" },
-        { "en": "Tick control" },
-        { "en": "Vet contact saved" }
+        {
+          "en": "Vaccine calendar",
+          "kn": "ಲಸಿಕೆ ಕ್ಯಾಲೆಂಡರ್"
+        },
+        {
+          "en": "Tick control",
+          "kn": "ಉಣ್ಣೆ ನಿಯಂತ್ರಣ"
+        },
+        {
+          "en": "Vet contact saved",
+          "kn": "ಪಶುವೈದ್ಯರ ಸಂಖ್ಯೆ ಉಳಿಸಿ"
+        }
       ]
     },
     {
       "id": 13,
-      "title": { "en": "Side income" },
-      "tasks": [{ "en": "Kaveri poultry" }, { "en": "Vegetables" }, { "en": "Bees" }]
+      "title": {
+        "en": "Side income",
+        "kn": "ಹೆಚ್ಚುವರಿ ಆದಾಯ"
+      },
+      "tasks": [
+        {
+          "en": "Kaveri poultry",
+          "kn": "ಕಾವೇರಿ ಕೋಳಿ"
+        },
+        {
+          "en": "Vegetables",
+          "kn": "ತರಕಾರಿ"
+        },
+        {
+          "en": "Bees",
+          "kn": "ಜೇನು"
+        }
+      ]
     },
     {
       "id": 14,
-      "title": { "en": "Records" },
-      "tasks": [{ "en": "Monthly sheet" }, { "en": "Cost per litre" }]
+      "title": {
+        "en": "Records",
+        "kn": "ದಾಖಲೆಗಳು"
+      },
+      "tasks": [
+        {
+          "en": "Monthly sheet",
+          "kn": "ತಿಂಗಳ ಪಟ್ಟಿ"
+        },
+        {
+          "en": "Cost per litre",
+          "kn": "ಲೀಟರ್‌ಗೆ ವೆಚ್ಚ"
+        }
+      ]
     },
     {
       "id": 15,
-      "title": { "en": "Grow to 10 cows" },
-      "tasks": [{ "en": "Keep best heifers" }, { "en": "Match herd to fodder" }]
+      "title": {
+        "en": "Grow to 10 cows",
+        "kn": "10 ಹಸುಗಳವರೆಗೆ ಬೆಳೆಸಿ"
+      },
+      "tasks": [
+        {
+          "en": "Keep best heifers",
+          "kn": "ಉತ್ತಮ ಕಡಸುಗಳನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ"
+        },
+        {
+          "en": "Match herd to fodder",
+          "kn": "ಮೇವಿಗೆ ತಕ್ಕಂತೆ ಹಸುಗಳ ಸಂಖ್ಯೆ"
+        }
+      ]
     }
   ]
 }

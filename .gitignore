@@ -7,3 +7,7 @@ coverage
 playwright-report
 test-results
 .claude/skills/ui-ux-pro-max/
+
+# Playwright
+/test-results/
+/playwright-report/

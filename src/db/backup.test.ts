@@ -74,6 +74,24 @@ describe('backup', () => {
     expect([...new Uint8Array(await photo.arrayBuffer())]).toEqual([1, 2, 3])
   })
 
+  it('accepts an older backup without the field notes table', () => {
+    const old = {
+      app: 'hainu_saathi',
+      format: 1,
+      dbVersion: 1,
+      exportedAt: '2026-12-01T00:00:00.000Z',
+      tables: {
+        farm: [],
+        animals: [],
+        events: [],
+        tasks: [],
+        setupProgress: [],
+        monthlyRecords: [],
+      },
+    }
+    expect(parseBackup(JSON.stringify(old)).tables.fieldNotes).toEqual([])
+  })
+
   it('rejects files that are not our backup', () => {
     expect(() => parseBackup('not json')).toThrow(BackupError)
     expect(() => parseBackup('{"app":"other"}')).toThrow(BackupError)

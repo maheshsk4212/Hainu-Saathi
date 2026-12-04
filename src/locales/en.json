@@ -99,7 +99,9 @@
     "contentVersion": "Content version",
     "appVersion": "App version",
     "offlineReady": "Ready to use without internet",
-    "mode": "Today screen shows"
+    "mode": "Today screen shows",
+    "themeSunlight": "Sunlight",
+    "themeHelp": "Sunlight: black on white, for outdoors in bright sun."
   },
   "help": {
     "callFirst": "Sick or hurt animal? Call first",
@@ -118,6 +120,10 @@
     "contacts": {
       "title": "Phone numbers",
       "sub": "Vet, trainers, suppliers"
+    },
+    "install": {
+      "title": "Put the app on your phone",
+      "sub": "Open it from the home screen, works without internet"
     }
   },
   "contacts": {
@@ -732,5 +738,52 @@
     "planning": "I am planning a farm",
     "planningHelp": "Follow the setup path step by step",
     "skip": "Skip"
+  },
+  "install": {
+    "title": "Add to home screen",
+    "why": "Add Hainu Saathi to your home screen. It then opens like an app, full screen, and works in the shed without internet.",
+    "button": "Install the app",
+    "done": "Done – the app is on your home screen.",
+    "androidTitle": "Android phone (Chrome)",
+    "android1": "Open this app in Chrome.",
+    "android2": "Tap the three dots at the top right",
+    "android3": "Tap “Install app” or “Add to Home screen”.",
+    "android4": "Tap “Install”. The Hainu Saathi icon appears on your home screen.",
+    "iosTitle": "iPhone (Safari)",
+    "ios1": "Open this app in Safari.",
+    "ios2": "Tap the Share button",
+    "ios3": "Scroll down and tap “Add to Home Screen”",
+    "ios4": "Tap “Add” at the top right.",
+    "offline": "Open the app once with internet so it can save itself on the phone. After that it works offline. Your farm data stays only on this phone – use Settings → Backup to keep a copy."
+  },
+  "notes": {
+    "title": "Field-test notes",
+    "sub": "Write down problems and ideas while using the app",
+    "help": "Anything confusing, wrong or missing? Write it here as soon as you notice it. Share the list with the person who set up the app.",
+    "kindLabel": "Type",
+    "kind": {
+      "problem": "Problem",
+      "idea": "Idea"
+    },
+    "screenLabel": "Where in the app",
+    "screen": {
+      "today": "Today",
+      "herd": "Herd",
+      "tools": "Tools",
+      "learn": "Learn",
+      "help": "Help",
+      "settings": "Settings",
+      "other": "Other"
+    },
+    "textLabel": "What happened?",
+    "add": "Save note",
+    "open_one": "{{count}} open",
+    "open_other": "{{count}} open",
+    "share": "Share list",
+    "shared": "List shared (or copied).",
+    "shareTitle": "Hainu Saathi – field-test notes",
+    "markFixed": "Fixed",
+    "delete": "Delete note",
+    "deleteConfirm": "Delete this note?"
   }
 }

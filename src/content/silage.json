@@ -1,13 +1,37 @@
 {
   "steps": [
-    { "en": "Harvest Napier at ~70 days (maize 70–90 days)" },
-    { "en": "Chop 1–2 cm the same day (max 48 h)" },
-    { "en": "Add one sugar source per tonne" },
-    { "en": "Optional: Silo Sure 2 g in 2 L water per tonne" },
-    { "en": "Fill and press 1 ft at a time (680–740 kg/m³)" },
-    { "en": "Seal airtight, in shade" },
-    { "en": "Wait 10–15 days with culture, or 45 days without" },
-    { "en": "Use within 30–40 days of opening; keeps 1 year sealed" }
+    {
+      "en": "Harvest Napier at ~70 days (maize 70–90 days)",
+      "kn": "ನೇಪಿಯರ್ ಸುಮಾರು 70 ದಿನಕ್ಕೆ ಕಟಾವು (ಮೆಕ್ಕೆಜೋಳ 70–90 ದಿನ)"
+    },
+    {
+      "en": "Chop 1–2 cm the same day (max 48 h)",
+      "kn": "ಅದೇ ದಿನ 1–2 ಸೆಂಮೀ ತುಂಡು ಮಾಡಿ (ಗರಿಷ್ಠ 48 ಗಂಟೆ)"
+    },
+    {
+      "en": "Add one sugar source per tonne",
+      "kn": "ಪ್ರತಿ ಟನ್‌ಗೆ ಒಂದು ಸಿಹಿ ಮೂಲ ಸೇರಿಸಿ"
+    },
+    {
+      "en": "Optional: Silo Sure 2 g in 2 L water per tonne",
+      "kn": "ಬೇಕಿದ್ದರೆ: ಪ್ರತಿ ಟನ್‌ಗೆ 2 ಲೀ ನೀರಿನಲ್ಲಿ 2 ಗ್ರಾಂ ಸೈಲೋ ಶ್ಯೂರ್"
+    },
+    {
+      "en": "Fill and press 1 ft at a time (680–740 kg/m³)",
+      "kn": "ಒಮ್ಮೆಗೆ 1 ಅಡಿ ತುಂಬಿ ಒತ್ತಿ (680–740 ಕೆಜಿ/ಘನ ಮೀ)"
+    },
+    {
+      "en": "Seal airtight, in shade",
+      "kn": "ಗಾಳಿ ಹೋಗದಂತೆ ಮುಚ್ಚಿ, ನೆರಳಿನಲ್ಲಿ"
+    },
+    {
+      "en": "Wait 10–15 days with culture, or 45 days without",
+      "kn": "ಕಲ್ಚರ್ ಹಾಕಿದರೆ 10–15 ದಿನ, ಇಲ್ಲದಿದ್ದರೆ 45 ದಿನ ಕಾಯಿರಿ"
+    },
+    {
+      "en": "Use within 30–40 days of opening; keeps 1 year sealed",
+      "kn": "ತೆರೆದ 30–40 ದಿನದೊಳಗೆ ಬಳಸಿ; ಮುಚ್ಚಿದ್ದರೆ 1 ವರ್ಷ ಉಳಿಯುತ್ತದೆ"
+    }
   ],
   "sugar_per_tonne": {
     "sugarcane_kg": 100,
@@ -15,29 +39,71 @@
     "maize_powder_kg": 65,
     "plus_jaggery_kg": 5
   },
-  "silo_sure": { "g_per_tonne": 2, "water_L_per_tonne": 2 },
+  "silo_sure": {
+    "g_per_tonne": 2,
+    "water_L_per_tonne": 2
+  },
   "rules": [
-    { "en": "Only carbohydrates, never oil cake" },
-    { "en": "Discard mouldy patches" },
-    { "en": "Leftover in the manger is bad after 24 h" }
+    {
+      "en": "Only carbohydrates, never oil cake",
+      "kn": "ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮಾತ್ರ, ಹಿಂಡಿ ಎಂದಿಗೂ ಬೇಡ"
+    },
+    {
+      "en": "Discard mouldy patches",
+      "kn": "ಬೂಸ್ಟ್ ಹಿಡಿದ ಭಾಗ ಬಿಸಾಡಿ"
+    },
+    {
+      "en": "Leftover in the manger is bad after 24 h",
+      "kn": "ತೊಟ್ಟಿಯಲ್ಲಿ ಉಳಿದದ್ದು 24 ಗಂಟೆಯ ನಂತರ ಕೆಟ್ಟದ್ದು"
+    }
   ],
   "quality": {
     "good": [
-      { "en": "Smells like bael (wood apple)" },
-      { "en": "Yellow-green to light brown" },
-      { "en": "pH 3.7–4.2" },
-      { "en": "Squeeze test: no drip" }
+      {
+        "en": "Smells like bael (wood apple)",
+        "kn": "ಬೇಲದ ಹಣ್ಣಿನ ವಾಸನೆ"
+      },
+      {
+        "en": "Yellow-green to light brown",
+        "kn": "ಹಳದಿ-ಹಸಿರು ಅಥವಾ ತಿಳಿ ಕಂದು"
+      },
+      {
+        "en": "pH 3.7–4.2",
+        "kn": "pH 3.7–4.2"
+      },
+      {
+        "en": "Squeeze test: no drip",
+        "kn": "ಹಿಂಡಿ ನೋಡಿ: ನೀರು ತೊಟ್ಟಿಕ್ಕಬಾರದು"
+      }
     ],
     "bad": [
-      { "en": "Rotten or ammonia smell" },
-      { "en": "Black or slimy" },
-      { "en": "Mould" },
-      { "en": "Hot" }
+      {
+        "en": "Rotten or ammonia smell",
+        "kn": "ಕೊಳೆತ ಅಥವಾ ಅಮೋನಿಯಾ ವಾಸನೆ"
+      },
+      {
+        "en": "Black or slimy",
+        "kn": "ಕಪ್ಪು ಅಥವಾ ಲೋಳೆ"
+      },
+      {
+        "en": "Mould",
+        "kn": "ಬೂಸ್ಟ್"
+      },
+      {
+        "en": "Hot",
+        "kn": "ಬಿಸಿ"
+      }
     ]
   },
   "stores": {
-    "bunker": { "en": "20+ cows, 15×8×6 ft, take from the open end" },
-    "pit": { "en": "≤10 cows, 6 ft (3 below + 3 above), take from the top" }
+    "bunker": {
+      "en": "20+ cows, 15×8×6 ft, take from the open end",
+      "kn": "20+ ಹಸುಗಳು, 15×8×6 ಅಡಿ, ತೆರೆದ ತುದಿಯಿಂದ ತೆಗೆಯಿರಿ"
+    },
+    "pit": {
+      "en": "≤10 cows, 6 ft (3 below + 3 above), take from the top",
+      "kn": "≤10 ಹಸುಗಳು, 6 ಅಡಿ (3 ಕೆಳಗೆ + 3 ಮೇಲೆ), ಮೇಲಿನಿಂದ ತೆಗೆಯಿರಿ"
+    }
   },
   "bunker_min_cows": 20,
   "pit_depth_ft": 6,

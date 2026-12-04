@@ -1,4 +1,4 @@
-import { BookUser, Leaf, Stethoscope, Syringe } from 'lucide-react'
+import { BookUser, Leaf, Smartphone, Stethoscope, Syringe } from 'lucide-react'
 import { CallButtons } from '../../components/CallButtons'
 import { ListLink } from '../../components/ListLink'
 import { useText } from '../../lib/i18n'
@@ -10,6 +10,7 @@ export function HelpPage() {
     { to: '/help/remedies', Icon: Leaf, key: 'remedies' },
     { to: '/help/vaccines', Icon: Syringe, key: 'vaccines' },
     { to: '/help/contacts', Icon: BookUser, key: 'contacts' },
+    { to: '/help/install', Icon: Smartphone, key: 'install' },
   ] as const
   return (
     <div className="flex flex-col gap-6">

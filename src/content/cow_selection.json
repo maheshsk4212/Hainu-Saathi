@@ -2,75 +2,193 @@
   "checks": [
     {
       "item": "teeth",
-      "label": { "en": "Teeth", "kn": "ಹಲ್ಲು" },
-      "good": { "en": "4–6 permanent teeth" }
+      "label": {
+        "en": "Teeth",
+        "kn": "ಹಲ್ಲು"
+      },
+      "good": {
+        "en": "4–6 permanent teeth",
+        "kn": "4–6 ಶಾಶ್ವತ ಹಲ್ಲುಗಳು"
+      }
     },
     {
       "item": "coat",
-      "label": { "en": "Coat", "kn": "ಚರ್ಮದ ಕೂದಲು" },
-      "good": { "en": "Shiny" },
-      "bad": { "en": "Rough, standing hair" }
+      "label": {
+        "en": "Coat",
+        "kn": "ಚರ್ಮದ ಕೂದಲು"
+      },
+      "good": {
+        "en": "Shiny",
+        "kn": "ಹೊಳಪು"
+      },
+      "bad": {
+        "en": "Rough, standing hair",
+        "kn": "ಒರಟು, ನಿಮಿರಿದ ಕೂದಲು"
+      }
     },
     {
       "item": "nose",
-      "label": { "en": "Nose", "kn": "ಮೂಗು" },
-      "good": { "en": "Moist" },
-      "bad": { "en": "Dry" }
+      "label": {
+        "en": "Nose",
+        "kn": "ಮೂಗು"
+      },
+      "good": {
+        "en": "Moist",
+        "kn": "ತೇವ"
+      },
+      "bad": {
+        "en": "Dry",
+        "kn": "ಒಣ"
+      }
     },
     {
       "item": "eyes",
-      "label": { "en": "Eyes", "kn": "ಕಣ್ಣು" },
-      "good": { "en": "Bright" },
-      "bad": { "en": "Watery" }
+      "label": {
+        "en": "Eyes",
+        "kn": "ಕಣ್ಣು"
+      },
+      "good": {
+        "en": "Bright",
+        "kn": "ಹೊಳೆಯುವ"
+      },
+      "bad": {
+        "en": "Watery",
+        "kn": "ನೀರು ಸುರಿಯುವ"
+      }
     },
     {
       "item": "gums",
-      "label": { "en": "Gums", "kn": "ವಸಡು" },
-      "good": { "en": "Rose-pink" },
-      "bad": { "en": "Pale or yellow" }
+      "label": {
+        "en": "Gums",
+        "kn": "ವಸಡು"
+      },
+      "good": {
+        "en": "Rose-pink",
+        "kn": "ಗುಲಾಬಿ ಬಣ್ಣ"
+      },
+      "bad": {
+        "en": "Pale or yellow",
+        "kn": "ಬಿಳುಚು ಅಥವಾ ಹಳದಿ"
+      }
     },
     {
       "item": "breathing",
-      "label": { "en": "Breathing", "kn": "ಉಸಿರಾಟ" },
-      "good": { "en": "Silent" },
-      "bad": { "en": "Audible" }
+      "label": {
+        "en": "Breathing",
+        "kn": "ಉಸಿರಾಟ"
+      },
+      "good": {
+        "en": "Silent",
+        "kn": "ಶಬ್ದ ಇಲ್ಲ"
+      },
+      "bad": {
+        "en": "Audible",
+        "kn": "ಶಬ್ದ ಕೇಳುತ್ತದೆ"
+      }
     },
     {
       "item": "ears",
-      "label": { "en": "Ears", "kn": "ಕಿವಿ" },
-      "good": { "en": "Upright" },
-      "bad": { "en": "Drooping" }
+      "label": {
+        "en": "Ears",
+        "kn": "ಕಿವಿ"
+      },
+      "good": {
+        "en": "Upright",
+        "kn": "ನೇರವಾಗಿ ನಿಂತಿರುವ"
+      },
+      "bad": {
+        "en": "Drooping",
+        "kn": "ಜೋತು ಬಿದ್ದಿರುವ"
+      }
     },
     {
       "item": "skin_pinch",
-      "label": { "en": "Skin pinch" },
-      "good": { "en": "Back in 2 s" },
-      "bad": { "en": "Slow = dehydrated" }
+      "label": {
+        "en": "Skin pinch",
+        "kn": "ಚರ್ಮ ಚಿವುಟಿ ನೋಡಿ"
+      },
+      "good": {
+        "en": "Back in 2 s",
+        "kn": "2 ಸೆಕೆಂಡಿನಲ್ಲಿ ಮರಳುತ್ತದೆ"
+      },
+      "bad": {
+        "en": "Slow = dehydrated",
+        "kn": "ನಿಧಾನ = ನೀರಿನ ಕೊರತೆ"
+      }
     },
     {
       "item": "udder_rear_view",
-      "label": { "en": "Udder (rear view)" },
-      "good": { "en": "Half-V" },
-      "bad": { "en": "U-shape" }
+      "label": {
+        "en": "Udder (rear view)",
+        "kn": "ಕೆಚ್ಚಲು (ಹಿಂದಿನಿಂದ)"
+      },
+      "good": {
+        "en": "Half-V",
+        "kn": "ಅರ್ಧ-V ಆಕಾರ"
+      },
+      "bad": {
+        "en": "U-shape",
+        "kn": "U ಆಕಾರ"
+      }
     },
-    { "item": "milk_vein", "label": { "en": "Milk vein" }, "good": { "en": "Zig-zag, 10–12 in" } },
+    {
+      "item": "milk_vein",
+      "label": {
+        "en": "Milk vein",
+        "kn": "ಹಾಲಿನ ನರ"
+      },
+      "good": {
+        "en": "Zig-zag, 10–12 in",
+        "kn": "ಅಂಕುಡೊಂಕು, 10–12 ಇಂಚು"
+      }
+    },
     {
       "item": "gait",
-      "label": { "en": "Walking", "kn": "ನಡಿಗೆ" },
-      "good": { "en": "Normal" },
-      "bad": { "en": "Limping" }
+      "label": {
+        "en": "Walking",
+        "kn": "ನಡಿಗೆ"
+      },
+      "good": {
+        "en": "Normal",
+        "kn": "ಸಾಮಾನ್ಯ"
+      },
+      "bad": {
+        "en": "Limping",
+        "kn": "ಕುಂಟುತ್ತದೆ"
+      }
     },
     {
       "item": "temperature_F",
-      "label": { "en": "Temperature (°F)" },
-      "good": { "en": "100–102.5" },
-      "bad": { "en": "> 102.5 fever" }
+      "label": {
+        "en": "Temperature (°F)",
+        "kn": "ದೇಹದ ಉಷ್ಣತೆ (°F)"
+      },
+      "good": {
+        "en": "100–102.5",
+        "kn": "100–102.5"
+      },
+      "bad": {
+        "en": "> 102.5 fever",
+        "kn": "> 102.5 ಜ್ವರ"
+      }
     }
   ],
   "also": [
-    { "en": "Milk her yourself AM and PM" },
-    { "en": "CMT test all 4 quarters" },
-    { "en": "Brucellosis/TB test" },
-    { "en": "Quarantine 2–3 weeks" }
+    {
+      "en": "Milk her yourself AM and PM",
+      "kn": "ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ ನೀವೇ ಹಾಲು ಕರೆದು ನೋಡಿ"
+    },
+    {
+      "en": "CMT test all 4 quarters",
+      "kn": "ಎಲ್ಲಾ 4 ಮೊಲೆಗಳಿಗೆ CMT ಪರೀಕ್ಷೆ"
+    },
+    {
+      "en": "Brucellosis/TB test",
+      "kn": "ಬ್ರೂಸೆಲ್ಲೋಸಿಸ್/ಕ್ಷಯ ಪರೀಕ್ಷೆ"
+    },
+    {
+      "en": "Quarantine 2–3 weeks",
+      "kn": "2–3 ವಾರ ಪ್ರತ್ಯೇಕವಾಗಿ ಇಡಿ"
+    }
   ]
 }

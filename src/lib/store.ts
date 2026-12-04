@@ -2,7 +2,7 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
 export type Lang = 'kn' | 'en'
-export type Theme = 'system' | 'light' | 'dark'
+export type Theme = 'system' | 'light' | 'dark' | 'sunlight'
 export type Mode = 'planning' | 'have_cows'
 
 type AppState = {

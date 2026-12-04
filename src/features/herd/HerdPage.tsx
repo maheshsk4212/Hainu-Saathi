@@ -42,10 +42,6 @@ export function HerdPage() {
     <div className="flex flex-col gap-4">
       <div className="flex items-center gap-2">
         <h1 className="flex-1 text-title font-bold">{t('herd.title')}</h1>
-        <Link to="/herd/new" className={buttonClass('primary')}>
-          <Plus aria-hidden size={22} />
-          {t('herd.add')}
-        </Link>
       </div>
 
       {animals.length === 0 ? (
@@ -100,7 +96,18 @@ export function HerdPage() {
             </label>
           )}
 
-          <ul className="flex flex-col gap-2">
+          {/* Add button near the thumb (one-hand use), above the bottom tabs */}
+          <Link
+            to="/herd/new"
+            className={buttonClass(
+              'primary',
+              'fixed bottom-[calc(80px+env(safe-area-inset-bottom))] right-4 z-10 min-h-[56px] rounded-full px-5 shadow-lg',
+            )}
+          >
+            <Plus aria-hidden size={24} />
+            {t('herd.add')}
+          </Link>
+          <ul className="flex flex-col gap-2 pb-16">
             {shown.map((a) => (
               <li key={a.id}>
                 <ListLink

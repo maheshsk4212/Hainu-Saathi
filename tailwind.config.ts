@@ -44,6 +44,26 @@ export const tokens = {
     text: '#EEF0EA',
     'text-muted': '#B3B8AA',
   },
+  /** Outdoors in bright sun: black on white, darker greens and borders, no greys below 10:1. */
+  sunlight: {
+    primary: '#1B5E20',
+    'primary-dark': '#0D3B12',
+    'primary-text': '#0D3B12',
+    'on-primary': '#FFFFFF',
+    accent: '#F9A825',
+    'on-accent': '#000000',
+    danger: '#9A0007',
+    'danger-text': '#8E0000',
+    'on-danger': '#FFFFFF',
+    warning: '#BF5000',
+    'warning-text': '#7A3300',
+    surface: '#FFFFFF',
+    background: '#FFFFFF',
+    border: '#4A4F44',
+    'border-input': '#000000',
+    text: '#000000',
+    'text-muted': '#2B2E27',
+  },
 } as const
 
 const hexToRgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(' ')
@@ -79,7 +99,11 @@ export default {
   },
   plugins: [
     plugin(({ addBase }) => {
-      addBase({ ':root': cssVars(tokens.light), '.dark': cssVars(tokens.dark) })
+      addBase({
+        ':root': cssVars(tokens.light),
+        '.dark': cssVars(tokens.dark),
+        '.sunlight': cssVars(tokens.sunlight),
+      })
     }),
   ],
 } satisfies Config

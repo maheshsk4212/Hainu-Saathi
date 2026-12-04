@@ -35,55 +35,68 @@
   ],
   "parts": {
     "walk": {
-      "en": "Walkway"
+      "en": "Walkway",
+      "kn": "ನಡೆದಾಡುವ ದಾರಿ"
     },
     "dung_channel": {
-      "en": "Dung channel"
+      "en": "Dung channel",
+      "kn": "ಸಗಣಿ ಕಾಲುವೆ"
     },
     "standing": {
-      "en": "Standing area"
+      "en": "Standing area",
+      "kn": "ನಿಲ್ಲುವ ಜಾಗ"
     },
     "manger": {
-      "en": "Manger"
+      "en": "Manger",
+      "kn": "ಮೇವಿನ ತೊಟ್ಟಿ"
     }
   },
   "total_width_ft": 22.4,
   "floor": {
-    "en": "3 in cement; ½ in grip ridges; 4 in kerb; slope 10–12 in end to end + 2 in drain drop"
+    "en": "3 in cement; ½ in grip ridges; 4 in kerb; slope 10–12 in end to end + 2 in drain drop",
+    "kn": "3 ಇಂಚು ಸಿಮೆಂಟ್; ½ ಇಂಚು ಜಾರದ ಗೆರೆಗಳು; 4 ಇಂಚು ಅಂಚುಗಟ್ಟೆ; ಒಂದು ತುದಿಯಿಂದ ಇನ್ನೊಂದಕ್ಕೆ 10–12 ಇಂಚು ಇಳಿಜಾರು + 2 ಇಂಚು ಚರಂಡಿ ಇಳಿತ"
   },
   "roof": {
     "poles_ft": {
-      "en": "Poles 12 ft long, 10 ft above floor, 10 ft apart"
+      "en": "Poles 12 ft long, 10 ft above floor, 10 ft apart",
+      "kn": "ಕಂಬಗಳು 12 ಅಡಿ ಉದ್ದ, ನೆಲದಿಂದ 10 ಅಡಿ ಎತ್ತರ, 10 ಅಡಿ ಅಂತರ"
     },
     "ridge_ft": 11,
     "eaves_ft": 8,
     "sheets": {
-      "en": "GI sheets 12 ft + 14 ft, 4 in air gap at the ridge"
+      "en": "GI sheets 12 ft + 14 ft, 4 in air gap at the ridge",
+      "kn": "GI ಶೀಟುಗಳು 12 ಅಡಿ + 14 ಅಡಿ, ಮೇಲ್ತುದಿಯಲ್ಲಿ 4 ಇಂಚು ಗಾಳಿ ಸಂದು"
     }
   },
   "neck_rail_ft": "3 (2.5–3.5)",
   "orientation": {
-    "en": "East–west, paddocks north and south"
+    "en": "East–west, paddocks north and south",
+    "kn": "ಪೂರ್ವ–ಪಶ್ಚಿಮ, ಮೇಯುವ ಅಂಗಳ ಉತ್ತರ ಮತ್ತು ದಕ್ಷಿಣಕ್ಕೆ"
   },
   "paddock_sqft_per_cow": {
     "ideal": 250,
     "minimum": 150
   },
   "water_tub": {
-    "en": "Base 1.5 ft, tub 1 ft deep, rim 2.5 ft"
+    "en": "Base 1.5 ft, tub 1 ft deep, rim 2.5 ft",
+    "kn": "ತಳ 1.5 ಅಡಿ, ತೊಟ್ಟಿ 1 ಅಡಿ ಆಳ, ಅಂಚು 2.5 ಅಡಿ"
   },
   "calf_pen": {
-    "en": "3–4 ft per calf × 10 ft"
+    "en": "3–4 ft per calf × 10 ft",
+    "kn": "ಪ್ರತಿ ಕರುವಿಗೆ 3–4 ಅಡಿ × 10 ಅಡಿ"
   },
   "lights": {
-    "en": "Sides only"
+    "en": "Sides only",
+    "kn": "ಬದಿಗಳಲ್ಲಿ ಮಾತ್ರ"
   },
   "cooling": {
-    "en": "No side walls; fans; sprinklers/foggers 11 AM–4 PM in Mar–May for crossbreds"
+    "en": "No side walls; fans; sprinklers/foggers 11 AM–4 PM in Mar–May for crossbreds",
+    "kn": "ಬದಿಯ ಗೋಡೆ ಬೇಡ; ಫ್ಯಾನ್; ಮಿಶ್ರತಳಿಗಳಿಗೆ ಮಾರ್ಚ್–ಮೇ ಬೆಳಿಗ್ಗೆ 11 – ಸಂಜೆ 4 ಸ್ಪ್ರಿಂಕ್ಲರ್/ಫಾಗರ್"
   },
   "machines": {
     "milking": {
-      "en": "1 bucket 5–10 cows, 2 above 10"
+      "en": "1 bucket 5–10 cows, 2 above 10",
+      "kn": "5–10 ಹಸುಗಳಿಗೆ 1 ಬಕೆಟ್, 10ಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ 2"
     },
     "chaff_cutter_cows": {
       "3HP": 5,
@@ -91,7 +104,8 @@
       "7.5HP": 20
     },
     "blades": {
-      "en": "3-blade for 1–2 cm"
+      "en": "3-blade for 1–2 cm",
+      "kn": "1–2 ಸೆಂಮೀ ತುಂಡಿಗೆ 3 ಬ್ಲೇಡ್"
     }
   }
 }

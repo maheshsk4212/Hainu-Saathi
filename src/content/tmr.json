@@ -53,7 +53,8 @@
       "kn": "ಅಡಿಗೆ ಸೋಡಾ"
     },
     "toxin_binder": {
-      "en": "Toxin binder"
+      "en": "Toxin binder",
+      "kn": "ವಿಷ ಬಂಧಕ (ಟಾಕ್ಸಿನ್ ಬೈಂಡರ್)"
     }
   },
   "stages": {
@@ -149,29 +150,36 @@
   },
   "rules": [
     {
-      "en": "Dry matter = 3% of body weight"
+      "en": "Dry matter = 3% of body weight",
+      "kn": "ಒಣ ಪದಾರ್ಥ = ದೇಹದ ತೂಕದ 3%"
     },
     {
-      "en": "Concentrate ≈ 400 g per litre of milk"
+      "en": "Concentrate ≈ 400 g per litre of milk",
+      "kn": "ಪ್ರತಿ ಲೀಟರ್ ಹಾಲಿಗೆ ಸುಮಾರು 400 ಗ್ರಾಂ ಹಿಂಡಿ-ಧಾನ್ಯ"
     },
     {
-      "en": "Feed oil cake dry, never soaked"
+      "en": "Feed oil cake dry, never soaked",
+      "kn": "ಹಿಂಡಿಯನ್ನು ಒಣದಾಗಿ ಕೊಡಿ, ಎಂದಿಗೂ ನೆನೆಸಬೇಡಿ"
     },
     {
-      "en": "No urea feeds"
+      "en": "No urea feeds",
+      "kn": "ಯೂರಿಯಾ ಇರುವ ಆಹಾರ ಬೇಡ"
     },
     {
-      "en": "Prefer mustard or soy cake; groundnut cake only dry and fresh (aflatoxin risk)"
+      "en": "Prefer mustard or soy cake; groundnut cake only dry and fresh (aflatoxin risk)",
+      "kn": "ಸಾಸಿವೆ ಅಥವಾ ಸೋಯಾ ಹಿಂಡಿ ಉತ್ತಮ; ಕಡಲೆಕಾಯಿ ಹಿಂಡಿ ಒಣ ಮತ್ತು ಹೊಸದಾದರೆ ಮಾತ್ರ (ಅಫ್ಲಾಟಾಕ್ಸಿನ್ ಅಪಾಯ)"
     },
     {
-      "en": "At rest, half the cows should be chewing cud; if not, add dry fodder"
+      "en": "At rest, half the cows should be chewing cud; if not, add dry fodder",
+      "kn": "ವಿಶ್ರಾಂತಿಯಲ್ಲಿ ಅರ್ಧ ಹಸುಗಳು ಮೆಲುಕು ಹಾಕುತ್ತಿರಬೇಕು; ಇಲ್ಲದಿದ್ದರೆ ಒಣ ಮೇವು ಹೆಚ್ಚಿಸಿ"
     }
   ],
   "oil_cakes": [
     {
       "id": "soya",
       "label": {
-        "en": "Soya cake"
+        "en": "Soya cake",
+        "kn": "ಸೋಯಾ ಹಿಂಡಿ"
       },
       "protein": "42–44%"
     },
@@ -219,6 +227,7 @@
   "concentrate_kg_per_L_milk": 0.4,
   "summer_months": [3, 4, 5],
   "summer_note": {
-    "en": "Summer (Mar–May): split TMR into 2 feeds"
+    "en": "Summer (Mar–May): split TMR into 2 feeds",
+    "kn": "ಬೇಸಿಗೆ (ಮಾರ್ಚ್–ಮೇ): ಟಿಎಂಆರ್ ಅನ್ನು 2 ಬಾರಿ ಹಂಚಿ ಕೊಡಿ"
   }
 }

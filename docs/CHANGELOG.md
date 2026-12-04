@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.5.0 – Phase 5: Polish + field test (2026-12-04)
+
+- Kannada for all 438 content strings that were missing (drafted by Claude; `docs/missing-kn.md` is now empty).
+  `docs/kn-review.csv` lists every Kannada string in the app (1,127; safety text first) for a native speaker;
+  `npm run kn:apply docs/kn-review.csv` puts their corrections back. A test checks every Kannada string keeps the
+  English numbers (doses, days, prices) and placeholders.
+- Sunlight theme (Settings → Screen colours): black on white, ≥ 9:1 text contrast, heavier text, thicker outlines.
+  Contrast table in `docs/field-checks.md`.
+- One-hand use: Save pinned above the bottom tabs on long forms; round Add button on Herd. Reach audit in
+  `docs/field-checks.md`.
+- "Add to home screen" guide (Help and Settings): Install button on Android Chrome, steps for Android and iPhone.
+- Field-test notes (Settings): write problems/ideas with the screen, mark fixed, share the open list; included in
+  backups (database version 2; older backups still restore). Two-week plan: `docs/field-test.md`.
+- Playwright smoke tests: onboarding, log heat → AI task, TMR; fail on any console error.
+- Netlify: Node 22, no-cache for the service worker/manifest/index, year-long cache for hashed assets, strict
+  Content-Security-Policy (same-site only) and security headers. Checked with the smoke tests under the same CSP.
+
 ## 0.4.0 – Phase 4: Herd + Today (2026-12-04)
 
 - Herd: add, edit and delete animals (tag, name, breed, sex, status, birth date, weight, notes, photo shrunk

@@ -8,6 +8,7 @@ import { NumberStepper } from '../../components/NumberStepper'
 import { PageHeader } from '../../components/PageHeader'
 import { Segmented } from '../../components/Segmented'
 import { SelectField } from '../../components/SelectField'
+import { StickyActions } from '../../components/StickyActions'
 import { TextField } from '../../components/TextField'
 import { content } from '../../content'
 import type { Animal, FarmEvent } from '../../db/db'
@@ -277,9 +278,11 @@ function LogForm({ type, animal }: { type: Loggable; animal: Animal }) {
         <HeatPlanCard seen={date} weightKg={animal.weightKg} calvings={calvings} />
       )}
 
-      <Button type="submit" disabled={invalid || saving}>
-        {t('common.save')}
-      </Button>
+      <StickyActions>
+        <Button type="submit" disabled={invalid || saving}>
+          {t('common.save')}
+        </Button>
+      </StickyActions>
     </form>
   )
 }

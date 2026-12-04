@@ -2,80 +2,192 @@
   "varieties": [
     {
       "id": "super_napier",
-      "name": { "en": "Super Napier" },
+      "name": {
+        "en": "Super Napier",
+        "kn": "ಸೂಪರ್ ನೇಪಿಯರ್"
+      },
       "yield_t_acre": "100–120",
       "cp": "6–8%",
-      "use": { "en": "Feed green (1st)" },
-      "note": { "en": "Too wet to ensile alone" }
+      "use": {
+        "en": "Feed green (1st)",
+        "kn": "ಹಸಿರಾಗಿ ತಿನ್ನಿಸಲು (1ನೇ ಆಯ್ಕೆ)"
+      },
+      "note": {
+        "en": "Too wet to ensile alone",
+        "kn": "ಒಂಟಿಯಾಗಿ ಸೈಲೇಜ್ ಮಾಡಲು ತುಂಬಾ ತೇವ"
+      }
     },
     {
       "id": "cumbu_napier",
-      "name": { "en": "Cumbu Napier" },
+      "name": {
+        "en": "Cumbu Napier",
+        "kn": "ಕಂಬು ನೇಪಿಯರ್"
+      },
       "yield_t_acre": "120–150",
       "cp": "7–9%",
-      "use": { "en": "Silage (2nd)" }
+      "use": {
+        "en": "Silage (2nd)",
+        "kn": "ಸೈಲೇಜ್ (2ನೇ ಆಯ್ಕೆ)"
+      }
     },
     {
       "id": "bnh_11",
-      "name": { "en": "BNH-11" },
+      "name": {
+        "en": "BNH-11",
+        "kn": "BNH-11"
+      },
       "yield_t_acre": "80–100",
-      "use": { "en": "Silage ~₹3/kg" }
+      "use": {
+        "en": "Silage ~₹3/kg",
+        "kn": "ಸೈಲೇಜ್ ಸುಮಾರು ₹3/ಕೆಜಿ"
+      }
     },
     {
       "id": "bnh_14",
-      "name": { "en": "BNH-14" },
+      "name": {
+        "en": "BNH-14",
+        "kn": "BNH-14"
+      },
       "yield_t_acre": "60–70",
-      "use": { "en": "Hay ~₹5/kg, cut at 60 days" }
+      "use": {
+        "en": "Hay ~₹5/kg, cut at 60 days",
+        "kn": "ಒಣ ಹುಲ್ಲು ಸುಮಾರು ₹5/ಕೆಜಿ, 60 ದಿನಕ್ಕೆ ಕಟಾವು"
+      }
     },
     {
       "id": "maize",
-      "name": { "en": "Maize", "kn": "ಮೆಕ್ಕೆಜೋಳ" },
+      "name": {
+        "en": "Maize",
+        "kn": "ಮೆಕ್ಕೆಜೋಳ"
+      },
       "yield_t_acre": "~30",
       "cp": "8–10%",
-      "use": { "en": "Silage only" }
+      "use": {
+        "en": "Silage only",
+        "kn": "ಸೈಲೇಜ್‌ಗೆ ಮಾತ್ರ"
+      }
     },
-    { "id": "lucerne", "name": { "en": "Lucerne" }, "cp": "26%", "use": { "en": "Protein" } },
+    {
+      "id": "lucerne",
+      "name": {
+        "en": "Lucerne",
+        "kn": "ಕುದುರೆ ಮೆಂತೆ (ಲೂಸರ್ನ್)"
+      },
+      "cp": "26%",
+      "use": {
+        "en": "Protein",
+        "kn": "ಪ್ರೋಟೀನ್"
+      }
+    },
     {
       "id": "hedge_lucerne",
-      "name": { "en": "Hedge lucerne" },
+      "name": {
+        "en": "Hedge lucerne",
+        "kn": "ಹೆಡ್ಜ್ ಲೂಸರ್ನ್"
+      },
       "cp": "22%",
-      "use": { "en": "Protein" }
+      "use": {
+        "en": "Protein",
+        "kn": "ಪ್ರೋಟೀನ್"
+      }
     },
     {
       "id": "tree_fodder",
-      "name": { "en": "Tree fodder" },
+      "name": {
+        "en": "Tree fodder",
+        "kn": "ಮರದ ಮೇವು"
+      },
       "items": [
-        { "en": "Agathi" },
-        { "en": "Moringa", "kn": "ನುಗ್ಗೆ" },
-        { "en": "Gliricidia" },
-        { "en": "Mulberry" },
-        { "en": "Bauhinia" }
+        {
+          "en": "Agathi",
+          "kn": "ಅಗಸೆ"
+        },
+        {
+          "en": "Moringa",
+          "kn": "ನುಗ್ಗೆ"
+        },
+        {
+          "en": "Gliricidia",
+          "kn": "ಗ್ಲಿರಿಸಿಡಿಯಾ"
+        },
+        {
+          "en": "Mulberry",
+          "kn": "ಹಿಪ್ಪುನೇರಳೆ"
+        },
+        {
+          "en": "Bauhinia",
+          "kn": "ಬೌಹಿನಿಯಾ (ಮಂದಾರ)"
+        }
       ],
-      "dose": { "en": "2–3 kg/cow/day, wilt overnight" }
+      "dose": {
+        "en": "2–3 kg/cow/day, wilt overnight",
+        "kn": "ಹಸುವಿಗೆ ದಿನಕ್ಕೆ 2–3 ಕೆಜಿ, ರಾತ್ರಿ ಬಾಡಿಸಿ ಕೊಡಿ"
+      }
     }
   ],
   "planning_yield_t_acre": "50–80",
   "planning_yield_note": {
-    "en": "50–80 t/acre/yr (use for planning; audit). Trainer best case 100–150."
+    "en": "50–80 t/acre/yr (use for planning; audit). Trainer best case 100–150.",
+    "kn": "ಎಕರೆಗೆ ವರ್ಷಕ್ಕೆ 50–80 ಟನ್ (ಯೋಜನೆಗೆ ಬಳಸಿ; ಪರಿಶೀಲಿಸಿ). ತರಬೇತುದಾರರ ಅತ್ಯುತ್ತಮ ಅಂದಾಜು 100–150."
   },
   "cows_per_fodder_acre": 4.5,
-  "slips_per_acre": { "method1": 4000, "method2": 5800 },
+  "slips_per_acre": {
+    "method1": 4000,
+    "method2": 5800
+  },
   "first_cut_days": 90,
   "cut_interval_days": "60–65",
   "planting": [
-    { "en": "Raised beds" },
-    { "en": "Method 1: 1×1 m ≈ 4,000 slips/acre" },
-    { "en": "Method 2: paired rows ≈ 5,800/acre" },
-    { "en": "First cut 90 days, then every 60–65" },
-    { "en": "Water weekly in summer" },
-    { "en": "Liquid manure after each cut" },
-    { "en": "Replant every 5 years" }
+    {
+      "en": "Raised beds",
+      "kn": "ಎತ್ತರದ ಮಡಿಗಳು"
+    },
+    {
+      "en": "Method 1: 1×1 m ≈ 4,000 slips/acre",
+      "kn": "ವಿಧಾನ 1: 1×1 ಮೀ ≈ ಎಕರೆಗೆ 4,000 ತುಂಡುಗಳು"
+    },
+    {
+      "en": "Method 2: paired rows ≈ 5,800/acre",
+      "kn": "ವಿಧಾನ 2: ಜೋಡಿ ಸಾಲು ≈ ಎಕರೆಗೆ 5,800"
+    },
+    {
+      "en": "First cut 90 days, then every 60–65",
+      "kn": "ಮೊದಲ ಕಟಾವು 90 ದಿನಕ್ಕೆ, ನಂತರ ಪ್ರತಿ 60–65 ದಿನಕ್ಕೆ"
+    },
+    {
+      "en": "Water weekly in summer",
+      "kn": "ಬೇಸಿಗೆಯಲ್ಲಿ ವಾರಕ್ಕೊಮ್ಮೆ ನೀರು"
+    },
+    {
+      "en": "Liquid manure after each cut",
+      "kn": "ಪ್ರತಿ ಕಟಾವಿನ ನಂತರ ದ್ರವ ಗೊಬ್ಬರ"
+    },
+    {
+      "en": "Replant every 5 years",
+      "kn": "ಪ್ರತಿ 5 ವರ್ಷಕ್ಕೆ ಮತ್ತೆ ನೆಡಿ"
+    }
   ],
   "donts": [
-    { "en": "No intercropping Napier (−20%)" },
-    { "en": "No fodder > 4% oxalate (paddy straw)" },
-    { "en": "No fresh-cut tree fodder" },
-    { "en": "No sugarcane alone" }
+    {
+      "en": "No intercropping Napier (−20%)",
+      "kn": "ನೇಪಿಯರ್ ನಡುವೆ ಅಂತರ ಬೆಳೆ ಬೇಡ (−20%)"
+    },
+    {
+      "en": "No fodder > 4% oxalate (paddy straw)",
+      "kn": "4% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಆಕ್ಸಲೇಟ್ ಇರುವ ಮೇವು ಬೇಡ (ಭತ್ತದ ಹುಲ್ಲು)"
+    },
+    {
+      "en": "No fresh-cut tree fodder",
+      "kn": "ಈಗ ಕತ್ತರಿಸಿದ ಮರದ ಮೇವು ಬೇಡ"
+    },
+    {
+      "en": "No sugarcane alone",
+      "kn": "ಕಬ್ಬು ಒಂಟಿಯಾಗಿ ಬೇಡ"
+    }
   ],
-  "savings_10_cows_rs_month": { "silage": 30000, "hay": 4500, "total": 34500 }
+  "savings_10_cows_rs_month": {
+    "silage": 30000,
+    "hay": 4500,
+    "total": 34500
+  }
 }

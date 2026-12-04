@@ -11,5 +11,8 @@
   },
   "cop_rs_per_L": 29.22,
   "trainer_price": 42,
-  "note": { "en": "At ₹37–40/L cash price, 10 cows ≈ ₹33,000–46,000/month profit" }
+  "note": {
+    "en": "At ₹37–40/L cash price, 10 cows ≈ ₹33,000–46,000/month profit",
+    "kn": "ಲೀಟರ್‌ಗೆ ₹37–40 ನಗದು ಬೆಲೆಯಲ್ಲಿ, 10 ಹಸುಗಳಿಂದ ತಿಂಗಳಿಗೆ ಸುಮಾರು ₹33,000–46,000 ಲಾಭ"
+  }
 }

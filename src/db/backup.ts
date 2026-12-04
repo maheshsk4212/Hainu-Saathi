@@ -5,6 +5,9 @@ import { db as defaultDb, TABLES, type HainuDB, type TableName } from './db'
 export const BACKUP_APP = 'hainu_saathi'
 export const BACKUP_FORMAT = 1
 
+/** Tables added after backup format 1 shipped (db version 2+). */
+const ADDED_LATER = ['fieldNotes'] as const
+
 /** Blobs (animal photos) can't go in JSON, so they travel as data URLs. */
 type SerializedBlob = { __blob: true; type: string; dataUrl: string }
 
@@ -15,8 +18,12 @@ const backupSchema = z.object({
   exportedAt: z.string(),
   tables: z.object(
     Object.fromEntries(
-      TABLES.map((t) => [t, z.array(z.record(z.string(), z.unknown()))]),
-    ) as Record<TableName, z.ZodArray<z.ZodRecord<z.ZodString, z.ZodUnknown>>>,
+      TABLES.map((t) => {
+        const rows = z.array(z.record(z.string(), z.unknown()))
+        // Tables added after the first release may be missing from an older backup.
+        return [t, (ADDED_LATER as readonly string[]).includes(t) ? rows.default([]) : rows]
+      }),
+    ) as Record<TableName, z.ZodDefault<z.ZodArray<z.ZodRecord<z.ZodString, z.ZodUnknown>>>>,
   ),
 })
 export type Backup = z.infer<typeof backupSchema>
