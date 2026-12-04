@@ -3,7 +3,10 @@
     "en": "First aid only. Call a vet or 1962 for high fever, a cow that cannot stand, poisoning, prolapse, hard calving, or no improvement in 2–3 days.",
     "kn": "ಇದು ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ ಮಾತ್ರ. ಹೆಚ್ಚು ಜ್ವರ, ಎದ್ದು ನಿಲ್ಲಲಾಗದ ಹಸು, ವಿಷಬಾಧೆ, ಗರ್ಭಕೋಶ ಹೊರಬರುವುದು, ಕಷ್ಟದ ಕರು ಹಾಕುವಿಕೆ, ಅಥವಾ 2–3 ದಿನಗಳಲ್ಲಿ ಸುಧಾರಣೆ ಇಲ್ಲದಿದ್ದರೆ ಪಶುವೈದ್ಯರಿಗೆ ಅಥವಾ 1962 ಗೆ ಕರೆ ಮಾಡಿ."
   },
-  "source": "NDDB booklet (Prof. N. Punniamurthy, Feb 2022) + training notes",
+  "source": {
+    "en": "NDDB booklet (Prof. N. Punniamurthy, Feb 2022) + training notes",
+    "kn": "NDDB ಕೈಪಿಡಿ (ಪ್ರೊ. ಎನ್. ಪುನ್ನಿಯಮೂರ್ತಿ, ಫೆಬ್ರವರಿ 2022) + ತರಬೇತಿ ಟಿಪ್ಪಣಿಗಳು"
+  },
   "general": [
     {
       "en": "Make fresh each time",

@@ -252,7 +252,7 @@ export const vaccinesSchema = z.object({
 
 export const remediesSchema = z.object({
   disclaimer: L,
-  source: z.string(),
+  source: L,
   general: z.array(L),
   items: z.array(
     z.object({

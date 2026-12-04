@@ -64,7 +64,7 @@ export function RemedyDetailPage() {
           ))}
         </ul>
         <p className="mt-3 text-text-muted">
-          {t('remedies.source')}: {content.remedies.source}
+          {t('remedies.source')}: {tl(content.remedies.source)}
         </p>
       </Card>
       {diseases.length > 0 && (

@@ -1,4 +1,5 @@
 import { BookOpen, Calculator, CalendarCheck, LifeBuoy, Settings, Users } from 'lucide-react'
+import { useEffect } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { Onboarding } from '../features/onboarding/Onboarding'
 import { useReminders } from '../features/today/reminders'
@@ -35,6 +36,9 @@ export function Layout() {
   const onboarded = useAppStore((s) => s.onboarded)
   useThemeClass()
   useReminders()
+  useEffect(() => {
+    document.title = t('app.name')
+  }, [t])
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-20 bg-primary-dark pt-[env(safe-area-inset-top)] text-on-primary shadow">

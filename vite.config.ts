@@ -13,8 +13,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       manifest: {
         name: 'Hainu Saathi – ಹೈನು ಸಾಥಿ',
-        short_name: 'Hainu Saathi',
-        description: 'Your organic dairy, step by step',
+        short_name: 'ಹೈನು ಸಾಥಿ',
+        description: 'ನಿಮ್ಮ ಸಾವಯವ ಹೈನುಗಾರಿಕೆ, ಹಂತ ಹಂತವಾಗಿ · Your organic dairy, step by step',
         lang: 'kn',
         start_url: '/',
         scope: '/',

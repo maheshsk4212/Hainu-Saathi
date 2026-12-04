@@ -94,6 +94,7 @@ export function InstallPage() {
           {p === 'ios' ? [ios, android] : [android, ios]}
         </>
       )}
+      <p className="text-text-muted">{t('install.phoneLang')}</p>
       <p className="text-text-muted">{t('install.offline')}</p>
     </div>
   )

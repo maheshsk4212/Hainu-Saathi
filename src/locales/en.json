@@ -754,6 +754,7 @@
     "ios2": "Tap the Share button",
     "ios3": "Scroll down and tap “Add to Home Screen”",
     "ios4": "Tap “Add” at the top right.",
+    "phoneLang": "If your phone is set to Kannada, the buttons have the same meaning in Kannada: “ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ” / “ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ಸೇರಿಸಿ”.",
     "offline": "Open the app once with internet so it can save itself on the phone. After that it works offline. Your farm data stays only on this phone – use Settings → Backup to keep a copy."
   },
   "notes": {
