@@ -1,0 +1,131 @@
+{
+  "steps": [
+    {
+      "id": 1,
+      "title": { "en": "Plan, train, budget" },
+      "tasks": [
+        { "en": "Attend 2-day training" },
+        { "en": "Get milk price in writing" },
+        { "en": "Check land, water, power, credit" },
+        { "en": "Plan with realistic numbers" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": { "en": "Land, soil, water" },
+      "tasks": [
+        { "en": "Soil test" },
+        { "en": "Rain trenches and bunds" },
+        { "en": "Unlined pond 15×15×15 ft per 3 acres" },
+        { "en": "Gliricidia live fence" },
+        { "en": "Start compost" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": { "en": "Grow fodder" },
+      "tasks": [
+        { "en": "Raised beds" },
+        { "en": "Plant Super + Cumbu Napier" },
+        { "en": "Legume patch" },
+        { "en": "Tree fodder borders" },
+        { "en": "Sugarcane in batches" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": { "en": "Make silage" },
+      "tasks": [
+        { "en": "First cut ~70–90 days" },
+        { "en": "Ensile with sugar source" },
+        { "en": "Store 3+ months" }
+      ]
+    },
+    {
+      "id": 5,
+      "title": { "en": "Build shed" },
+      "tasks": [
+        { "en": "East–west" },
+        { "en": "22 ft section" },
+        { "en": "Sloped floor" },
+        { "en": "Mats" },
+        { "en": "Water tubs" },
+        { "en": "Paddock" },
+        { "en": "Fans/sprinklers" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": { "en": "Biogas and compost" },
+      "tasks": [
+        { "en": "Biogas unit" },
+        { "en": "Slurry pit" },
+        { "en": "Compost site on raised ground" }
+      ]
+    },
+    {
+      "id": 7,
+      "title": { "en": "Buy first 3 cows" },
+      "tasks": [
+        { "en": "Use selection checklist" },
+        { "en": "Test" },
+        { "en": "Quarantine" },
+        { "en": "Vaccinate" },
+        { "en": "Deworm" }
+      ]
+    },
+    {
+      "id": 8,
+      "title": { "en": "Start TMR" },
+      "tasks": [{ "en": "Weigh" }, { "en": "Mix" }, { "en": "Feed by stage" }]
+    },
+    {
+      "id": 9,
+      "title": { "en": "Clean milking" },
+      "tasks": [
+        { "en": "8-step routine" },
+        { "en": "CMT every 15 days" },
+        { "en": "Chill to 4 °C" }
+      ]
+    },
+    {
+      "id": 10,
+      "title": { "en": "Calves" },
+      "tasks": [
+        { "en": "Colostrum" },
+        { "en": "Calf plan" },
+        { "en": "Starter" },
+        { "en": "Deworm" }
+      ]
+    },
+    {
+      "id": 11,
+      "title": { "en": "Breeding" },
+      "tasks": [{ "en": "Heat watch 2–3×/day" }, { "en": "AI 45–90 days after calving" }]
+    },
+    {
+      "id": 12,
+      "title": { "en": "Health" },
+      "tasks": [
+        { "en": "Vaccine calendar" },
+        { "en": "Tick control" },
+        { "en": "Vet contact saved" }
+      ]
+    },
+    {
+      "id": 13,
+      "title": { "en": "Side income" },
+      "tasks": [{ "en": "Kaveri poultry" }, { "en": "Vegetables" }, { "en": "Bees" }]
+    },
+    {
+      "id": 14,
+      "title": { "en": "Records" },
+      "tasks": [{ "en": "Monthly sheet" }, { "en": "Cost per litre" }]
+    },
+    {
+      "id": 15,
+      "title": { "en": "Grow to 10 cows" },
+      "tasks": [{ "en": "Keep best heifers" }, { "en": "Match herd to fodder" }]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "steps": [
+    { "en": "Harvest Napier at ~70 days (maize 70–90 days)" },
+    { "en": "Chop 1–2 cm the same day (max 48 h)" },
+    { "en": "Add one sugar source per tonne" },
+    { "en": "Optional: Silo Sure 2 g in 2 L water per tonne" },
+    { "en": "Fill and press 1 ft at a time (680–740 kg/m³)" },
+    { "en": "Seal airtight, in shade" },
+    { "en": "Wait 10–15 days with culture, or 45 days without" },
+    { "en": "Use within 30–40 days of opening; keeps 1 year sealed" }
+  ],
+  "sugar_per_tonne": {
+    "sugarcane_kg": 100,
+    "dorb_kg": 80,
+    "maize_powder_kg": 65,
+    "plus_jaggery_kg": 5
+  },
+  "silo_sure": { "g_per_tonne": 2, "water_L_per_tonne": 2 },
+  "rules": [
+    { "en": "Only carbohydrates, never oil cake" },
+    { "en": "Discard mouldy patches" },
+    { "en": "Leftover in the manger is bad after 24 h" }
+  ],
+  "quality": {
+    "good": [
+      { "en": "Smells like bael (wood apple)" },
+      { "en": "Yellow-green to light brown" },
+      { "en": "pH 3.7–4.2" },
+      { "en": "Squeeze test: no drip" }
+    ],
+    "bad": [
+      { "en": "Rotten or ammonia smell" },
+      { "en": "Black or slimy" },
+      { "en": "Mould" },
+      { "en": "Hot" }
+    ]
+  },
+  "stores": {
+    "bunker": { "en": "20+ cows, 15×8×6 ft, take from the open end" },
+    "pit": { "en": "≤10 cows, 6 ft (3 below + 3 above), take from the top" }
+  },
+  "bunker_min_cows": 20,
+  "pit_depth_ft": 6,
+  "default_kg_per_cow_per_day": 20,
+  "density_kg_per_cuft": 15
+}

@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "item": "teeth",
+      "label": { "en": "Teeth", "kn": "ಹಲ್ಲು" },
+      "good": { "en": "4–6 permanent teeth" }
+    },
+    {
+      "item": "coat",
+      "label": { "en": "Coat", "kn": "ಚರ್ಮದ ಕೂದಲು" },
+      "good": { "en": "Shiny" },
+      "bad": { "en": "Rough, standing hair" }
+    },
+    {
+      "item": "nose",
+      "label": { "en": "Nose", "kn": "ಮೂಗು" },
+      "good": { "en": "Moist" },
+      "bad": { "en": "Dry" }
+    },
+    {
+      "item": "eyes",
+      "label": { "en": "Eyes", "kn": "ಕಣ್ಣು" },
+      "good": { "en": "Bright" },
+      "bad": { "en": "Watery" }
+    },
+    {
+      "item": "gums",
+      "label": { "en": "Gums", "kn": "ವಸಡು" },
+      "good": { "en": "Rose-pink" },
+      "bad": { "en": "Pale or yellow" }
+    },
+    {
+      "item": "breathing",
+      "label": { "en": "Breathing", "kn": "ಉಸಿರಾಟ" },
+      "good": { "en": "Silent" },
+      "bad": { "en": "Audible" }
+    },
+    {
+      "item": "ears",
+      "label": { "en": "Ears", "kn": "ಕಿವಿ" },
+      "good": { "en": "Upright" },
+      "bad": { "en": "Drooping" }
+    },
+    {
+      "item": "skin_pinch",
+      "label": { "en": "Skin pinch" },
+      "good": { "en": "Back in 2 s" },
+      "bad": { "en": "Slow = dehydrated" }
+    },
+    {
+      "item": "udder_rear_view",
+      "label": { "en": "Udder (rear view)" },
+      "good": { "en": "Half-V" },
+      "bad": { "en": "U-shape" }
+    },
+    { "item": "milk_vein", "label": { "en": "Milk vein" }, "good": { "en": "Zig-zag, 10–12 in" } },
+    {
+      "item": "gait",
+      "label": { "en": "Walking", "kn": "ನಡಿಗೆ" },
+      "good": { "en": "Normal" },
+      "bad": { "en": "Limping" }
+    },
+    {
+      "item": "temperature_F",
+      "label": { "en": "Temperature (°F)" },
+      "good": { "en": "100–102.5" },
+      "bad": { "en": "> 102.5 fever" }
+    }
+  ],
+  "also": [
+    { "en": "Milk her yourself AM and PM" },
+    { "en": "CMT test all 4 quarters" },
+    { "en": "Brucellosis/TB test" },
+    { "en": "Quarantine 2–3 weeks" }
+  ]
+}

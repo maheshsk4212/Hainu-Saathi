@@ -1,0 +1,15 @@
+{
+  "per_cow_cycle_405d": {
+    "feed": 132090,
+    "medical": 5000,
+    "insurance": 2500,
+    "ai": 2500,
+    "other": 5000,
+    "labour": 20250,
+    "total": 167340,
+    "milkL": 5725
+  },
+  "cop_rs_per_L": 29.22,
+  "trainer_price": 42,
+  "note": { "en": "At ₹37–40/L cash price, 10 cows ≈ ₹33,000–46,000/month profit" }
+}

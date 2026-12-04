@@ -1,0 +1,197 @@
+{
+  "disclaimer": {
+    "en": "First aid only. Call a vet or 1962 for high fever, a cow that cannot stand, poisoning, prolapse, hard calving, or no improvement in 2–3 days.",
+    "kn": "ಇದು ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ ಮಾತ್ರ. ಹೆಚ್ಚು ಜ್ವರ, ಎದ್ದು ನಿಲ್ಲಲಾಗದ ಹಸು, ವಿಷಬಾಧೆ, ಗರ್ಭಕೋಶ ಹೊರಬರುವುದು, ಕಷ್ಟದ ಕರು ಹಾಕುವಿಕೆ, ಅಥವಾ 2–3 ದಿನಗಳಲ್ಲಿ ಸುಧಾರಣೆ ಇಲ್ಲದಿದ್ದರೆ ಪಶುವೈದ್ಯರಿಗೆ ಅಥವಾ 1962 ಗೆ ಕರೆ ಮಾಡಿ."
+  },
+  "source": "NDDB booklet (Prof. N. Punniamurthy, Feb 2022) + training notes",
+  "general": [
+    { "en": "Make fresh each time" },
+    { "en": "Handful = one closed adult hand" },
+    { "en": "Give as small balls with salt, or rub on the tongue" },
+    { "en": "Never pour liquid down the throat" },
+    { "en": "Soak hard spices first" }
+  ],
+  "items": [
+    {
+      "id": "R1",
+      "for": { "en": "FMD mouth sores" },
+      "ingredients": {
+        "en": "Cumin, fenugreek, pepper, turmeric 10 g each; garlic 4 cloves; 1 coconut; jaggery 120 g"
+      },
+      "make": { "en": "Soak seeds 20–30 min, grind, mix grated coconut" },
+      "give": { "en": "Rub on mouth, tongue, palate 3×/day for 3–5 days" }
+    },
+    {
+      "id": "R2",
+      "for": { "en": "FMD foot sores and wounds" },
+      "ingredients": {
+        "en": "Acalypha, neem, henna, tulsi 1 handful each; garlic 10 cloves; turmeric 20 g; coconut or sesame oil 500 ml"
+      },
+      "make": { "en": "Grind, mix in oil, boil, cool" },
+      "give": {
+        "en": "Clean wound, apply or bandage; maggots: camphor in coconut oil or custard-apple leaf paste on day 1"
+      }
+    },
+    {
+      "id": "R3",
+      "for": { "en": "Lumpy skin (oral), allergy, insect bite" },
+      "ingredients": { "en": "Betel leaves 10, black pepper 10 g, rock salt 10 g, jaggery" },
+      "make": { "en": "Grind, add jaggery" },
+      "give": { "en": "Small portions 3×/day; bites: 2 weeks" }
+    },
+    {
+      "id": "R4",
+      "for": { "en": "Skin lumps, warts, cracked skin" },
+      "ingredients": {
+        "en": "Garlic 5 cloves, turmeric 10 g, cumin 15 g, sweet basil 1 handful, neem 1 handful, ghee 50 g"
+      },
+      "give": { "en": "On clean, dry skin, often" }
+    },
+    {
+      "id": "R5",
+      "for": { "en": "Fever (support)" },
+      "ingredients": {
+        "en": "Garlic 2, cumin 10 g, coriander seed, pepper 10 g, turmeric 10 g, bay leaf 10 g, betel 5, small onions 2, nelabevu 20 g, tulsi, sweet basil, neem 1 handful each, jaggery 100 g"
+      },
+      "give": { "en": "Small amounts AM and PM" },
+      "vet_if": { "en": "> 102.5 °F" }
+    },
+    {
+      "id": "R6",
+      "for": { "en": "Cough" },
+      "ingredients": {
+        "en": "Adusoge 1 leaf, tulsi 1 handful, garlic 5, turmeric 10 g, pepper 10 g, jaggery"
+      },
+      "give": { "en": "2–3×/day" }
+    },
+    {
+      "id": "R7",
+      "for": { "en": "Ticks" },
+      "ingredients": {
+        "en": "Garlic 10, neem leaves 1 handful, neem fruit 10, sweet flag 10 g, turmeric 20 g, lantana 1 handful, tulsi 1 handful in 1 L water"
+      },
+      "give": {
+        "en": "Spray body and shed cracks in sunny hours, weekly ×4 then every 2 weeks; don't let cows lick it"
+      }
+    },
+    {
+      "id": "R8",
+      "for": { "en": "Mastitis (water)" },
+      "ingredients": { "en": "Aloe 250 g, turmeric 50 g, lime 15 g, lemons 6" },
+      "make": { "en": "Red paste" },
+      "give": {
+        "en": "Milk out all quarters; 1 handful in 200 ml water, apply 10×/day for 5 days; 2 lemon halves 3×/day for 3 days"
+      },
+      "evidence": { "en": "NDDB field data ~85% recovery" }
+    },
+    {
+      "id": "R9",
+      "for": { "en": "Mastitis (oil)" },
+      "ingredients": { "en": "R8 + mustard or sesame oil 600 ml" },
+      "give": { "en": "1 handful in 200 ml oil, 10×/day for 5 days" }
+    },
+    {
+      "id": "R10",
+      "for": { "en": "Blocked teat" },
+      "ingredients": { "en": "Fresh neem stalk, turmeric, butter or ghee" },
+      "give": { "en": "Insert coated stalk anticlockwise after each milking, fresh each time" }
+    },
+    {
+      "id": "R11",
+      "for": { "en": "Udder swelling (no infection)" },
+      "ingredients": { "en": "Sesame or mustard oil 200 ml, turmeric 1 handful, garlic 2" },
+      "give": { "en": "Warm, cool, rub 4×/day for 3 days; CMT first" }
+    },
+    {
+      "id": "R12",
+      "for": { "en": "Blood in milk" },
+      "ingredients": {
+        "en": "Curry leaves 2 handfuls, moringa 2 handfuls, jaggery 100 g, lemons 6"
+      },
+      "give": { "en": "Paste 2×/day + lemons 3×/day; also treat mastitis" }
+    },
+    {
+      "id": "R13",
+      "for": { "en": "Retained placenta" },
+      "ingredients": { "en": "White radish 1, okra 1.5 kg, jaggery, salt" },
+      "give": {
+        "en": "Radish within 2 h; okra at 8 h; at 12 h knot and cut 2 in below; never pull; call vet if not out by 24 h"
+      }
+    },
+    {
+      "id": "R14",
+      "for": { "en": "Not coming into heat" },
+      "give": {
+        "en": "Deworm 15 days before; 2×/day with jaggery and salt: radish 5 d → aloe 4 d → moringa 4 d → Cissus 4 d → curry leaves + 5 g turmeric 4 d"
+      }
+    },
+    {
+      "id": "R15",
+      "for": { "en": "Not conceiving" },
+      "give": { "en": "Same as R14 once a day, start 1–2 days after heat; with vet check" }
+    },
+    {
+      "id": "R16",
+      "for": { "en": "Prolapse" },
+      "severity": "emergency",
+      "give": { "en": "Call vet now; meanwhile keep clean and moist with aloe gel" }
+    },
+    {
+      "id": "R17",
+      "for": { "en": "After calving" },
+      "give": { "en": "Jaggery with spices for 10 days" },
+      "status": "unconfirmed"
+    },
+    {
+      "id": "R18",
+      "for": { "en": "Bloat (mild)" },
+      "ingredients": {
+        "en": "Onion 100 g, garlic 10, dry chilli 2, cumin, turmeric, pepper 10 g each, betel 10, ginger 100 g, jaggery 100 g"
+      },
+      "give": { "en": "Small balls with salt 3–4×/day for 3 days" },
+      "vet_if": { "en": "Severe swelling or breathing trouble" }
+    },
+    {
+      "id": "R19",
+      "for": { "en": "Diarrhoea" },
+      "ingredients": {
+        "en": "Fenugreek 10 g, cumin 10 g, poppy 5 g, asafoetida 5 g (roasted), onion 1, garlic 1, turmeric 10 g, curry leaves 1 handful, pepper 10 g, jaggery 100 g"
+      },
+      "give": { "en": "Small balls once a day for 1–3 days" }
+    },
+    {
+      "id": "R20",
+      "for": { "en": "Worms" },
+      "ingredients": {
+        "en": "Onion 1, garlic 5, mustard 10 g, neem 1 handful, cumin 10 g, bitter gourd 50 g, turmeric 5 g, pepper 5 g, banana stem 100 g, tumbe 1 handful, jaggery 100 g"
+      },
+      "give": {
+        "en": "Small balls with salt once a day for 3 days; drug deworming is still the main method"
+      }
+    },
+    {
+      "id": "R22",
+      "for": { "en": "Poisoning" },
+      "severity": "emergency",
+      "give": {
+        "en": "Call vet now; while waiting: R3 dose, then tamarind 1 kg soaked in 1 L water + juice of 1 kg moringa leaves + jaggery, 200 ml every 2 h"
+      }
+    },
+    {
+      "id": "R23",
+      "for": { "en": "Cow cannot stand" },
+      "severity": "emergency",
+      "give": {
+        "en": "Call vet now for IV calcium (milk fever); support only: eggs, moringa and Cissus paste alongside vet care; don't force her up"
+      }
+    },
+    {
+      "id": "R24",
+      "for": { "en": "Joint swelling" },
+      "ingredients": {
+        "en": "Aloe 100 g, lime 10 g, Cissus 100 g, turmeric 15 g, garlic 5, sesame oil 1 L"
+      },
+      "give": { "en": "Boil paste in oil, cool, apply 4–5×/day + warm fomentation 2×/day" }
+    }
+  ]
+}

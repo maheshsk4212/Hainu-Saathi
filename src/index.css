@@ -1,0 +1,30 @@
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-600.css';
+@import '@fontsource/inter/latin-700.css';
+@import '@fontsource/noto-sans-kannada/kannada-400.css';
+@import '@fontsource/noto-sans-kannada/kannada-600.css';
+@import '@fontsource/noto-sans-kannada/kannada-700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+  html:lang(kn) body {
+    font-family: theme('fontFamily.kn');
+  }
+  body {
+    @apply bg-background text-body text-text antialiased;
+  }
+  :focus-visible {
+    @apply outline outline-[3px] outline-offset-2 outline-accent;
+  }
+  /* Numbers line up and stay readable */
+  .num {
+    @apply text-number font-semibold tabular-nums;
+  }
+}

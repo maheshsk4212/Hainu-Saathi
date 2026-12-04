@@ -1,0 +1,41 @@
+{
+  "cross_section_ft": [
+    { "part": "walk", "ft": 2 },
+    { "part": "dung_channel", "ft": 1.6, "depth_in": 2 },
+    { "part": "standing", "ft": 4.6, "slope_in": "0–1", "mat": "4x6 ft" },
+    { "part": "manger", "ft": 6, "kerb_ft": 1 },
+    { "part": "standing", "ft": 4.6 },
+    { "part": "dung_channel", "ft": 1.6 },
+    { "part": "walk", "ft": 2 }
+  ],
+  "parts": {
+    "walk": { "en": "Walkway" },
+    "dung_channel": { "en": "Dung channel" },
+    "standing": { "en": "Standing area" },
+    "manger": { "en": "Manger" }
+  },
+  "total_width_ft": 22.4,
+  "floor": {
+    "en": "3 in cement; ½ in grip ridges; 4 in kerb; slope 10–12 in end to end + 2 in drain drop"
+  },
+  "roof": {
+    "poles_ft": "12 long, 10 above floor, 10 apart",
+    "ridge_ft": 11,
+    "eaves_ft": 8,
+    "sheets": "GI 12 ft + 14 ft, 4 in ridge air gap"
+  },
+  "neck_rail_ft": "3 (2.5–3.5)",
+  "orientation": { "en": "East–west, paddocks north and south" },
+  "paddock_sqft_per_cow": { "ideal": 250, "minimum": 150 },
+  "water_tub": { "en": "Base 1.5 ft, tub 1 ft deep, rim 2.5 ft" },
+  "calf_pen": { "en": "3–4 ft per calf × 10 ft" },
+  "lights": { "en": "Sides only" },
+  "cooling": {
+    "en": "No side walls; fans; sprinklers/foggers 11 AM–4 PM in Mar–May for crossbreds"
+  },
+  "machines": {
+    "milking": { "en": "1 bucket 5–10 cows, 2 above 10" },
+    "chaff_cutter_cows": { "3HP": 5, "5HP": "5–10", "7.5HP": 20 },
+    "blades": { "en": "3-blade for 1–2 cm" }
+  }
+}

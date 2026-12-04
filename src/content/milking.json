@@ -1,0 +1,30 @@
+{
+  "cmp_steps": [
+    { "en": "Grouping" },
+    { "en": "Udder (teats only) wash" },
+    { "en": "Strip first squirts" },
+    { "en": "Pre-dip 1 min" },
+    { "en": "Wipe (1 cloth per cow, 1 corner per teat)" },
+    { "en": "Machine 6–8 min" },
+    { "en": "Left-over hand strip (100 ml ok, 500 ml problem)" },
+    { "en": "Post-dip" }
+  ],
+  "machine": { "vacuum": "380 mm Hg / 45 kPa", "pulsation": "60:40" },
+  "cleaning": {
+    "rinse_times": 3,
+    "hot_water_C": 80,
+    "morning": { "en": "Acid cleaner 50 ml/10 L" },
+    "evening": { "en": "Alkaline 50 ml/10 L at 70–82 °C, 10–15 min" },
+    "never": { "en": "Never mix acid and alkali" }
+  },
+  "cmt": {
+    "every_days": 15,
+    "scores": {
+      "0": { "en": "Normal" },
+      "1": { "en": "Slightly thick" },
+      "2": { "en": "Clots (clinical in ~2 days)" },
+      "3": { "en": "Watery or coloured" }
+    }
+  },
+  "after_milking": { "en": "Keep the cow standing 30–40 min (teat canal open)" }
+}

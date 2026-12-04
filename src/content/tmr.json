@@ -1,0 +1,137 @@
+{
+  "prices_rs_per_kg": {
+    "silage": 3,
+    "green": 0.5,
+    "dry": 5,
+    "oil_cake": 40,
+    "maize_grits": 36,
+    "mineral": 200,
+    "jaggery": 60,
+    "salt": 20,
+    "soda": 50,
+    "toxin_binder": 50
+  },
+  "ingredients": {
+    "silage": { "en": "Silage", "kn": "ಸೈಲೇಜ್" },
+    "green": { "en": "Green fodder", "kn": "ಹಸಿರು ಮೇವು" },
+    "dry": { "en": "Dry fodder", "kn": "ಒಣ ಮೇವು" },
+    "oil_cake": { "en": "Oil cake", "kn": "ಹಿಂಡಿ" },
+    "cake": { "en": "Oil cake", "kn": "ಹಿಂಡಿ" },
+    "maize_grits": { "en": "Maize grits", "kn": "ಮೆಕ್ಕೆಜೋಳ ನುಚ್ಚು" },
+    "mineral": { "en": "Mineral mixture", "kn": "ಖನಿಜ ಮಿಶ್ರಣ" },
+    "jaggery": { "en": "Jaggery", "kn": "ಬೆಲ್ಲ" },
+    "salt": { "en": "Salt", "kn": "ಉಪ್ಪು" },
+    "soda": { "en": "Baking soda", "kn": "ಅಡಿಗೆ ಸೋಡಾ" },
+    "toxin_binder": { "en": "Toxin binder" }
+  },
+  "stages": {
+    "early": {
+      "days": "11–115",
+      "milkL": "25–26",
+      "silage": 20,
+      "green": 10,
+      "dry": 2,
+      "oil_cake": 4,
+      "maize_grits": 5,
+      "mineral": 0.1,
+      "jaggery": 0.1,
+      "salt": 0.1,
+      "soda": 0.1,
+      "toxin_binder": 0.1,
+      "costPerDay": 453
+    },
+    "mid": {
+      "days": "116–215",
+      "milkL": "18–20",
+      "silage": 18,
+      "green": 10,
+      "dry": 3,
+      "oil_cake": 3,
+      "maize_grits": 4,
+      "mineral": 0.1,
+      "jaggery": 0.1,
+      "salt": 0.1,
+      "soda": 0.1,
+      "toxin_binder": 0.1,
+      "costPerDay": 376
+    },
+    "late": {
+      "days": "215–345",
+      "milkL": "10–13",
+      "silage": 18,
+      "green": 5,
+      "dry": 3,
+      "oil_cake": 2,
+      "maize_grits": 2,
+      "mineral": 0.1,
+      "jaggery": 0.1,
+      "salt": 0.1,
+      "soda": 0.1,
+      "toxin_binder": 0.1,
+      "costPerDay": 261.5
+    },
+    "dry": {
+      "days": "345–405",
+      "milkL": "0",
+      "silage": 16,
+      "green": 5,
+      "dry": 3,
+      "oil_cake": 1,
+      "maize_grits": 2,
+      "mineral": 0.1,
+      "jaggery": 0.1,
+      "salt": 0.1,
+      "soda": 0.1,
+      "toxin_binder": 0.1,
+      "costPerDay": 215.5
+    }
+  },
+  "heifer": {
+    "3–6m": {
+      "silage": 0,
+      "green": 2,
+      "dry": 1,
+      "cake": 0.5,
+      "maize_grits": 1,
+      "mineral": 0.03,
+      "salt": 0.02
+    },
+    "6–12m": {
+      "silage": "8–12",
+      "green": 4,
+      "dry": 2,
+      "cake": 1,
+      "maize_grits": 1.5,
+      "mineral": 0.05,
+      "salt": 0.03
+    },
+    "12–18m": {
+      "silage": "12–18",
+      "green": 6,
+      "dry": 3,
+      "cake": 1.5,
+      "maize_grits": 2,
+      "mineral": 0.07,
+      "salt": 0.05
+    }
+  },
+  "rules": [
+    { "en": "Dry matter = 3% of body weight" },
+    { "en": "Concentrate ≈ 400 g per litre of milk" },
+    { "en": "Feed oil cake dry, never soaked" },
+    { "en": "No urea feeds" },
+    { "en": "Prefer mustard or soy cake; groundnut cake only dry and fresh (aflatoxin risk)" },
+    { "en": "At rest, half the cows should be chewing cud; if not, add dry fodder" }
+  ],
+  "oil_cakes": {
+    "soya": "42–44%",
+    "groundnut": "40–42%",
+    "mustard": "38–40%",
+    "sunflower": "26%",
+    "coconut": "20–26%",
+    "cotton": "avoid"
+  },
+  "concentrate_kg_per_L_milk": 0.4,
+  "summer_months": [3, 4, 5],
+  "summer_note": { "en": "Summer (Mar–May): split TMR into 2 feeds" }
+}

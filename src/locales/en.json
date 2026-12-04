@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Hainu Saathi",
+    "tagline": "Your organic dairy, step by step"
+  },
+  "tabs": {
+    "today": "Today",
+    "herd": "Herd",
+    "tools": "Tools",
+    "learn": "Learn",
+    "help": "Help"
+  },
+  "header": {
+    "settings": "Settings",
+    "switchLanguage": "Switch to Kannada",
+    "otherLanguage": "ಕನ್ನಡ",
+    "mainNav": "Main sections"
+  },
+  "emergency": {
+    "button": "Emergency",
+    "title": "Call for help now",
+    "call1962": "Call 1962 – vet van",
+    "call1962Note": "Free, 24 hours",
+    "callMyVet": "Call my vet",
+    "noVet": "Add your vet's phone number in Settings",
+    "addVet": "Add vet phone"
+  },
+  "common": {
+    "close": "Close",
+    "save": "Save",
+    "saved": "Saved",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "unconfirmed": "unconfirmed",
+    "vetNeeded": "vet needed",
+    "safe": "safe",
+    "askTrainer": "Ask trainer",
+    "comingSoon": "Coming soon",
+    "increase": "Increase",
+    "decrease": "Decrease",
+    "notFound": "Page not found",
+    "goToday": "Go to Today"
+  },
+  "disclaimer": {
+    "title": "Important"
+  },
+  "pages": {
+    "today": {
+      "soon": "Your daily tasks will show here."
+    },
+    "herd": {
+      "soon": "Your cows and calves will show here."
+    },
+    "tools": {
+      "soon": "Feed, weight and silage calculators are coming."
+    },
+    "learn": {
+      "soon": "Step-by-step guides are coming."
+    },
+    "help": {
+      "soon": "Symptom checker, remedies and contacts are coming."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Screen colours",
+    "themeSystem": "Same as phone",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "farm": "Farm details",
+    "farmName": "Farm name",
+    "acres": "Total land (acres)",
+    "fodderAcres": "Fodder land (acres)",
+    "milkPrice": "Milk price (₹ per litre)",
+    "vet": "Vet contact",
+    "vetName": "Vet name",
+    "vetPhone": "Vet phone",
+    "vetPhoneInvalid": "Enter a phone number (digits only, 10 or more)",
+    "notifications": "Reminders on phone",
+    "notificationsHelp": "Alerts for due tasks. Tasks always show on Today too.",
+    "notificationsBlocked": "Reminders are blocked in this browser's settings.",
+    "notificationsUnsupported": "This browser cannot show reminders.",
+    "on": "On",
+    "off": "Off",
+    "backup": "Backup",
+    "backupHelp": "Save all farm data in one file. Keep a copy on another phone or computer.",
+    "export": "Save backup file",
+    "import": "Restore from backup file",
+    "exportDone": "Backup saved ({{count}} records).",
+    "importConfirm": "This replaces ALL data on this phone with the backup from {{date}} ({{count}} records). Continue?",
+    "importDone": "Backup restored ({{count}} records).",
+    "importError": "This file is not a Hainu Saathi backup.",
+    "about": "About",
+    "sources": "Sources",
+    "contentVersion": "Content version",
+    "appVersion": "App version",
+    "offlineReady": "Ready to use without internet"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "vaccines": [
+    {
+      "id": "fmd",
+      "disease": { "en": "FMD" },
+      "first": { "en": "4 months" },
+      "booster": { "en": "1 month later" },
+      "repeat": { "en": "Every 6 months" },
+      "note": { "en": "Free under NADCP" }
+    },
+    {
+      "id": "hs_bq",
+      "disease": { "en": "HS + BQ (TrioVac)" },
+      "first": { "en": "4–6 months" },
+      "repeat": { "en": "Yearly, before monsoon (Apr–May)" },
+      "status": "unconfirmed",
+      "note": { "en": "Trainer says 4 months, NDDB says 6 months – ask your vet" }
+    },
+    {
+      "id": "brucellosis",
+      "disease": { "en": "Brucellosis" },
+      "first": { "en": "Female calves 4–8 months" },
+      "repeat": { "en": "Once" },
+      "note": { "en": "Free under NADCP" }
+    },
+    {
+      "id": "theileriosis",
+      "disease": { "en": "Theileriosis" },
+      "first": { "en": "3 months, crossbred only" },
+      "repeat": { "en": "Once" }
+    },
+    {
+      "id": "lsd",
+      "disease": { "en": "Lumpy skin (goat pox vaccine)" },
+      "first": { "en": "4 months" },
+      "repeat": { "en": "Yearly" }
+    },
+    {
+      "id": "anthrax",
+      "disease": { "en": "Anthrax" },
+      "first": { "en": "4 months" },
+      "repeat": { "en": "Yearly in affected areas" }
+    }
+  ],
+  "deworming": {
+    "calf": { "en": "Day 7–15, then every 15 days to 3 months, monthly to 6 months" },
+    "adult": {
+      "text": { "en": "Every 3 months" },
+      "status": "unconfirmed",
+      "alt": { "en": "or 2–3 times a year" }
+    },
+    "rule": { "en": "Change the drug each time" }
+  },
+  "tick_control": {
+    "en": "Soap wash, pour-on along backbone, clean shed, spray weekly ×4 then every 2 weeks"
+  }
+}

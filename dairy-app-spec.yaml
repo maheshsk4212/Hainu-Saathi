@@ -1,0 +1,613 @@
+# =====================================================================
+# Hainu Saathi – Organic Dairy Farm Companion (Option B: offline PWA)
+# Build spec for Claude Code
+# Source: "Akshayakalpa Organic – Full Farming Model Notes" (latest: training 22–23 Nov 2026)
+# Version: 1.0 · 2026-12-04
+# =====================================================================
+#
+# HOW TO USE WITH CLAUDE CODE
+#   1. Create an empty folder, put this file in it as SPEC.yaml.
+#   2. Start Claude Code in that folder and say:
+#        "Read SPEC.yaml and build phase 1. Follow build_rules strictly.
+#         Ask me before changing any number in content/."
+#   3. After each phase, run the acceptance checks, then ask for the next phase.
+# =====================================================================
+
+project:
+  name: Hainu Saathi            # working name ("dairy companion"); change freely
+  tagline: "Your organic dairy, step by step"
+  type: progressive_web_app
+  target: mobile_first          # design at 360x800 first; scale up to tablet/desktop
+  languages: [kn, en]           # Kannada default, English toggle
+  offline: required             # every screen works with no network after first load
+  accounts: none                # all data stays on the device in v1
+  hosting: netlify
+
+users:
+  - id: new_farmer
+    job: Follow setup steps from land to first cows
+    context: home, phone, good network
+  - id: working_farmer
+    job: Daily tasks, feed amounts, spot disease, log heat and AI
+    context: in the shed, one hand, bright sun, weak or no signal
+  - id: helper
+    job: Read a feed recipe or remedy
+    context: shed, may read only Kannada, low literacy
+
+# ---------------------------------------------------------------------
+# BUILD RULES (Claude Code must follow)
+# ---------------------------------------------------------------------
+build_rules:
+  - All farm numbers live in /src/content/*.json. Never hard-code numbers in components.
+  - Every text string has kn and en. If a Kannada translation is missing, show English and log it in /docs/missing-kn.md.
+  - Never invent farm data. If a value is needed and not in this spec, add it to /docs/open-questions.md and show "Ask trainer".
+  - Values marked status:unconfirmed must show a small "unconfirmed" badge in the UI.
+  - Remedies are first aid. Every remedy screen shows the vet disclaimer and the 1962 call button.
+  - Never include these removed instructions anywhere: putting any paste or juice in a cow's eyes; waiting days before calling a vet for a cow that cannot stand.
+  - Minimum tap target 48x48 px; body text 16 px min, 18 px for numbers; contrast WCAG AA, aim AAA on Today and Tools.
+  - No external fonts or CDNs at runtime (offline). Bundle Noto Sans Kannada + Inter subsets.
+  - Write unit tests for every calculator formula.
+  - Commit after each completed task with a clear message.
+
+# ---------------------------------------------------------------------
+# STACK
+# ---------------------------------------------------------------------
+stack:
+  framework: React 18 + TypeScript + Vite
+  styling: Tailwind CSS (design tokens in tailwind.config.ts)
+  routing: react-router (hash or browser; must work offline on Netlify)
+  state: Zustand
+  storage: IndexedDB via Dexie.js
+  pwa: vite-plugin-pwa (Workbox) – precache all routes, content JSON, fonts, icons
+  i18n: i18next + react-i18next (kn default, en fallback)
+  dates: date-fns
+  icons: lucide-react (bundled)
+  charts: none in v1 (simple bars with CSS)
+  tests: Vitest + React Testing Library; Playwright for 3 smoke flows
+  lint: ESLint + Prettier
+  reminders: Web Notifications via service worker when permitted; always also shown on Today screen
+  deploy: Netlify (netlify.toml with SPA redirect)
+
+folder_structure: |
+  /src
+    /app            # routes, layout, bottom tab bar, emergency button
+    /features
+      /today
+      /herd
+      /tools        # one folder per calculator
+      /learn
+      /help         # symptom checker, remedies, contacts
+      /settings
+    /content        # JSON data (see content section) – kn + en
+    /db             # Dexie schema, migrations, seed
+    /lib            # formulas.ts (pure functions), dates.ts, i18n.ts
+    /components     # Button, Card, NumberInput, Stepper, Badge, EmergencyButton, Disclaimer
+  /public/icons
+  /docs             # open-questions.md, missing-kn.md, CHANGELOG.md
+  /tests
+
+# ---------------------------------------------------------------------
+# DESIGN SYSTEM
+# ---------------------------------------------------------------------
+design:
+  principles:
+    - One thumb, one task per screen
+    - Numbers big, words few, icons help
+    - Readable in direct sun
+    - Danger is always one tap away (call vet / 1962)
+  tokens:
+    color:
+      primary: "#2E7D32"      # leaf green
+      primary_dark: "#1B5E20"
+      accent: "#F9A825"        # turmeric yellow
+      danger: "#C62828"
+      warning: "#EF6C00"
+      surface: "#FFFFFF"
+      background: "#F6F7F2"
+      text: "#1A1A1A"
+      text_muted: "#5F6358"
+      dark_mode: true          # provide dark equivalents
+    radius: { card: 16, button: 12 }
+    spacing_base: 4
+    font:
+      kn: "Noto Sans Kannada"
+      en: "Inter"
+      size: { body: 16, number: 20, title: 22, hero_number: 32 }
+  layout:
+    bottom_tabs: [today, herd, tools, learn, help]
+    emergency_button: fixed, red, top-right on every screen, opens call sheet (1962, my vet)
+    language_toggle: in header, one tap (ಕನ್ನಡ / EN)
+  components:
+    - EmergencyButton
+    - Disclaimer (first-aid note + call buttons)
+    - NumberStepper (big +/- for kg, litres, counts)
+    - StageChip (calf, heifer, early, mid, late, dry, transition)
+    - TaskCard (due today / overdue / upcoming)
+    - Badge (unconfirmed, vet-needed, safe)
+    - StepList (checkable steps with progress)
+    - ResultTable (ingredient, amount, cost)
+
+# ---------------------------------------------------------------------
+# DATA MODEL (IndexedDB via Dexie)
+# ---------------------------------------------------------------------
+db:
+  name: hainu_saathi
+  version: 1
+  tables:
+    farm:
+      fields: [id, name, acres, fodderAcres, milkPricePerL, language, vetName, vetPhone, createdAt]
+      defaults: { milkPricePerL: 37 }
+    animals:
+      fields: [id, tag, name, breed, sex, birthDate, weightKg, status, notes, photoBlob?]
+      enums:
+        breed: [hf_cross, jersey_cross, hallikar, amrit_mahal, desi_other, buffalo]
+        status: [calf, heifer, milking, dry, sold, dead]
+    events:
+      fields: [id, animalId, type, date, data, createdAt]
+      enums:
+        type: [calving, heat, ai, pregnancy_check, dry_off, vaccine, deworm, disease, treatment, weight, milk]
+      notes: data is JSON (e.g. ai: {semen: normal|sexed, bull}, milk: {am, pm})
+    tasks:
+      fields: [id, animalId?, type, dueDate, title_kn, title_en, done, source]
+      notes: generated by rules engine from events; user can add manual tasks
+    setupProgress:
+      fields: [stepId, done, doneAt, notes]
+    monthlyRecords:
+      fields: [id, month, animals, tmrKg, tmrCost, calfCost, otherCost, milkL, revenue]
+  backup: export/import all tables as a single JSON file (Settings)
+
+# ---------------------------------------------------------------------
+# SCREENS
+# ---------------------------------------------------------------------
+screens:
+  onboarding:
+    steps:
+      - Choose language
+      - Farm basics (acres, fodder acres, milk price, local vet phone)
+      - "Are you planning or already have cows?" → planning shows Setup Path on Today
+    skip_allowed: true
+
+  today:
+    purpose: What to do now
+    sections:
+      - Due today and overdue tasks (TaskCard list)
+      - Quick actions: Log heat, Log calving, Log milk, Log vaccine
+      - Heat→AI countdown cards (if any open heat)
+      - Setup Path progress bar (if planning mode)
+      - Tip of the day (from learn content)
+    empty_state: "No tasks today. Check your herd."
+
+  herd:
+    list: cow cards with tag, name, StageChip, days in milk, next task
+    filters: [all, milking, dry, heifers, calves]
+    animal_detail:
+      - Header: tag, breed, age, weight, stage
+      - Timeline of events
+      - Buttons: Log heat, AI, pregnancy check, calving, dry-off, vaccine, deworm, weight, milk
+      - Calculated: expected calving, dry-off date, next vaccine, next deworm, calf feed today (if calf)
+    add_animal: form with weight helper link to Weight Estimator
+
+  tools:
+    list: [tmr_calculator, calf_feed_planner, weight_estimator, heat_ai_timer, silage_sizer, cost_per_litre, drying_off_planner, fodder_planner]
+
+  learn:
+    sections: [setup_path, shed, fodder, silage, feeding, calves, breeding, milking, health_basics, biogas_compost, side_income, glossary]
+    features: [search (kn + en), bookmark, offline images, "steps" mode with checkboxes]
+
+  help:
+    sections: [symptom_checker, remedies, vaccine_schedule, contacts]
+
+  settings:
+    items: [language, farm details, milk price, vet contact, notifications on/off, export backup, import backup, about and disclaimer, content version]
+
+# ---------------------------------------------------------------------
+# TOOLS – formulas (put in /src/lib/formulas.ts, all unit-tested)
+# ---------------------------------------------------------------------
+tools:
+  tmr_calculator:
+    inputs: [stage, numberOfCows, prices (editable, defaults from content/tmr.json)]
+    output: per-ingredient kg for the group, cost per cow/day, cost per group/day and /month
+    formula: amount = ration[stage][ingredient] * numberOfCows; cost = amount * price
+    extra:
+      - "Concentrate check: oil cake + maize ≈ 0.4 kg per litre of milk" (show if user enters milk/day)
+      - "Summer (Mar–May): split TMR into 2 feeds" banner by date
+    tests: early stage 1 cow → ₹453/day with default prices
+
+  calf_feed_planner:
+    inputs: [birthDate, birthWeightKg?]
+    output: today's milk AM/PM, calf starter g, dry grass g, next change date, health tasks due
+    formula: lookup content/calf.json plan by ageDays
+    note: show both milk rules (whiteboard plan vs 1 L per 10 kg board) with "unconfirmed" badge until trainer confirms
+
+  weight_estimator:
+    inputs: [lengthInches, girthInches]
+    formula: weightKg = round(L * G * G / 660)
+    output: weight ± 20 kg; button "Save to animal"
+    visual: cow outline showing L (point of shoulder → pin bone) and G (heart girth)
+    tests: L=63, G=75 → 537
+
+  heat_ai_timer:
+    inputs: [animalId, heatSeenAt (default now)]
+    rules:
+      - seen before 12:00 → AI same evening; seen after 12:00 → AI next morning
+      - best window = heatSeenAt + 8h to +16h (middle heat, ~80% success)
+      - sexed semen → last 8 h of heat, only if weight > 350 kg and calving 2–5
+      - next expected heat = heatSeenAt + 18–21 days (task: "watch for heat")
+      - after AI: pregnancy check task at +60–90 days; expected calving = AI + 283 days; dry-off = AI + 7.5 months (~228 days)
+    heifer_check: warn if weight below breed minimum (hf_cross 250, jersey_cross 220, hallikar/amrit_mahal 180) or first heat
+    after_calving: AI window = calving + 45 to 90 days
+
+  silage_sizer:
+    inputs: [numberOfCows, months, kgPerCowPerDay (default 20)]
+    formulas:
+      tonnesNeeded: cows * kg * 30 * months / 1000
+      cubicFeet: tonnesNeeded * 1000 / 15
+      suggestion: "cows >= 20 → bunker; else pit (6 ft deep: 3 below + 3 above)"
+      example_dimensions: solve length for width 8–10 ft, height 6 ft
+    extra: sugar source per tonne (sugarcane 100 kg | DORB 80 kg | maize powder 65 kg + jaggery 5 kg); Silo Sure 2 g in 2 L water per tonne
+    tests: 10 cows, 1 month, 20 kg → 6 t, 400 ft³
+
+  cost_per_litre:
+    inputs: monthly record fields
+    formula: costPerL = totalCost / milkL; profit = revenue - totalCost
+    benchmark: 29.22 ₹/L (trainer), show green if below, amber if within 10%, red if above
+    history: last 12 months list
+
+  drying_off_planner:
+    inputs: [animalId or startDate]
+    output: 15-day plan from content/drying_off.json with daily tasks; alert "Call vet if still 2–3 L after day 15"
+
+  fodder_planner:
+    inputs: [numberOfCows]
+    formulas:
+      fodderAcres: cows / 4.5            # trainer rule 4–5 cows per acre of fodder
+      slipsMethod1: acres * 4000
+      slipsMethod2: acres * 5800
+      cutSchedule: first cut +90 days, then every 60–65 days
+    note: plan yields at 50–80 t/acre/yr (audit), trainer best case 100–150
+
+# ---------------------------------------------------------------------
+# RULES ENGINE – auto tasks (/src/features/today/rules.ts)
+# ---------------------------------------------------------------------
+task_rules:
+  - on: calving
+    create:
+      - { title_en: "Tie & iodine navel cord", due: "+0h" }
+      - { title_en: "Feed colostrum", due: "+0h", note: "within 30 minutes" }
+      - { title_en: "Milk cow only 75–80%", due: "+0d to +3d" }
+      - { title_en: "Check placenta dropped", due: "+12h", escalate: "call vet if not by 24h" }
+      - { title_en: "Watch for heat", due: "+45d" }
+      - { title_en: "AI window closes", due: "+90d" }
+      - calf: { title_en: "First deworming", due: "+7d" }
+      - calf: { title_en: "Disbudding by vet", due: "+10d" }
+      - calf: { title_en: "Start calf starter", due: "+10d" }
+  - on: ai
+    create:
+      - { title_en: "Watch for repeat heat", due: "+18d to +21d" }
+      - { title_en: "Pregnancy check", due: "+60d" }
+      - { title_en: "Start drying off", due: "+228d" }
+      - { title_en: "Expected calving", due: "+283d" }
+  - on: animal_age
+    create:
+      - { title_en: "Deworm calf", every: "15d", from: "0m", to: "3m" }
+      - { title_en: "Deworm", every: "1m", from: "3m", to: "6m" }
+      - { title_en: "Deworm", every: "3m", from: "6m" }
+      - { title_en: "Brucellosis vaccine (female)", at: "4m to 8m", once: true }
+      - { title_en: "FMD vaccine", at: "4m", then_every: "6m" }
+      - { title_en: "HS + BQ vaccine (TrioVac)", at: "4m to 6m", then_every: "12m", note: "before monsoon Apr–May" }
+      - { title_en: "Lumpy skin vaccine", every: "12m", from: "4m" }
+      - { title_en: "Theileriosis vaccine (crossbred)", at: "3m", once: true }
+  - on: herd
+    create:
+      - { title_en: "CMT mastitis test", every: "15d" }
+      - { title_en: "Tick spray", every: "7d", for: "4 weeks then every 14d" }
+  - seasonal:
+      - { months: [3, 4, 5], banner_en: "Hot months: feed TMR twice a day; run sprinklers/fans 11 AM–4 PM" }
+      - { months: [4, 5], task_en: "HS vaccine before monsoon" }
+
+# ---------------------------------------------------------------------
+# CONTENT – seed JSON (Claude Code: create these files from the data below)
+# Every user-facing string needs { kn, en }. Kannada provided where known; else en + TODO.
+# ---------------------------------------------------------------------
+content:
+  version: "2026-12-04"
+  source_note: "Trainer rules of thumb (Akshayakalpa training 22–23 Nov 2026), NDDB, TNAU, ICAR. Not lab-verified."
+
+  tmr.json:
+    prices_rs_per_kg: { silage: 3, green: 0.5, dry: 5, oil_cake: 40, maize_grits: 36, mineral: 200, jaggery: 60, salt: 20, soda: 50, toxin_binder: 50 }
+    stages:
+      early: { days: "11–115", milkL: "25–26", silage: 20, green: 10, dry: 2, oil_cake: 4, maize_grits: 5, mineral: 0.1, jaggery: 0.1, salt: 0.1, soda: 0.1, toxin_binder: 0.1, costPerDay: 453 }
+      mid:   { days: "116–215", milkL: "18–20", silage: 18, green: 10, dry: 3, oil_cake: 3, maize_grits: 4, mineral: 0.1, jaggery: 0.1, salt: 0.1, soda: 0.1, toxin_binder: 0.1, costPerDay: 376 }
+      late:  { days: "215–345", milkL: "10–13", silage: 18, green: 5, dry: 3, oil_cake: 2, maize_grits: 2, mineral: 0.1, jaggery: 0.1, salt: 0.1, soda: 0.1, toxin_binder: 0.1, costPerDay: 261.5 }
+      dry:   { days: "345–405", milkL: "0", silage: 16, green: 5, dry: 3, oil_cake: 1, maize_grits: 2, mineral: 0.1, jaggery: 0.1, salt: 0.1, soda: 0.1, toxin_binder: 0.1, costPerDay: 215.5 }
+    heifer:
+      "3–6m":   { silage: 0,    green: 2, dry: 1, cake: 0.5, maize_grits: 1,   mineral: 0.03, salt: 0.02 }
+      "6–12m":  { silage: "8–12",  green: 4, dry: 2, cake: 1,   maize_grits: 1.5, mineral: 0.05, salt: 0.03 }
+      "12–18m": { silage: "12–18", green: 6, dry: 3, cake: 1.5, maize_grits: 2,   mineral: 0.07, salt: 0.05 }
+    rules:
+      - dry matter = 3% of body weight
+      - concentrate ≈ 400 g per litre of milk
+      - feed oil cake dry, never soaked
+      - no urea feeds
+      - prefer mustard or soy cake; groundnut cake only dry and fresh (aflatoxin risk)
+      - at rest, half the cows should be chewing cud; if not, add dry fodder
+    oil_cakes: { soya: "42–44%", groundnut: "40–42%", mustard: "38–40%", sunflower: "26%", coconut: "20–26%", cotton: "avoid" }
+
+  calf.json:
+    first_hours:
+      - Wipe nose, mouth, eyes, ears
+      - Tie navel 2 in from belly within 2 h, cut ½ in below; iodine twice a day for 2 days
+      - Colostrum within 30 minutes; no limit first 10 days
+      - Milk the cow only 75–80% for 2–3 days
+      - Never pull the calf by hand
+    plan:   # days: [milkAM_L, milkPM_L, starter_g, grass_g]
+      "10–15": [2, 2, 250, 50]
+      "15–30": [2, 2, 500, 50]
+      "30–45": [2, 2, 1000, 100]
+      "45–60": [2, 2, 1500, 100]
+      "60–75": [1.5, 1.5, 1750, 200]
+      "75–90": [1, 1, 2000, 200]
+    milk_rules:
+      whiteboard: { "20–25kg": 4, ">25kg": "4.5–5", status: unconfirmed }
+      signboard:  { rule: "1 L per 10 kg body weight", status: unconfirmed }
+    starter_recipe_10kg: { maize_grits: 5, groundnut_cake: 4.5, mineral: 0.3, "gram_husk_or_bran (unclear)": 0.2, jaggery: 0.1, salt: 0.1 }
+    starter_note: start day 10–11, dry, 30 min after morning milk; water 250–500 ml lukewarm from day 11 afternoon; no silage for 3 months
+    growth_targets: { "0–3m": "0.5–0.75 kg/day", "3–6m": "0.75–1 kg/day" }
+
+  drying_off.json:
+    when: 6.5–7 months pregnant (or 7.5 months after successful AI), over 15 days
+    days_1_7: { oil_cake: [1.5, 1, 0.5, 0], maize_grits: [2, 1, 0.5, 0], dry_fodder: [3, 4, 4, 4] }
+    days_8_11: milk once a day, mornings
+    days_12_15: milk every other day
+    after: keep low feed 1 more week at 0.8–1 L; restore cake and maize when milk stops
+    alert: still 2–3 L after 15 days → call vet
+
+  breeding.json:
+    heat_cycle_days: "18–21"
+    heat_length_h: 24
+    ai_success: { early_8h: 10, middle_8h: 80, late_8h: 10 }
+    am_pm_rule: seen morning → AI evening; seen evening → AI next morning
+    heifer_min_weight_kg: { hf_cross: 250, jersey_cross: 220, hallikar: 180, amrit_mahal: 180 }
+    heifer_rule: skip first heat; breed from second heat, about 13–15 months
+    ai_after_calving_days: "45–90"
+    gestation_days: 283
+    dry_off: 7.5 months after successful AI; ~60 dry days
+    sexed_semen: { female_pct: 92, use_in: last 8 h of heat, only_if: "weight > 350 kg, calvings 2–5" }
+    heat_signs: [stands when mounted, clear mucus, mounts others, eats less, restless, swollen vulva]
+    repeat_breeding_causes: [wrong AI time, mineral shortage (low magnesium), retained placenta, uterine infection, no deworming, poor feeding]
+    lactation: [{ days: "0–10", phase: colostrum }, { days: "11–115", phase: early, milk: "peak 25–28" }, { days: "116–215", phase: mid, milk: "18–20" }, { days: "215–345", phase: late, milk: "10–13 → 5" }, { days: "345–405", phase: dry, milk: 0 }]
+
+  cow_selection.json:
+    checks:
+      - { item: teeth, good: "4–6 permanent teeth" }
+      - { item: coat, good: shiny, bad: "rough, standing hair" }
+      - { item: nose, good: moist, bad: dry }
+      - { item: eyes, good: bright, bad: watery }
+      - { item: gums, good: rose-pink, bad: "pale or yellow" }
+      - { item: breathing, good: silent, bad: audible }
+      - { item: ears, good: upright, bad: drooping }
+      - { item: skin_pinch, good: "back in 2 s", bad: "slow = dehydrated" }
+      - { item: udder_rear_view, good: half-V, bad: U-shape }
+      - { item: milk_vein, good: "zig-zag, 10–12 in" }
+      - { item: gait, good: normal, bad: limping }
+      - { item: temperature_F, good: "100–102.5", bad: "> 102.5 fever" }
+    also: [milk her yourself AM and PM, CMT test all 4 quarters, brucellosis/TB test, quarantine 2–3 weeks]
+
+  shed.json:
+    cross_section_ft: [{ walk: 2 }, { dung_channel: 1.6, depth_in: 2 }, { standing: 4.6, slope_in: "0–1", mat: "4x6 ft" }, { manger: 6, kerb_ft: 1 }, { standing: 4.6 }, { dung_channel: 1.6 }, { walk: 2 }]
+    total_width_ft: 22.4
+    floor: 3 in cement; ½ in grip ridges; 4 in kerb; slope 10–12 in end to end + 2 in drain drop
+    roof: { poles_ft: "12 long, 10 above floor, 10 apart", ridge_ft: 11, eaves_ft: 8, sheets: "GI 12 ft + 14 ft, 4 in ridge air gap" }
+    neck_rail_ft: "3 (2.5–3.5)"
+    orientation: east–west, paddocks north and south
+    paddock_sqft_per_cow: { ideal: 250, minimum: 150 }
+    water_tub: base 1.5 ft, tub 1 ft deep, rim 2.5 ft
+    calf_pen: "3–4 ft per calf × 10 ft"
+    lights: sides only
+    cooling: no side walls; fans; sprinklers/foggers 11 AM–4 PM in Mar–May for crossbreds
+    machines: { milking: "1 bucket 5–10 cows, 2 above 10", chaff_cutter: { "3HP": 5, "5HP": "5–10", "7.5HP": 20 }, blades: "3-blade for 1–2 cm" }
+    visual: build an SVG cross-section with tappable dimension labels
+
+  fodder.json:
+    varieties:
+      - { id: super_napier, yield_t_acre: "100–120", cp: "6–8%", use: "feed green (1st)", note: "too wet to ensile alone" }
+      - { id: cumbu_napier, yield_t_acre: "120–150", cp: "7–9%", use: "silage (2nd)" }
+      - { id: bnh_11, yield_t_acre: "80–100", use: "silage ~₹3/kg" }
+      - { id: bnh_14, yield_t_acre: "60–70", use: "hay ~₹5/kg, cut at 60 days" }
+      - { id: maize, yield_t_acre: "~30", cp: "8–10%", use: "silage only" }
+      - { id: lucerne, cp: "26%", use: protein }
+      - { id: hedge_lucerne, cp: "22%", use: protein }
+      - { id: tree_fodder, items: [agathi, moringa, gliricidia, mulberry, bauhinia], dose: "2–3 kg/cow/day, wilt overnight" }
+    planning_yield_t_acre: "50–80 (use for planning)"
+    planting: [raised beds, "method 1: 1×1 m ≈ 4,000 slips/acre", "method 2: paired rows ≈ 5,800/acre", first cut 90 days then every 60–65, water weekly in summer, liquid manure after each cut, replant every 5 years]
+    donts: [no intercropping Napier (−20%), no fodder > 4% oxalate (paddy straw), no fresh-cut tree fodder, no sugarcane alone]
+    savings_10_cows_rs_month: { silage: 30000, hay: 4500, total: 34500 }
+
+  silage.json:
+    steps: [harvest Napier ~70 d (maize 70–90 d), chop 1–2 cm same day (max 48 h), add one sugar source per tonne, optional Silo Sure 2 g in 2 L per tonne, fill and press 1 ft at a time (680–740 kg/m³), seal airtight in shade, wait 10–15 d with culture or 45 d without, use within 30–40 d of opening; keeps 1 yr sealed]
+    sugar_per_tonne: { sugarcane_kg: 100, dorb_kg: 80, maize_powder_kg: 65, plus_jaggery_kg: 5 }
+    rules: [only carbohydrates, never oil cake, discard mouldy patches, leftover in manger is bad after 24 h]
+    quality: { good: [smells like bael (wood apple), yellow-green to light brown, pH 3.7–4.2, squeeze test no drip], bad: [rotten or ammonia smell, black or slimy, mould, hot] }
+    stores: { bunker: "20+ cows, 15×8×6 ft, take from open end", pit: "≤10 cows, 6 ft (3 below + 3 above), take from top" }
+    density_kg_per_cuft: 15
+
+  milking.json:
+    cmp_steps: [Grouping, Udder (teats only) wash, Strip first squirts, Pre-dip 1 min, Wipe (1 cloth per cow, 1 corner per teat), Machine 6–8 min, Left-over hand strip (100 ml ok, 500 ml problem), Post-dip]
+    machine: { vacuum: "380 mm Hg / 45 kPa", pulsation: "60:40" }
+    cleaning: { rinse: 3x, hot_water_C: 80, morning: "acid cleaner 50 ml/10 L", evening: "alkaline 50 ml/10 L at 70–82 °C, 10–15 min", never: mix acid and alkali }
+    cmt: { every_days: 15, scores: { 0: normal, 1: slightly thick, 2: clots (clinical in ~2 days), 3: watery or coloured } }
+    after_milking: keep cow standing 30–40 min (teat canal open)
+
+  diseases.json:
+    # severity: emergency → big red "Call vet / 1962 now"
+    - { id: mastitis, kn: ಕೆಚ್ಚಲು ಬಾವು, signs: [clots or watery milk, hot hard swollen quarter, less milk], severity: moderate, remedies: [R8, R9], vet_if: "no better in 2–3 days or fever" }
+    - { id: milk_fever, signs: [within 2–3 days of calving, wobbly, cold ears, lies down cannot rise], severity: emergency, action: "Call vet for IV calcium now" }
+    - { id: fmd, kn: ಕಾಲು-ಬಾಯಿ ಜ್ವರ, signs: [fever > 102.5 °F, mouth and hoof blisters, drooling, limping], severity: high, action: "Isolate, separate handler, disinfect with potassium permanganate, call vet", remedies: [R1, R2] }
+    - { id: hs, kn: ಗಂಟಲು ಬೇನೆ, signs: [high fever, swollen throat, tongue out, hard breathing, stops cud], severity: emergency }
+    - { id: bq, kn: ಚಪ್ಪೆ ರೋಗ, signs: [young cattle, hot swelling on thigh or shoulder, crackles when pressed, lame], severity: emergency }
+    - { id: lsd, kn: ಚರ್ಮ ಗಂಟು ರೋಗ, signs: [fever, round skin lumps, hair stands up a day before, swollen legs], severity: high, action: "Isolate, control flies, call vet", remedies: [R3, R4] }
+    - { id: theileriosis, signs: [crossbred, high fever, swollen glands, eats less, dark dung], severity: high }
+    - { id: babesiosis, signs: [coffee-coloured urine, yellow eyes], severity: high }
+    - { id: anaplasmosis, signs: [circling, paddling legs], severity: high }
+    - { id: bloat, signs: [left side drum-swollen, breathing trouble], severity: "emergency if severe", remedies: [R18] }
+    - { id: ketosis, signs: [weeks after calving, off feed, milk drop, sweet breath], severity: high }
+    - { id: calf_diarrhoea, signs: [watery dung, weak calf], severity: moderate, remedies: [R19], vet_if: "weak or not drinking" }
+    - { id: worms, signs: [rough coat, pot belly, slow growth], severity: low, remedies: [R20] }
+    - { id: retained_placenta, signs: [afterbirth hanging > 12 h], severity: high, remedies: [R13], vet_if: "not out by 24 h, fever, bad smell" }
+    - { id: brucellosis, signs: [abortion last 3 months], severity: high, note: "can infect people; wear gloves" }
+    - { id: prolapse, signs: [uterus or vagina outside], severity: emergency, remedies: [R16] }
+    - { id: poisoning, signs: [sudden collapse, drooling, after spraying or mouldy feed], severity: emergency, remedies: [R22] }
+    normal_temp_F: "100–102.5"
+
+  vaccines.json:
+    - { disease: FMD, first: "4 months", booster: "1 month later", repeat: "every 6 months", note: "free under NADCP" }
+    - { disease: "HS + BQ (TrioVac)", first: "4–6 months", repeat: "yearly, before monsoon (Apr–May)", status: "trainer 4 m vs NDDB 6 m – ask vet" }
+    - { disease: Brucellosis, first: "female calves 4–8 months", repeat: once, note: "free under NADCP" }
+    - { disease: Theileriosis, first: "3 months, crossbred only", repeat: once }
+    - { disease: "Lumpy skin (goat pox vaccine)", first: "4 months", repeat: yearly }
+    - { disease: Anthrax, first: "4 months", repeat: "yearly in affected areas" }
+    deworming: { calf: "day 7–15, then every 15 days to 3 m, monthly to 6 m", adult: "every 3 months (status: unconfirmed vs 2–3×/yr)", rule: change drug each time }
+    tick_control: "soap wash, pour-on along backbone, clean shed, spray weekly ×4 then every 2 weeks"
+
+  remedies.json:
+    disclaimer_en: "First aid only. Call a vet or 1962 for high fever, a cow that cannot stand, poisoning, prolapse, hard calving, or no improvement in 2–3 days."
+    source: "NDDB booklet (Prof. N. Punniamurthy, Feb 2022) + training notes"
+    general: [make fresh each time, handful = one closed adult hand, give as small balls with salt or rub on tongue, never pour liquid down the throat, soak hard spices first]
+    items:
+      - { id: R1,  for: FMD mouth sores, ingredients: "cumin, fenugreek, pepper, turmeric 10 g each; garlic 4 cloves; 1 coconut; jaggery 120 g", make: "soak seeds 20–30 min, grind, mix grated coconut", give: "rub on mouth, tongue, palate 3×/day for 3–5 days" }
+      - { id: R2,  for: FMD foot sores and wounds, ingredients: "Acalypha, neem, henna, tulsi 1 handful each; garlic 10 cloves; turmeric 20 g; coconut or sesame oil 500 ml", make: "grind, mix in oil, boil, cool", give: "clean wound, apply or bandage; maggots: camphor in coconut oil or custard-apple leaf paste on day 1" }
+      - { id: R3,  for: "Lumpy skin (oral), allergy, insect bite", ingredients: "betel leaves 10, black pepper 10 g, rock salt 10 g, jaggery", make: "grind, add jaggery", give: "small portions 3×/day; bites: 2 weeks", removed: "eye-drop instruction removed for safety" }
+      - { id: R4,  for: "Skin lumps, warts, cracked skin", ingredients: "garlic 5 cloves, turmeric 10 g, cumin 15 g, sweet basil 1 handful, neem 1 handful, ghee 50 g", give: "on clean dry skin often" }
+      - { id: R5,  for: Fever (support), ingredients: "garlic 2, cumin 10 g, coriander seed, pepper 10 g, turmeric 10 g, bay leaf 10 g, betel 5, small onions 2, nelabevu 20 g, tulsi, sweet basil, neem 1 handful each, jaggery 100 g", give: "small amounts AM and PM", vet_if: "> 102.5 °F" }
+      - { id: R6,  for: Cough, ingredients: "adusoge 1 leaf, tulsi 1 handful, garlic 5, turmeric 10 g, pepper 10 g, jaggery", give: "2–3×/day" }
+      - { id: R7,  for: Ticks, ingredients: "garlic 10, neem leaves 1 handful, neem fruit 10, sweet flag 10 g, turmeric 20 g, lantana 1 handful, tulsi 1 handful in 1 L water", give: "spray body and shed cracks in sunny hours, weekly ×4 then every 2 weeks; don't let cows lick it" }
+      - { id: R8,  for: Mastitis (water), ingredients: "aloe 250 g, turmeric 50 g, lime 15 g, lemons 6", make: "red paste", give: "milk out all quarters; 1 handful in 200 ml water, apply 10×/day for 5 days; 2 lemon halves 3×/day for 3 days", evidence: "NDDB field data ~85% recovery" }
+      - { id: R9,  for: Mastitis (oil), ingredients: "R8 + mustard or sesame oil 600 ml", give: "1 handful in 200 ml oil, 10×/day 5 days" }
+      - { id: R10, for: Blocked teat, ingredients: "fresh neem stalk, turmeric, butter or ghee", give: "insert coated stalk anticlockwise after each milking, fresh each time" }
+      - { id: R11, for: Udder swelling (no infection), ingredients: "sesame or mustard oil 200 ml, turmeric 1 handful, garlic 2", give: "warm, cool, rub 4×/day 3 days; CMT first" }
+      - { id: R12, for: Blood in milk, ingredients: "curry leaves 2 handfuls, moringa 2 handfuls, jaggery 100 g, lemons 6", give: "paste 2×/day + lemons 3×/day; also treat mastitis" }
+      - { id: R13, for: Retained placenta, ingredients: "white radish 1, okra 1.5 kg, jaggery, salt", give: "radish within 2 h; okra at 8 h; at 12 h knot and cut 2 in below; never pull; call vet if not out by 24 h" }
+      - { id: R14, for: Not coming into heat, give: "deworm 15 days before; 2×/day with jaggery and salt: radish 5 d → aloe 4 d → moringa 4 d → Cissus 4 d → curry leaves + 5 g turmeric 4 d" }
+      - { id: R15, for: Not conceiving, give: "same as R14 once a day, start 1–2 days after heat; with vet check" }
+      - { id: R16, for: Prolapse, severity: emergency, give: "call vet now; meanwhile keep clean and moist with aloe gel" }
+      - { id: R17, for: After calving, give: "jaggery with spices 10 days", status: unconfirmed }
+      - { id: R18, for: Bloat (mild), ingredients: "onion 100 g, garlic 10, dry chilli 2, cumin, turmeric, pepper 10 g each, betel 10, ginger 100 g, jaggery 100 g", give: "small balls with salt 3–4×/day 3 days", vet_if: "severe swelling or breathing trouble" }
+      - { id: R19, for: Diarrhoea, ingredients: "fenugreek 10 g, cumin 10 g, poppy 5 g, asafoetida 5 g (roasted), onion 1, garlic 1, turmeric 10 g, curry leaves 1 handful, pepper 10 g, jaggery 100 g", give: "small balls once a day 1–3 days" }
+      - { id: R20, for: Worms, ingredients: "onion 1, garlic 5, mustard 10 g, neem 1 handful, cumin 10 g, bitter gourd 50 g, turmeric 5 g, pepper 5 g, banana stem 100 g, tumbe 1 handful, jaggery 100 g", give: "small balls with salt once a day 3 days; drug deworming is still the main method" }
+      - { id: R22, for: Poisoning, severity: emergency, give: "call vet now; while waiting: R3 dose, then tamarind 1 kg soaked in 1 L water + juice of 1 kg moringa leaves + jaggery, 200 ml every 2 h" }
+      - { id: R23, for: Cow cannot stand, severity: emergency, give: "call vet now for IV calcium (milk fever); support only: eggs, moringa and Cissus paste alongside vet care; don't force her up" }
+      - { id: R24, for: Joint swelling, ingredients: "aloe 100 g, lime 10 g, Cissus 100 g, turmeric 15 g, garlic 5, sesame oil 1 L", give: "boil paste in oil, cool, apply 4–5×/day + warm fomentation 2×/day" }
+
+  contacts.json:
+    emergency:
+      - { name: "1962 Mobile Veterinary Unit", phone: "1962", note: "toll-free, call centre 24/7, vans 9–5" }
+      - { name: "My vet", phone: "from settings" }
+    akshayakalpa:
+      - { name: "Mahesh (training coordinator)", phone: "+917795693581" }
+      - { name: "Basavaraju (training)", phone: "+916366959101" }
+      - { name: "Main line (10 AM–6 PM)", phone: "+919606972987" }
+      - { name: "Customer support", phone: "+919535388122", email: "support@akshayakalpa.org" }
+      - { name: "Manohar (KCS)", phone: "+917349593562" }
+      - { name: "Shivaprasad (fellowship, name unclear)", phone: "+919448101306" }
+    other:
+      - { name: "NDDB", phone: "+912692260148", email: "anand@nddb.coop" }
+      - { name: "Sistema.bio – Waseem (biogas)", phone: "+918495862326" }
+      - { name: "SMK Seeds, Mundaragi (fodder seeds)", phone: "+919481612513" }
+      - { name: "Sahaja Seeds, Mysuru (vegetable seeds)", phone: "+917090009911" }
+      - { name: "SELCO Solar", phone: "+916366379850" }
+    ui: tap to call (tel:), long-press to copy, WhatsApp button where mobile
+
+  setup_path.json:
+    steps:
+      - { id: 1,  title_en: "Plan, train, budget", tasks: [attend 2-day training, get milk price in writing, check land water power credit, plan with realistic numbers] }
+      - { id: 2,  title_en: "Land, soil, water", tasks: [soil test, rain trenches and bunds, unlined pond 15×15×15 ft per 3 acres, gliricidia live fence, start compost] }
+      - { id: 3,  title_en: "Grow fodder", tasks: [raised beds, plant Super + Cumbu Napier, legume patch, tree fodder borders, sugarcane in batches] }
+      - { id: 4,  title_en: "Make silage", tasks: [first cut ~70–90 days, ensile with sugar source, store 3+ months] }
+      - { id: 5,  title_en: "Build shed", tasks: [east–west, 22 ft section, sloped floor, mats, water tubs, paddock, fans/sprinklers] }
+      - { id: 6,  title_en: "Biogas and compost", tasks: [biogas unit, slurry pit, compost site on raised ground] }
+      - { id: 7,  title_en: "Buy first 3 cows", tasks: [use selection checklist, test, quarantine, vaccinate, deworm] }
+      - { id: 8,  title_en: "Start TMR", tasks: [weigh, mix, feed by stage] }
+      - { id: 9,  title_en: "Clean milking", tasks: [8-step routine, CMT every 15 days, chill to 4 °C] }
+      - { id: 10, title_en: "Calves", tasks: [colostrum, calf plan, starter, deworm] }
+      - { id: 11, title_en: "Breeding", tasks: [heat watch 2–3×/day, AI 45–90 days after calving] }
+      - { id: 12, title_en: "Health", tasks: [vaccine calendar, tick control, vet contact saved] }
+      - { id: 13, title_en: "Side income", tasks: [Kaveri poultry, vegetables, bees] }
+      - { id: 14, title_en: "Records", tasks: [monthly sheet, cost per litre] }
+      - { id: 15, title_en: "Grow to 10 cows", tasks: [keep best heifers, match herd to fodder] }
+
+  economics.json:
+    per_cow_cycle_405d: { feed: 132090, medical: 5000, insurance: 2500, ai: 2500, other: 5000, labour: 20250, total: 167340, milkL: 5725 }
+    cop_rs_per_L: 29.22
+    trainer_price: 42
+    note: "At ₹37–40/L cash price, 10 cows ≈ ₹33,000–46,000/month profit"
+
+  glossary.json: "Create from the Kannada–English glossary in the notes doc (≈75 terms)"
+
+# ---------------------------------------------------------------------
+# PHASES (ask Claude Code to do one at a time)
+# ---------------------------------------------------------------------
+phases:
+  - id: 1
+    name: Foundation
+    tasks:
+      - Scaffold Vite + React + TS + Tailwind + PWA + i18n + Dexie
+      - Design tokens, layout, bottom tabs, EmergencyButton, language toggle
+      - Content JSON files from the content section, with TypeScript types and a zod schema check
+      - Settings screen with export/import backup
+    done_when:
+      - Lighthouse PWA installable, offline works after first load (airplane-mode test)
+      - Switching kn/en changes every string
+  - id: 2
+    name: Help + Learn (read-only value first)
+    tasks:
+      - Contacts with tap-to-call
+      - Remedies list + detail with disclaimer
+      - Symptom checker (multi-select signs → ranked diseases → action)
+      - Vaccine schedule screen
+      - Learn sections with search and steps mode; SVG shed cross-section
+    done_when:
+      - Any emergency disease shows the call-vet screen first
+      - No remedy contains eye instructions or "wait 4 days"
+  - id: 3
+    name: Tools
+    tasks: [tmr_calculator, calf_feed_planner, weight_estimator, silage_sizer, fodder_planner, drying_off_planner, cost_per_litre]
+    done_when:
+      - All formula unit tests pass (see tests in tools section)
+      - Every input works with big steppers on a 360 px screen
+  - id: 4
+    name: Herd + Today
+    tasks:
+      - Animals CRUD, events timeline, quick-log actions
+      - Rules engine creating tasks from events and ages
+      - Today screen; heat→AI timer; seasonal banners
+      - Local notifications (opt-in)
+    done_when:
+      - Logging a calving creates the navel, colostrum, placenta, heat and calf tasks with correct dates
+      - Logging an AI creates pregnancy check, dry-off and calving tasks
+  - id: 5
+    name: Polish + field test
+    tasks:
+      - Kannada review by a native speaker; fill missing-kn.md
+      - Sunlight contrast check, one-hand reachability check
+      - Playwright smoke tests: onboarding, log heat → AI task, TMR calc
+      - Deploy to Netlify; "Add to home screen" guide screen
+    done_when:
+      - Used for 2 weeks on one farm with a list of fixes logged
+
+# ---------------------------------------------------------------------
+# OPEN QUESTIONS (show "unconfirmed" in UI until answered)
+# ---------------------------------------------------------------------
+open_questions:
+  - Calf milk rule: whiteboard 4 L/day vs 1 L per 10 kg body weight
+  - Ecomin and NutriPro doses written in the notebook (per batch or per cow?)
+  - Calf starter 200 g item (gram husk or bran?)
+  - Post-calving 10-day jaggery-spice mix ingredients
+  - Lumpy skin external paste herbs
+  - "7:3" ratio in the notebook (green-to-dry fodder?)
+  - Adult deworming: every 3 months or 2–3 times a year
+  - HS/BQ first vaccine: 4 months (trainer) or 6 months (NDDB)
+  - Current milk price per litre (₹37–40 cash vs ₹42 in trainer's economics)
+  - App name and branding; permission if using Akshayakalpa name or logo
+
+disclaimer:
+  en: "This app shares farming rules of thumb from training and public sources. It is not a substitute for a veterinarian. In an emergency call 1962 or your vet."
