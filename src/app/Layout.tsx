@@ -1,5 +1,7 @@
 import { BookOpen, Calculator, CalendarCheck, LifeBuoy, Settings, Users } from 'lucide-react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
+import { Onboarding } from '../features/onboarding/Onboarding'
+import { useReminders } from '../features/today/reminders'
 import { EmergencyButton } from '../components/EmergencyButton'
 import { useText } from '../lib/i18n'
 import { useAppStore } from '../lib/store'
@@ -30,7 +32,9 @@ function LanguageToggle() {
 
 export function Layout() {
   const { t } = useText()
+  const onboarded = useAppStore((s) => s.onboarded)
   useThemeClass()
+  useReminders()
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-20 bg-primary-dark pt-[env(safe-area-inset-top)] text-on-primary shadow">
@@ -65,7 +69,7 @@ export function Layout() {
       </header>
 
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 pb-28 pt-4">
-        <Outlet />
+        {onboarded ? <Outlet /> : <Onboarding />}
       </main>
 
       <nav

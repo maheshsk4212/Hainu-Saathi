@@ -17,7 +17,7 @@ export const TOOLS: { id: ToolId; Icon: LucideIcon; ready: boolean }[] = [
   { id: 'tmr', Icon: Wheat, ready: true },
   { id: 'calf', Icon: Baby, ready: true },
   { id: 'weight', Icon: Scale, ready: true },
-  { id: 'heat_ai', Icon: CalendarClock, ready: false }, // phase 4 (needs the herd)
+  { id: 'heat_ai', Icon: CalendarClock, ready: true },
   { id: 'silage', Icon: Factory, ready: true },
   { id: 'cost_per_litre', Icon: Coins, ready: true },
   { id: 'drying_off', Icon: Droplet, ready: true },

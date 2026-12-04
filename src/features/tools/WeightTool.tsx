@@ -8,6 +8,7 @@ import { PageHeader } from '../../components/PageHeader'
 import { HeroResult } from '../../components/Result'
 import { content } from '../../content'
 import { db } from '../../db/db'
+import { logEvent } from '../../db/herd'
 import { estimateWeight } from '../../lib/formulas'
 import { useText } from '../../lib/i18n'
 import { useToolState } from './useToolState'
@@ -81,17 +82,11 @@ export function WeightTool() {
 
   const save = async () => {
     if (!w || !animalId) return
-    const now = new Date().toISOString()
-    await db.transaction('rw', db.animals, db.events, async () => {
-      await db.animals.update(animalId, { weightKg: w.kg })
-      await db.events.add({
-        id: crypto.randomUUID(),
-        animalId,
-        type: 'weight',
-        date: now,
-        data: { kg: w.kg, lengthIn: s.lengthIn, girthIn: s.girthIn },
-        createdAt: now,
-      })
+    await logEvent({
+      animalId,
+      type: 'weight',
+      date: new Date().toISOString(),
+      data: { kg: w.kg, lengthIn: s.lengthIn, girthIn: s.girthIn },
     })
     setSaved(true)
   }

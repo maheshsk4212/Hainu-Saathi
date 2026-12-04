@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.4.0 – Phase 4: Herd + Today (2026-12-04)
+
+- Herd: add, edit and delete animals (tag, name, breed, sex, status, birth date, weight, notes, photo shrunk
+  before saving). List with filters (all, milking, dry, heifers, calves, sold/dead), search and stage label.
+- Animal page: stage, age, weight, calvings, days since calving, pregnancy (AI date, check, dry-off, calving due),
+  open-heat countdown, record buttons, upcoming tasks and a history timeline (records can be deleted with their tasks).
+- Record forms for heat, AI (normal/sexed semen, with the sexed-semen and heifer checks), pregnancy check,
+  calving (can add the calf), drying off, milk, weight, vaccine, deworming, illness and treatment.
+- Rules engine (`src/features/today/rules.ts`, unit tested): calving → navel, colostrum, partial milking, placenta
+  (with "call vet by 24 h"), watch heat, AI window, calf deworming/disbudding/starter (on the calf); AI → repeat
+  heat, pregnancy check, start drying off, expected calving; heat → AI time and next heat; age → vaccines and
+  deworming; herd → CMT and tick spray; seasonal → summer banner and the HS vaccine task. A positive check closes
+  the repeat-heat watch; a negative one removes the dry-off and calving tasks.
+- Today: seasonal banner, heat countdowns, missed / today / next 7 days with tick-off, quick record buttons,
+  setup-path progress (planning mode or no animals), tip of the day, empty state.
+- Heat → AI timer tool (works without a cow; can save the heat to one).
+- First-run setup: language, farm name and vet phone, "I have cows" or "I am planning" (can skip; change in Settings).
+- Phone reminders (opt-in in Settings): checked when the app opens and every hour while it is open; each task once.
+  A web app cannot wake itself without a server, so there are no reminders while the app is closed.
+- The UI/UX Pro Max skill is installed locally in `.claude/skills/` (not committed) for design reviews.
+
 ## 0.3.0 – Phase 3: Tools (2026-12-04)
 
 - Seven calculators, all formulas in `src/lib/formulas.ts` with unit tests (incl. the spec's three test cases):

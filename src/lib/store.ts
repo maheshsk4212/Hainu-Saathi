@@ -3,11 +3,16 @@ import { persist } from 'zustand/middleware'
 
 export type Lang = 'kn' | 'en'
 export type Theme = 'system' | 'light' | 'dark'
+export type Mode = 'planning' | 'have_cows'
 
 type AppState = {
   lang: Lang
   theme: Theme
   notifications: boolean
+  /** First-run setup finished (or skipped) */
+  onboarded: boolean
+  /** Planning a farm (shows the setup path on Today) or already has cows */
+  mode: Mode
   /** Bookmarked Learn section ids */
   bookmarks: string[]
   /** Ticked items in Learn "steps" lists, by block id */
@@ -17,6 +22,8 @@ type AppState = {
   setLang: (lang: Lang) => void
   setTheme: (theme: Theme) => void
   setNotifications: (on: boolean) => void
+  finishOnboarding: (mode: Mode) => void
+  setMode: (mode: Mode) => void
   toggleBookmark: (id: string) => void
   toggleStep: (blockId: string, index: number) => void
   resetSteps: (blockId: string) => void
@@ -30,12 +37,16 @@ export const useAppStore = create<AppState>()(
       lang: 'kn',
       theme: 'system',
       notifications: false,
+      onboarded: false,
+      mode: 'have_cows',
       bookmarks: [],
       stepChecks: {},
       toolInputs: {},
       setLang: (lang) => set({ lang }),
       setTheme: (theme) => set({ theme }),
       setNotifications: (notifications) => set({ notifications }),
+      finishOnboarding: (mode) => set({ onboarded: true, mode }),
+      setMode: (mode) => set({ mode }),
       toggleBookmark: (id) =>
         set((s) => ({
           bookmarks: s.bookmarks.includes(id)

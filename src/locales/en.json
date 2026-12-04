@@ -98,7 +98,8 @@
     "sources": "Sources",
     "contentVersion": "Content version",
     "appVersion": "App version",
-    "offlineReady": "Ready to use without internet"
+    "offlineReady": "Ready to use without internet",
+    "mode": "Today screen shows"
   },
   "help": {
     "callFirst": "Sick or hurt animal? Call first",
@@ -467,7 +468,10 @@
     },
     "heat_ai": {
       "title": "Heat → AI timer",
-      "sub": "Best time for AI"
+      "sub": "Best time for AI",
+      "cow": "Cow (optional)",
+      "noCow": "– Just calculate –",
+      "save": "Save heat for {{tag}}"
     },
     "silage": {
       "title": "Silage size",
@@ -538,5 +542,195 @@
       "yield": "Green fodder per year",
       "tPerYear": "tonnes a year"
     }
+  },
+  "herd": {
+    "title": "Herd",
+    "add": "Add",
+    "addFirst": "Add your first animal",
+    "empty": "No animals yet.",
+    "emptyHelp": "Add each cow, heifer and calf to get reminders for heat, AI, vaccines and deworming.",
+    "filter": "Show",
+    "filters": {
+      "all": "All",
+      "milking": "Milking",
+      "dry": "Dry",
+      "heifer": "Heifers",
+      "calf": "Calves",
+      "gone": "Sold / dead"
+    },
+    "search": "Search tag or name",
+    "sex": {
+      "female": "Female",
+      "male": "Male"
+    },
+    "status": {
+      "calf": "Calf",
+      "heifer": "Heifer",
+      "milking": "Milking",
+      "dry": "Dry",
+      "sold": "Sold",
+      "dead": "Dead"
+    },
+    "stage": {
+      "calf": "Calf",
+      "heifer": "Heifer",
+      "colostrum": "Just calved",
+      "early": "Early milk",
+      "mid": "Mid milk",
+      "late": "Late milk",
+      "dry": "Due to dry",
+      "dry_cow": "Dry",
+      "sold": "Sold",
+      "dead": "Dead",
+      "milking": "Milking"
+    },
+    "form": {
+      "newTitle": "Add animal",
+      "editTitle": "Edit {{tag}}",
+      "tag": "Ear tag number",
+      "tagRequired": "Enter the tag number",
+      "name": "Name (optional)",
+      "breed": "Breed",
+      "sex": "Sex",
+      "status": "Now",
+      "birthDate": "Date of birth",
+      "birthHelp": "Needed for vaccine and deworming reminders. A guess is fine.",
+      "weight": "Weight",
+      "notes": "Notes",
+      "addPhoto": "Add photo",
+      "changePhoto": "Change photo",
+      "removePhoto": "Remove photo",
+      "delete": "Delete animal",
+      "deleteConfirm": "Delete {{tag}} with all its records and tasks? This cannot be undone. (To keep records, set it to Sold or Dead instead.)"
+    },
+    "detail": {
+      "edit": "Edit animal",
+      "stage": "Stage",
+      "age": "Age",
+      "months_one": "{{count}} month",
+      "months_other": "{{count}} months",
+      "measure": "Measure",
+      "calvings": "Calvings",
+      "dim": "Days since calving",
+      "pregnant": "Pregnant",
+      "inseminated": "AI done – check pending",
+      "dryOff": "Start drying off",
+      "calvingDue": "Calving due",
+      "log": "Record",
+      "tasks": "Coming up",
+      "noTasks": "Nothing due.",
+      "history": "History",
+      "noEvents": "Nothing recorded yet.",
+      "deleteEvent": "Delete record",
+      "deleteEventConfirm": "Delete this {{event}} record and its tasks?"
+    }
+  },
+  "events": {
+    "type": {
+      "calving": "Calving",
+      "heat": "Heat",
+      "ai": "AI",
+      "pregnancy_check": "Pregnancy check",
+      "dry_off": "Dried off",
+      "vaccine": "Vaccine",
+      "deworm": "Deworming",
+      "disease": "Illness",
+      "treatment": "Treatment",
+      "weight": "Weight",
+      "milk": "Milk"
+    },
+    "result": {
+      "positive": "Pregnant",
+      "negative": "Not pregnant"
+    },
+    "sexed": "Sexed semen",
+    "calfAdded": "calf added",
+    "heifer": {
+      "first_heat": "First heat: {{rule}}.",
+      "underweight": "She is under the minimum weight for her breed.",
+      "weight_unknown": "Weight not recorded – measure before AI."
+    },
+    "form": {
+      "when": "When",
+      "seenAt": "When was heat seen?",
+      "heatSigns": "Signs of heat",
+      "bull": "Bull / semen code",
+      "semen": "Semen",
+      "semenNormal": "Normal",
+      "sexedNotOk": "Sexed semen is only for: {{rule}}.",
+      "technician": "Done by",
+      "result": "Result",
+      "addCalf": "Add the calf to the herd?",
+      "calfTag": "Calf tag number",
+      "calfWeight": "Calf weight (optional)",
+      "milkAm": "Morning milk",
+      "milkPm": "Evening milk",
+      "vaccine": "Which vaccine",
+      "disease": "Which illness",
+      "medicine": "Medicine (optional)",
+      "notes": "Notes (optional)",
+      "pickAnimal": "Which animal?"
+    }
+  },
+  "today": {
+    "title": "Today",
+    "todayTitle": "To do today",
+    "overdueTitle_one": "Missed ({{count}})",
+    "overdueTitle_other": "Missed ({{count}})",
+    "soonTitle": "Next 7 days",
+    "overdue": "Late",
+    "empty": "No tasks today.",
+    "emptyToday": "Nothing else today.",
+    "checkHerd": "Check your herd",
+    "quick": "Record",
+    "tip": "Tip of the day",
+    "markDone": "Mark done: {{task}}",
+    "markNotDone": "Mark not done: {{task}}",
+    "when": {
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "yesterday": "Yesterday"
+    },
+    "setup": {
+      "title": "Farm setup path",
+      "steps": "steps done",
+      "open": "Open the steps"
+    },
+    "heat": {
+      "title": "{{tag}} is in heat",
+      "planTitle": "When to do AI",
+      "slotEvening": "AI this evening",
+      "slotMorning": "AI tomorrow morning",
+      "window": "Best window: {{from}} – {{to}}",
+      "best": "Best time ({{pct}}% success)",
+      "sexed": "Sexed semen",
+      "sexedOk": "This cow can have sexed semen",
+      "ends": "Heat ends",
+      "next": "If not pregnant, next heat",
+      "success": "AI success: first 8 h {{early}}%, middle 8 h {{middle}}%, last 8 h {{late}}%.",
+      "hm": "{{h}} h {{m}} min",
+      "startsIn": "Best window starts in {{time}}",
+      "nowBest": "Best time now – {{time}} left",
+      "late": "Late in heat – {{time}} left",
+      "logAi": "Record AI"
+    },
+    "reminder": {
+      "title_one": "Hainu Saathi: {{count}} task today",
+      "title_other": "Hainu Saathi: {{count}} tasks today",
+      "more_one": "and {{count}} more",
+      "more_other": "and {{count}} more"
+    }
+  },
+  "onboarding": {
+    "step": "Step {{n}} of {{total}}",
+    "farmTitle": "Your farm",
+    "vetHelp": "The Emergency button will call this number. You can add it later in Settings.",
+    "next": "Next",
+    "modeTitle": "Where are you now?",
+    "haveCows": "I have cows",
+    "haveCowsHelp": "Add your animals and get daily tasks",
+    "planning": "I am planning a farm",
+    "planningHelp": "Follow the setup path step by step",
+    "skip": "Skip"
   }
 }

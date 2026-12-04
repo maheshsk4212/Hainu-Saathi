@@ -79,6 +79,7 @@ export type HeatPlan = {
 
 /** Morning sightings are those before noon. */
 export const NOON = 12
+/** Clock times only order the AI task in the list; the screen says "this evening" / "tomorrow morning" (open question 22). */
 const MORNING_AI_H = 7
 const EVENING_AI_H = 17
 

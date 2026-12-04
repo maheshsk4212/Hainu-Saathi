@@ -42,3 +42,15 @@ in `src/content/` without the farmer/trainer's answer.
 20. **FMD booster** – `vaccines.json` says a booster 1 month after the first dose; the spec's task rules don't list it.
     The calf planner includes it (at 5 months). Confirm with the vet.
 21. **Days per month** – the TMR monthly cost and silage sizer use 30 days per month (from the spec's formula).
+
+## Found while building phase 4
+
+22. **AI clock times** – the rule is "seen morning → AI evening; seen evening → AI next morning". The app says
+    "AI this evening / tomorrow morning" and shows the best window (the middle 8 h of a 24 h heat). It treats a heat
+    seen before 12 noon as "morning", and sorts the AI task as if at 7 AM / 5 PM. What times should the farmer use?
+23. **"Transition" stage** – the spec mentions transition cows, but `breeding.lactation` has no transition range.
+    The herd list shows: just calved (0–10 d), early, mid, late, "due to dry" (345–405 d) and dry.
+24. **Milking cow with no calving recorded** – the app cannot tell her stage, so it shows "Milking". Should the
+    add-animal form ask for the last calving date?
+25. **Herd routines start date** – CMT every 15 days and tick spray (weekly ×4, then every 14 days) are counted from
+    the day the app was first used, as the spec gives no start day.

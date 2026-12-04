@@ -305,6 +305,7 @@ describe('herd facts', () => {
   it('stage and age', () => {
     expect(stageOf(cow({ status: 'dry' }), [], new Date())).toBe('dry_cow')
     expect(stageOf(cow(), events, new Date('2025-03-01'))).toBe('early')
+    expect(stageOf(cow(), [], new Date('2025-03-01'))).toBe('milking')
     expect(ageMonths({ birthDate: '2025-01-15' }, new Date('2026-01-14'))).toBe(11)
     expect(ageMonths({ birthDate: '2025-01-15' }, new Date('2026-01-15'))).toBe(12)
     expect(ageMonths({ birthDate: null }, new Date())).toBeNull()

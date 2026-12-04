@@ -18,7 +18,7 @@ import {
 } from '../../db/backup'
 import { useText } from '../../lib/i18n'
 import { isValidPhone } from '../../lib/phone'
-import { useAppStore, type Lang, type Theme } from '../../lib/store'
+import { useAppStore, type Lang, type Mode, type Theme } from '../../lib/store'
 import { useFarmRecord } from '../../lib/useFarm'
 
 function Status({ children, tone }: { children: ReactNode; tone: 'ok' | 'error' }) {
@@ -227,7 +227,7 @@ function BackupCard({ onRestored }: { onRestored: () => void }) {
 
 export function SettingsPage() {
   const { t, tl } = useText()
-  const { lang, setLang, theme, setTheme } = useAppStore()
+  const { lang, setLang, theme, setTheme, mode, setMode } = useAppStore()
   const farm = useFarmRecord()
   const [restores, setRestores] = useState(0) // remount the form with restored data
   const { hash } = useLocation()
@@ -272,6 +272,15 @@ export function SettingsPage() {
               { value: 'system', label: t('settings.themeSystem') },
               { value: 'light', label: t('settings.themeLight') },
               { value: 'dark', label: t('settings.themeDark') },
+            ]}
+          />
+          <Segmented<Mode>
+            label={t('settings.mode')}
+            value={mode}
+            onChange={setMode}
+            options={[
+              { value: 'have_cows', label: t('onboarding.haveCows') },
+              { value: 'planning', label: t('onboarding.planning') },
             ]}
           />
         </div>

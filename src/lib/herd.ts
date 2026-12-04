@@ -98,7 +98,7 @@ export function ageMonths(animal: Pick<Animal, 'birthDate'>, today: Date): numbe
   return Math.max(0, m)
 }
 
-export type Stage = 'calf' | 'heifer' | LactationPhase | 'dry_cow' | 'sold' | 'dead'
+export type Stage = 'calf' | 'heifer' | LactationPhase | 'milking' | 'dry_cow' | 'sold' | 'dead'
 
 /** A short stage for the herd list: calf / heifer / lactation phase / dry. */
 export function stageOf(animal: Animal, events: FarmEvent[], today: Date): Stage {
@@ -107,5 +107,6 @@ export function stageOf(animal: Animal, events: FarmEvent[], today: Date): Stage
   if (animal.status === 'heifer') return 'heifer'
   if (animal.status === 'dry') return 'dry_cow'
   const dim = daysInMilk(events, today)
-  return (dim !== null && lactationPhase(dim)) || 'early'
+  // No calving recorded: we don't know the phase, so just "milking".
+  return (dim !== null && lactationPhase(dim)) || 'milking'
 }

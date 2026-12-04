@@ -2,6 +2,9 @@ import { BrowserRouter, Link, Route, Routes } from 'react-router-dom'
 import { Layout } from './Layout'
 import { TodayPage } from '../features/today/TodayPage'
 import { HerdPage } from '../features/herd/HerdPage'
+import { AnimalPage } from '../features/herd/AnimalPage'
+import { AnimalFormPage } from '../features/herd/AnimalFormPage'
+import { LogEventPage } from '../features/herd/LogEventPage'
 import { ToolsPage } from '../features/tools/ToolsPage'
 import { LearnPage } from '../features/learn/LearnPage'
 import { HelpPage } from '../features/help/HelpPage'
@@ -35,6 +38,10 @@ export function AppRoutes() {
       <Route element={<Layout />}>
         <Route index element={<TodayPage />} />
         <Route path="herd" element={<HerdPage />} />
+        <Route path="herd/new" element={<AnimalFormPage />} />
+        <Route path="herd/log/:type" element={<LogEventPage />} />
+        <Route path="herd/:id" element={<AnimalPage />} />
+        <Route path="herd/:id/edit" element={<AnimalFormPage />} />
         <Route path="tools" element={<ToolsPage />} />
         <Route path="tools/:id" element={<ToolPage />} />
         <Route path="learn" element={<LearnPage />} />
