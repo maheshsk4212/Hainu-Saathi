@@ -70,6 +70,20 @@ export interface Task {
   title_en: string
   done: boolean
   source: 'rule' | 'manual'
+  /** End of the task's window (same format as dueDate), e.g. "watch for repeat heat, days 18–21". */
+  dueTo?: string
+  /** The event that created it; deleting the event deletes its tasks. */
+  eventId?: string
+  /** The content rule it came from (task_rules.json), e.g. "pregnancy_check". */
+  ruleId?: string
+  note_en?: string
+  note_kn?: string
+  /** What to do if it goes wrong, e.g. "Call vet if not out by 24 h". */
+  escalate_en?: string
+  escalate_kn?: string
+  /** The rule is marked unconfirmed in content. */
+  unconfirmed?: boolean
+  doneAt?: string
 }
 export interface SetupProgress {
   stepId: number
