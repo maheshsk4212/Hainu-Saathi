@@ -17,7 +17,7 @@ export function Badge({ kind }: { kind: Kind }) {
   const { t } = useText()
   return (
     <span
-      className={`inline-block rounded-full border px-2 py-0.5 align-middle text-sm font-semibold ${styles[kind]}`}
+      className={`inline-block rounded-full border px-2 py-0.5 align-middle font-semibold ${styles[kind]}`}
     >
       {t(labelKey[kind])}
     </span>

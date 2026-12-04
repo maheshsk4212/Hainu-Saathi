@@ -28,7 +28,7 @@ function StepsBlock({
       </CardTitle>
       {checkable && (
         <div className="mb-3">
-          <div className="mb-1 flex justify-between text-sm font-semibold">
+          <div className="mb-1 flex justify-between font-semibold">
             <span>{t('learn.progress', { done, total: b.items.length })}</span>
             {done > 0 && (
               <button
@@ -156,7 +156,7 @@ export function BlockView({ b, checkable }: { b: Block; checkable: boolean }) {
           <CardTitle>
             {txt(b.title)} <StatusBadge status={b.status} />
           </CardTitle>
-          {b.unitNote && <p className="mb-2 text-sm text-text-muted">{txt(b.unitNote)}</p>}
+          {b.unitNote && <p className="mb-2 text-text-muted">{txt(b.unitNote)}</p>}
           <div className="-mx-4 overflow-x-auto px-4">
             <table className="w-full min-w-max border-collapse text-left">
               <thead>
@@ -165,7 +165,7 @@ export function BlockView({ b, checkable }: { b: Block; checkable: boolean }) {
                     <th
                       key={i}
                       scope="col"
-                      className="border-b-2 border-border px-2 py-2 text-sm font-bold text-text-muted first:pl-0"
+                      className="border-b-2 border-border px-2 py-2 font-bold text-text-muted first:pl-0"
                     >
                       {txt(col)}
                     </th>

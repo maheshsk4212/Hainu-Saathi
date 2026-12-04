@@ -45,7 +45,7 @@ export function NumberStepper({
           <input
             id={id}
             inputMode="decimal"
-            className="num h-full min-h-[56px] w-full rounded-button border-2 border-border bg-surface px-3 text-center text-hero"
+            className="num h-full min-h-[56px] w-full rounded-button border-2 border-border-input bg-surface px-3 text-center text-hero"
             value={value ?? ''}
             onChange={(e) => {
               const raw = e.target.value.replace(',', '.').trim()

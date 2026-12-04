@@ -21,6 +21,7 @@ export const tokens = {
     surface: '#FFFFFF',
     background: '#F6F7F2',
     border: '#D9DCD2',
+    'border-input': '#7A7F72', // field outlines, ≥3:1 on surface (WCAG 1.4.11)
     text: '#1A1A1A',
     'text-muted': '#5F6358',
   },
@@ -39,13 +40,13 @@ export const tokens = {
     surface: '#1D211B',
     background: '#121410',
     border: '#3A3F36',
+    'border-input': '#8A9180',
     text: '#EEF0EA',
     'text-muted': '#B3B8AA',
   },
 } as const
 
-const hexToRgb = (hex: string) =>
-  [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(' ')
+const hexToRgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(' ')
 
 const cssVars = (set: Record<string, string>) =>
   Object.fromEntries(Object.entries(set).map(([k, v]) => [`--c-${k}`, hexToRgb(v)]))

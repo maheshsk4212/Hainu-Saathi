@@ -13,11 +13,11 @@ export function TextField({ label, error, className = '', ...rest }: Props) {
         id={id}
         aria-invalid={!!error}
         aria-describedby={error ? `${id}-err` : undefined}
-        className="min-h-tap w-full rounded-button border-2 border-border bg-surface px-3 text-body"
+        className="min-h-tap w-full rounded-button border-2 border-border-input bg-surface px-3 text-body"
         {...rest}
       />
       {error && (
-        <p id={`${id}-err`} className="mt-1 text-sm font-semibold text-danger-text">
+        <p id={`${id}-err`} className="mt-1 font-semibold text-danger-text">
           {error}
         </p>
       )}

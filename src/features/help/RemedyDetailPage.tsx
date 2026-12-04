@@ -63,7 +63,7 @@ export function RemedyDetailPage() {
             <li key={g.en}>{tl(g)}</li>
           ))}
         </ul>
-        <p className="mt-3 text-sm text-text-muted">
+        <p className="mt-3 text-text-muted">
           {t('remedies.source')}: {content.remedies.source}
         </p>
       </Card>

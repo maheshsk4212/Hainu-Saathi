@@ -23,7 +23,7 @@ export function Segmented<T extends string>({
             className={`min-h-tap flex-1 rounded-button border-2 px-2 font-semibold ${
               value === o.value
                 ? 'border-primary-dark bg-primary-dark text-on-primary'
-                : 'border-border bg-surface text-text'
+                : 'border-border-input bg-surface text-text'
             }`}
           >
             {o.label}

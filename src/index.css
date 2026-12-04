@@ -11,6 +11,9 @@
 
 @layer base {
   html {
+    /* Keep focused fields clear of the sticky header and the bottom tabs. */
+    scroll-padding-top: calc(72px + env(safe-area-inset-top));
+    scroll-padding-bottom: calc(88px + env(safe-area-inset-bottom));
     -webkit-tap-highlight-color: transparent;
     -webkit-text-size-adjust: 100%;
   }
@@ -20,8 +23,20 @@
   body {
     @apply bg-background text-body text-text antialiased;
   }
+  /* Two-tone ring: dark/light inner ring + turmeric outer ring, visible on white, green and dark. */
   :focus-visible {
     @apply outline outline-[3px] outline-offset-2 outline-accent;
+    box-shadow: 0 0 0 2px rgb(var(--c-text));
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
   /* Numbers line up and stay readable */
   .num {

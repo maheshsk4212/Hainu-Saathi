@@ -20,6 +20,10 @@
 - Phone reminders (opt-in in Settings): checked when the app opens and every hour while it is open; each task once.
   A web app cannot wake itself without a server, so there are no reminders while the app is closed.
 - The UI/UX Pro Max skill is installed locally in `.claude/skills/` (not committed) for design reviews.
+- UI/UX pass from its checklist (the spec's colours and fonts are kept): no text under 16 px anywhere (17 places
+  fixed); field and choice-button outlines at ≥ 3:1 contrast (new `border-input` token); a two-tone focus ring
+  that shows on white, green and dark; focused fields scroll clear of the sticky header and bottom tabs;
+  reduced-motion setting respected.
 
 ## 0.3.0 – Phase 3: Tools (2026-12-04)
 

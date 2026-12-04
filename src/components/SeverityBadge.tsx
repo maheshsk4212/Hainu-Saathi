@@ -13,7 +13,7 @@ export function SeverityBadge({ severity }: { severity: Severity }) {
   const { t } = useText()
   return (
     <span
-      className={`inline-block whitespace-nowrap rounded-full border-2 px-2 py-0.5 text-sm font-bold ${style[severity]}`}
+      className={`inline-block whitespace-nowrap rounded-full border-2 px-2 py-0.5 font-bold ${style[severity]}`}
     >
       {t(`severity.${severity}`)}
     </span>

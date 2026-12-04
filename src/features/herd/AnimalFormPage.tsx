@@ -160,7 +160,7 @@ function Form({ animal }: { animal?: Animal }) {
             rows={3}
             value={draft.notes}
             onChange={(e) => set({ notes: e.target.value })}
-            className="w-full rounded-button border-2 border-border bg-surface p-3"
+            className="w-full rounded-button border-2 border-border-input bg-surface p-3"
           />
         </div>
       </Card>

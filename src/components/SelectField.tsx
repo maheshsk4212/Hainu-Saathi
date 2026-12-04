@@ -15,7 +15,7 @@ export function SelectField({ label, options, className = '', ...rest }: Props) 
       </label>
       <select
         id={id}
-        className="min-h-tap w-full rounded-button border-2 border-border bg-surface px-3 text-body"
+        className="min-h-tap w-full rounded-button border-2 border-border-input bg-surface px-3 text-body"
         {...rest}
       >
         {options.map((o) => (

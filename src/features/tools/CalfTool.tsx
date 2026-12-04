@@ -206,7 +206,7 @@ export function CalfTool() {
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-sm text-text-muted">{t('tools.calf.healthNote')}</p>
+          <p className="mt-2 text-text-muted">{t('tools.calf.healthNote')}</p>
         </Card>
       )}
     </div>

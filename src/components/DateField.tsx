@@ -25,7 +25,7 @@ export function DateField({
         value={value ? isoDay(value) : ''}
         max={max ? isoDay(max) : undefined}
         onChange={(e) => onChange(parseIsoDay(e.target.value))}
-        className="num min-h-[56px] w-full rounded-button border-2 border-border bg-surface px-3"
+        className="num min-h-[56px] w-full rounded-button border-2 border-border-input bg-surface px-3"
       />
     </div>
   )

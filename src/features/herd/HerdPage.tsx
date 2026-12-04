@@ -74,7 +74,7 @@ export function HerdPage() {
                 className={`min-h-tap shrink-0 rounded-full border-2 px-4 font-semibold ${
                   filter === f
                     ? 'border-primary-dark bg-primary-dark text-on-primary'
-                    : 'border-border bg-surface'
+                    : 'border-border-input bg-surface'
                 }`}
               >
                 {t(`herd.filters.${f}`)} <span className="num">({counts[f]})</span>
@@ -95,7 +95,7 @@ export function HerdPage() {
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 placeholder={t('herd.search')}
-                className="min-h-tap w-full rounded-button border-2 border-border bg-surface pl-11 pr-3"
+                className="min-h-tap w-full rounded-button border-2 border-border-input bg-surface pl-11 pr-3"
               />
             </label>
           )}

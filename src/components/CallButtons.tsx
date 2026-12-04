@@ -21,7 +21,7 @@ export function CallButtons({ onNavigate }: { onNavigate?: () => void }) {
         <Phone aria-hidden size={28} />
         <span className="flex flex-col items-start leading-tight">
           <span>{t('emergency.call1962')}</span>
-          <span className="text-sm font-normal">{t('emergency.call1962Note')}</span>
+          <span className="font-normal">{t('emergency.call1962Note')}</span>
         </span>
       </a>
       {farm.vetPhone ? (
@@ -32,7 +32,7 @@ export function CallButtons({ onNavigate }: { onNavigate?: () => void }) {
           <Stethoscope aria-hidden size={28} />
           <span className="flex flex-col items-start leading-tight">
             <span>{t('emergency.callMyVet')}</span>
-            <span className="num text-sm font-normal">
+            <span className="font-normal tabular-nums">
               {farm.vetName ? `${farm.vetName} · ` : ''}
               {farm.vetPhone}
             </span>

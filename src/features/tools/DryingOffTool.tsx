@@ -69,7 +69,7 @@ export function DryingOffTool() {
             <CardTitle>
               {t('learn.blocks.dryDays1to7')} <StatusBadge status={d.days_1_7.status} />
             </CardTitle>
-            <p className="mb-2 text-sm text-text-muted">{t('learn.perCowPerDayKg')}</p>
+            <p className="mb-2 text-text-muted">{t('learn.perCowPerDayKg')}</p>
             <ResultTable
               head={[
                 t('learn.cols.item'),
@@ -98,7 +98,7 @@ export function DryingOffTool() {
                 >
                   <span className="num w-10 shrink-0">{day.day}</span>
                   <span className="flex-1">
-                    <span className="block text-sm text-text-muted">{fmtDay(day.date, lang)}</span>
+                    <span className="block text-text-muted">{fmtDay(day.date, lang)}</span>
                     <span className="block font-semibold">
                       {t(`tools.drying_off.kind.${day.kind}`)}
                     </span>

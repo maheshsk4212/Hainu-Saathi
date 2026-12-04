@@ -83,7 +83,7 @@ export function Layout() {
                 to={to}
                 end={to === '/'}
                 className={({ isActive }) =>
-                  `flex min-h-[64px] flex-col items-center justify-center gap-0.5 text-sm font-semibold ${
+                  `flex min-h-[64px] flex-col items-center justify-center gap-0.5 font-semibold ${
                     isActive ? 'text-primary-text' : 'text-text-muted'
                   }`
                 }

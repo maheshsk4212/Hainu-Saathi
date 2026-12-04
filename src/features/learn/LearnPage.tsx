@@ -81,7 +81,7 @@ export function LearnPage() {
             {hits.map((h, i) => (
               <li key={i}>
                 <ListLink to={`/learn/${h.section.id}${h.blockId ? `#${h.blockId}` : ''}`}>
-                  <span className="block text-sm font-semibold text-primary-text">
+                  <span className="block font-semibold text-primary-text">
                     {txt(h.section.title)}
                     {h.title ? ` › ${txt(h.title)}` : ''}
                   </span>

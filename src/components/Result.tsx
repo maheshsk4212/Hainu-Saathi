@@ -51,7 +51,7 @@ export function ResultTable({
               <th
                 key={i}
                 scope="col"
-                className={`border-b-2 border-border py-2 text-sm font-bold text-text-muted ${i ? 'pl-2 text-right' : ''}`}
+                className={`border-b-2 border-border py-2 font-bold text-text-muted ${i ? 'pl-2 text-right' : ''}`}
               >
                 {h}
               </th>

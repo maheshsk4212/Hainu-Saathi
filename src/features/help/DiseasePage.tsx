@@ -93,7 +93,7 @@ export function DiseasePage() {
                   <span className="block font-bold">
                     {tl(r.for)} <StatusBadge status={r.status} />
                   </span>
-                  <span className="block text-sm text-text-muted">{r.id}</span>
+                  <span className="block text-text-muted">{r.id}</span>
                 </ListLink>
               </li>
             ))}
