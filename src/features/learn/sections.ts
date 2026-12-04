@@ -75,6 +75,8 @@ export type Section = { id: SectionId; title: Txt; blocks: Block[] }
 
 const k = (key: string, vars?: Record<string, string | number>): Txt => ({ key, vars })
 const c = content
+/** "3–6m" (content key) → "3–6 months" in the reader's language. */
+const months = (age: string): Txt => k('learn.ageMonths', { range: age.replace(/m$/, '') })
 const ingredient = (id: string): Txt => c.tmr.ingredients[id] ?? { en: id }
 const setupStep = (id: number) => c.setup_path.steps.find((s) => s.id === id)!
 
@@ -121,7 +123,7 @@ function feeding(): Block[] {
       kind: 'table',
       id: 'heifer',
       title: k('learn.blocks.heiferRation'),
-      columns: [k('learn.cols.item'), ...heiferAges.map((a) => a)],
+      columns: [k('learn.cols.item'), ...heiferAges.map(months)],
       unitNote: k('learn.perAnimalPerDayKg'),
       rows: heiferKeys.map((key) => ({
         cells: [ingredient(key), ...heiferAges.map((a) => c.tmr.heifer[a][key] ?? '–')],
@@ -388,7 +390,7 @@ function calves(): Block[] {
       id: 'growth',
       title: k('learn.blocks.growth'),
       rows: Object.entries(cf.growth_targets_kg_per_day).map(([age, v]) => ({
-        label: { en: age },
+        label: months(age),
         value: v,
         unit: 'kgPerDay' as const,
       })),

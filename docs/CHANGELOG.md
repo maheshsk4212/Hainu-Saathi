@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased – pictures, charts, quick actions (2026-12-04)
+## 0.6.0 – pictures, charts, quick actions (2026-12-04)
 
 - **Today:** quick-action tiles at the top (heat, AI, calving, milk, treatment, vaccine, add animal, TMR, heat → AI
   timer) and a whole-herd milk card (today, daily average, last 7 days chart).
@@ -13,6 +13,8 @@
 - **Pictures:** original drawings of feeds and fodder crops (TMR tables, legends, fodder list) and a cow on the empty
   herd screen. All offline SVG, no downloads.
 - Chart colours checked with a colour-blind validator in light and dark mode.
+- The app now checks for a new version whenever it comes back to the screen and every hour (an old offline copy
+  could stay for days). Calf growth and heifer ages read "3–6 months" in the chosen language.
 
 ## 0.5.0 – Phase 5: Polish + field test (2026-12-04)
 

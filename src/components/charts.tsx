@@ -154,7 +154,7 @@ export function StackedBars({
       <figcaption className="mb-2 font-semibold">
         {title} {badge}
       </figcaption>
-      <ul className="mb-3 flex flex-wrap gap-x-4 gap-y-1" aria-label="legend">
+      <ul className="mb-3 flex flex-wrap gap-x-4 gap-y-1">
         {series.map((s) => (
           <li key={s.id} className="flex items-center gap-1.5">
             <svg width={14} height={14} aria-hidden>

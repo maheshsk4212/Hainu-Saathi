@@ -415,7 +415,8 @@
       "milkPerCycle": "Milk in the cycle",
       "cop": "Cost to make 1 L",
       "trainerPrice": "Milk price in trainer's sums"
-    }
+    },
+    "ageMonths": "{{range}} months"
   },
   "tools": {
     "cows": "Number of cows",
